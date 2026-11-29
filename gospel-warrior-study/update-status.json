@@ -1,15 +1,15 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Archive is current; no new public studies were found.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-11-29T03:44:13Z",
-  "lastSuccess": "2026-11-29T03:44:13Z",
+  "lastCheck": "2026-11-29T13:19:34Z",
+  "lastSuccess": "2026-11-29T13:19:34Z",
   "currentTotal": 10505,
   "totalWords": 18953990,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 0,
   "recentAdded": [
     {
       "id": "29896772593240429",
@@ -27,11 +27,11 @@
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-11-29T03:43:29Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-11-29T13:18:59Z",
+  "discovered": 15,
+  "processed": 15,
+  "discoveredLastRun": 15,
+  "pagesScanned": 2,
   "latest": {
     "id": "29896772593240429",
     "title": "HE REFUSED TO MARRY RUTH TO PROTECT HIS INHERITANCE. HE NEVER KNEW WHAT HIS DECISION WOULD COST HIM IN HISTORY.",
@@ -47,5 +47,5 @@
   "autoRefresh": true,
   "nextCheck": null,
   "contentRevision": "sha256-4dbfb5c67f889cda881d190085815fd25e3075758d45399c73ba50ba10194dd0",
-  "statusGeneratedAt": "2026-11-29T03:44:13Z"
+  "statusGeneratedAt": "2026-11-29T13:19:34Z"
 }
