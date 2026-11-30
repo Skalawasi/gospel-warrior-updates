@@ -1,142 +1,65 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 15 new public studies.",
+  "message": "Added 4 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-11-29T21:45:12Z",
-  "lastSuccess": "2026-11-29T21:45:12Z",
-  "currentTotal": 10520,
-  "totalWords": 18992798,
+  "lastCheck": "2026-11-30T03:25:17Z",
+  "lastSuccess": "2026-11-30T03:25:17Z",
+  "currentTotal": 10524,
+  "totalWords": 19002856,
   "subjects": 17,
-  "addedLastRun": 15,
+  "addedLastRun": 4,
   "recentAdded": [
     {
-      "id": "29902009019383453",
-      "title": "SHE TASTED LIKE HONEY, BUT HER PATH LED TO THE GRAVE: THE TERRIFYING TRUTH SOLOMON KNEW ABOUT TEMPTATION",
-      "date": "2026-11-29T14:28:16+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SgxcRcQHSwB3zgJQmUPosvDUFbZra46DN9QE5XtHJRPYa8gEd2Y2TWdxGehtkREBl"
+      "id": "29907900215461000",
+      "title": "WHY DOES REVELATION CALL THE 144,000 VIRGINS? THE SHOCKING TRUTH BEHIND THE PEOPLE WHO FOLLOW THE LAMB",
+      "date": "2026-11-30T02:35:02+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02gFP2XoMDD1rFETiviVRx2tPugZxHdtphAthXLSPzhuF4VEiEM9QicbVT7fosnGVUl"
     },
     {
-      "id": "29901930982724590",
-      "title": "THE DEVIL DOESN’T TELL YOU WHAT HAPPENS AFTER THE SWEETNESS.",
-      "date": "2026-11-29T14:20:49+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0jLho8ZtDBSNoueN7DVPw3FTz4bbegoVS6uRPX5WwZ5vFzwA4kgekV4cCPn4o18oGl"
+      "id": "29907777898806565",
+      "title": "THE ANGELS WERE WATCHING: Why Did Paul Say a Woman Should Have Authority Over Her Head?",
+      "date": "2026-11-30T02:19:25+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid032PGpF8V5C8Pnb5YRZthX6KbMrrwLeSBXpryBtFKuEPyb552kJCRZgQwQtB6K3hWnl"
     },
     {
-      "id": "29900815002836188",
-      "title": "WHY DID JOB WISH THAT HIS WIFE WOULD SLEEP WITH ANOTHER MAN IF HE HAD BEEN UNFAITHFUL?",
-      "date": "2026-11-29T12:24:18+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02boeKgGXzR5ALyENk97ojspRDWpcdPsqyRCCCDL3bnpExVaBSPCN74JShWuZ5Fx17l"
-    },
-    {
-      "id": "29900760849508270",
-      "title": "THE SCANDAL INSIDE GOD'S HOUSE: THE HIGH PRIEST'S GRANDSON WHO MARRIED INTO THE ENEMY'S FAMILY",
-      "date": "2026-11-29T12:17:58+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0hyrYBUc2jjhtuaFyWviR3gK3RsvJzF9rmRpEV54UAQ3Le3MhTaxDN5dK9JTZWkKZl"
-    },
-    {
-      "id": "29899955779588777",
-      "title": "THEY WERE SO POOR, THEIR DAUGHTERS BECAME THE PRICE OF SURVIVAL — AND GOD DID NOT IGNORE THEIR CRIES.",
-      "date": "2026-11-29T10:43:30+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid09MF6BF3k6SLgwuYDVqWXEXcucsSHVKE4s8Cufu5P3VvRdDThaCK8fRLqLKy7hbxRl"
-    },
-    {
-      "id": "29899680759616279",
-      "title": "THE QUEEN REMEMBERED THE MAN BABYLON FORGOT: WHEN GOD INTERRUPTS THE PARTY AND NO ONE CAN EXPLAIN THE WRITING ON THE WALL",
-      "date": "2026-11-29T10:09:27+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0i83btgD8NBKsGV4ZZWKZrRrtVDeYarnWMQqSsWaXenQVQbMaeznKaHN8FjQ5Lcmil"
-    },
-    {
-      "id": "29899430019641353",
-      "title": "THE NIGHT A KING MOCKED GOD—AND NEVER LIVED TO SEE THE MORNING",
-      "date": "2026-11-29T09:38:56+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0ZozWC6ovYSDCS5B6FCDcsdGPYxg4YWm4mS8JMMnGLy4N5fEp2jUhMZhVLGPqibjFl"
-    },
-    {
-      "id": "29899283172989371",
-      "title": "HE HAD 18 WIVES AND 60 CONCUBINES—BUT ONE WOMAN HAD HIS HEART, AND HER SON WOULD INHERIT HIS THRONE.",
-      "date": "2026-11-29T09:19:53+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0No7WnVcMag4WZWpaUG8oTYtNeBWjHVFhHkTD8VR2r7iyzWXvjayZ7k3CRKUhsjCMl"
-    },
-    {
-      "id": "29898947356356286",
-      "title": "HE SLEPT WITH HIS FATHER’S WOMEN IN FRONT OF AN ENTIRE NATION—AND A TRUSTED ADVISER CALLED IT STRATEGY.",
-      "date": "2026-11-29T08:35:31+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0g6kgm1dBJCgakJy1b9gEy7K3KKuwEGbsnUvZGUhGT2FBUX4hXVeCaRNbjBTNAVstl"
-    },
-    {
-      "id": "29898792939705061",
-      "title": "HE SAID HE LOVED HER. THEN HE DESTROYED HER. GOD KNEW THE DIFFERENCE.",
-      "date": "2026-11-29T08:15:31+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid028kjRjyeoJ9yEPpeY9A2YRiNek2pouz1JmdvTE3wo5KUAYZEU59ELWeq6U5ZAqPVjl"
-    },
-    {
-      "id": "29898673703050318",
-      "title": "A PRINCE HAD A FRIEND WHO TAUGHT HIM HOW TO GET HIS HALF-SISTER ALONE.",
-      "date": "2026-11-29T08:00:28+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031k2ri27vcrBxfEq5EuwcigZ65p9oxL5zAyRz66a4YcmtPzun4PVbuN8SqWmchi9Jl"
-    },
-    {
-      "id": "29898497836401238",
-      "title": "DAVID SAID JONATHAN'S LOVE WAS MORE WONDERFUL THAN THE LOVE OF WOMEN—BUT WHAT DID HE REALLY MEAN?",
-      "date": "2026-11-29T07:37:19+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02hRkEAfp8NHf3kdSEo3TC8H8w5KuSr7asUo7faXQiSuc9X6Becbo2eyRnbRKiEfkFl"
-    },
-    {
-      "id": "29898055099778845",
-      "title": "THE KING WHO LOST HIS CLOTHES BEFORE HE LOST HIS CROWN: THE DISTURBING TRUTH ABOUT SAUL THAT EVERY CHRISTIAN NEEDS TO HEAR",
-      "date": "2026-11-29T06:35:12+00:00",
+      "id": "29907584692159219",
+      "title": "WHAT ARE YOU DOING WITH THE BODY JESUS DIED TO REDEEM?",
+      "date": "2026-11-30T01:53:14+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02GH2W3dpS8pMB8rxV2qmk929zc74PyxyJgAwm5WMRykSr3ZViLNKyKgztuXNQ6a8jl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid04EX5fMnysc3XmwR7FCz2ANw7Bh8Ps5SZEmDAwab7QMF6uMsvzw8Jt7iZE8sUrLAxl"
     },
     {
-      "id": "29897192483198440",
-      "title": "WHY DID DAVID HAVE TO STAY AWAY FROM WOMEN BEFORE HE COULD EAT GOD’S HOLY BREAD?",
-      "date": "2026-11-29T04:36:57+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02AVrtDeY6yBqhVHUiNegQ6XeFiKCyBYShctrBGqEnzVtHY5FXhjVZhycvZKafiM3ml"
-    },
-    {
-      "id": "29896850189899336",
-      "title": "THEY WORE THE GARMENTS OF GOD BUT SECRETLY DEFILED HIS SANCTUARY.",
-      "date": "2026-11-29T03:51:44+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0b4qP63aVve9bibwjJWkHK4JfSNJHcVcNPmETX7Z7ZfXynj6uk8uHHbAyJVscbumBl"
+      "id": "29906780042239684",
+      "title": "YOU NEVER TOUCHED HER. BUT JESUS SAID YOUR HEART COULD ALREADY BE GUILTY OF ADULTERY.",
+      "date": "2026-11-29T23:58:29+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0BxVuvhiW3kZcTctjFG7Ukg3F5eUYr7uKaycpxhUxytewJVZqEyDMdS9LV8tkK8wjl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-11-29T21:44:12Z",
-  "discovered": 17,
-  "processed": 17,
-  "discoveredLastRun": 17,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-11-30T03:24:33Z",
+  "discovered": 4,
+  "processed": 4,
+  "discoveredLastRun": 4,
+  "pagesScanned": 1,
   "latest": {
-    "id": "29902009019383453",
-    "title": "SHE TASTED LIKE HONEY, BUT HER PATH LED TO THE GRAVE: THE TERRIFYING TRUTH SOLOMON KNEW ABOUT TEMPTATION",
-    "date": "2026-11-29T14:28:16+00:00"
+    "id": "29907900215461000",
+    "title": "WHY DOES REVELATION CALL THE 144,000 VIRGINS? THE SHOCKING TRUTH BEHIND THE PEOPLE WHO FOLLOW THE LAMB",
+    "date": "2026-11-30T02:35:02+00:00"
   },
-  "lastImportCount": 15,
-  "lastImportAt": "2026-11-29T21:45:12Z",
+  "lastImportCount": 4,
+  "lastImportAt": "2026-11-30T03:25:17Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10520,
+  "structuredMetadata": 10524,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-1bcdf615aff80e2f85906751f8e51b109f4eef2e90db0753b4ca6fe6f749c0c0",
-  "statusGeneratedAt": "2026-11-29T21:45:12Z"
+  "contentRevision": "sha256-0509672f785b5cfe91d1a33013ca0d57a21cbff7fa5766dfa6e139546e96e95a",
+  "statusGeneratedAt": "2026-11-30T03:25:18Z"
 }
