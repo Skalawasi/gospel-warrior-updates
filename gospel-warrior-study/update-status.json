@@ -1,65 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 4 new public studies.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-11-30T03:25:17Z",
-  "lastSuccess": "2026-11-30T03:25:17Z",
-  "currentTotal": 10524,
-  "totalWords": 19002856,
+  "lastCheck": "2026-11-30T15:21:19Z",
+  "lastSuccess": "2026-11-30T15:21:19Z",
+  "currentTotal": 10529,
+  "totalWords": 19015537,
   "subjects": 17,
-  "addedLastRun": 4,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "29907900215461000",
-      "title": "WHY DOES REVELATION CALL THE 144,000 VIRGINS? THE SHOCKING TRUTH BEHIND THE PEOPLE WHO FOLLOW THE LAMB",
-      "date": "2026-11-30T02:35:02+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02gFP2XoMDD1rFETiviVRx2tPugZxHdtphAthXLSPzhuF4VEiEM9QicbVT7fosnGVUl"
+      "id": "29909968358587519",
+      "title": "THE FIRST MAN IN THE BIBLE RECORDED WITH TWO WIVES WAS ALSO A MAN WHO BOASTED ABOUT KILLING.",
+      "date": "2026-11-30T07:21:15+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jWkWKE4Qzzk9UZ5hKv9JCKVHLkvKbz3TPjkaDQYoXUKecf9R7PzwYpxpjmV2LNhYl"
     },
     {
-      "id": "29907777898806565",
-      "title": "THE ANGELS WERE WATCHING: Why Did Paul Say a Woman Should Have Authority Over Her Head?",
-      "date": "2026-11-30T02:19:25+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid032PGpF8V5C8Pnb5YRZthX6KbMrrwLeSBXpryBtFKuEPyb552kJCRZgQwQtB6K3hWnl"
+      "id": "29909928081924880",
+      "title": "WHO DID CAIN MARRY IF ADAM AND EVE WERE THE FIRST HUMAN COUPLE? THE ANSWER MANY NEVER NOTICED IN THE BIBLE",
+      "date": "2026-11-30T07:15:06+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0qfm2AyBqGdX43hVH9uGwWEZzwfHNAjTjo3WPTQ9mAwDHx1y1DrqjVbEXQBRewjpRl"
     },
     {
-      "id": "29907584692159219",
-      "title": "WHAT ARE YOU DOING WITH THE BODY JESUS DIED TO REDEEM?",
-      "date": "2026-11-30T01:53:14+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid04EX5fMnysc3XmwR7FCz2ANw7Bh8Ps5SZEmDAwab7QMF6uMsvzw8Jt7iZE8sUrLAxl"
+      "id": "29909892888595066",
+      "title": "GOD MADE GARMENTS OF SKIN FOR TWO PEOPLE WHO HAD JUST DISOBEYED HIM.",
+      "date": "2026-11-30T07:09:36+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0xoLarUNM1QvY46LKgrPUPtduQFMZPT28gLo486dvLVuV3uDHJtwA9j8GUQR1M8CFl"
     },
     {
-      "id": "29906780042239684",
-      "title": "YOU NEVER TOUCHED HER. BUT JESUS SAID YOUR HEART COULD ALREADY BE GUILTY OF ADULTERY.",
-      "date": "2026-11-29T23:58:29+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0BxVuvhiW3kZcTctjFG7Ukg3F5eUYr7uKaycpxhUxytewJVZqEyDMdS9LV8tkK8wjl"
+      "id": "29909833718600983",
+      "title": "ADAM AND EVE WERE COMPLETELY NAKED BEFORE EACH OTHER—WHY DID THEY FEEL NO SHAME?",
+      "date": "2026-11-30T07:01:29+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03548iVkLbTa4vWtMGEvPLBEto4dH5KU96U5EF4JcYSVfrm8YJZsEKAXn18sJVJCRjl"
+    },
+    {
+      "id": "29908588215392200",
+      "title": "THE PROSTITUTE AND THE BRIDE: THE TWO WOMEN IN REVELATION THAT REVEAL WHERE YOUR HEART TRULY BELONGS",
+      "date": "2026-11-30T04:04:50+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03GAfa1zNgAVPaNWCQWDvbD2VbSiyY1ppPZjsrqtGyv1oakERZrmTqod1PaRyt6JKl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-11-30T03:24:33Z",
-  "discovered": 4,
-  "processed": 4,
-  "discoveredLastRun": 4,
+  "lastCheckStarted": "2026-11-30T15:20:28Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "29907900215461000",
-    "title": "WHY DOES REVELATION CALL THE 144,000 VIRGINS? THE SHOCKING TRUTH BEHIND THE PEOPLE WHO FOLLOW THE LAMB",
-    "date": "2026-11-30T02:35:02+00:00"
+    "id": "29909968358587519",
+    "title": "THE FIRST MAN IN THE BIBLE RECORDED WITH TWO WIVES WAS ALSO A MAN WHO BOASTED ABOUT KILLING.",
+    "date": "2026-11-30T07:21:15+00:00"
   },
-  "lastImportCount": 4,
-  "lastImportAt": "2026-11-30T03:25:17Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2026-11-30T15:21:19Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10524,
+  "structuredMetadata": 10529,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-0509672f785b5cfe91d1a33013ca0d57a21cbff7fa5766dfa6e139546e96e95a",
-  "statusGeneratedAt": "2026-11-30T03:25:18Z"
+  "contentRevision": "sha256-068e22821dee48a8e920766fc100c70f31d47ca101bd4296f9e283af8efcff73",
+  "statusGeneratedAt": "2026-11-30T15:21:19Z"
 }
