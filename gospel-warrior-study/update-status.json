@@ -1,72 +1,170 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 19 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-11-30T15:21:19Z",
-  "lastSuccess": "2026-11-30T15:21:19Z",
-  "currentTotal": 10529,
-  "totalWords": 19015537,
+  "lastCheck": "2026-12-01T06:50:25Z",
+  "lastSuccess": "2026-12-01T06:50:25Z",
+  "currentTotal": 10548,
+  "totalWords": 19069373,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 19,
   "recentAdded": [
     {
-      "id": "29909968358587519",
-      "title": "THE FIRST MAN IN THE BIBLE RECORDED WITH TWO WIVES WAS ALSO A MAN WHO BOASTED ABOUT KILLING.",
-      "date": "2026-11-30T07:21:15+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jWkWKE4Qzzk9UZ5hKv9JCKVHLkvKbz3TPjkaDQYoXUKecf9R7PzwYpxpjmV2LNhYl"
-    },
-    {
-      "id": "29909928081924880",
-      "title": "WHO DID CAIN MARRY IF ADAM AND EVE WERE THE FIRST HUMAN COUPLE? THE ANSWER MANY NEVER NOTICED IN THE BIBLE",
-      "date": "2026-11-30T07:15:06+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0qfm2AyBqGdX43hVH9uGwWEZzwfHNAjTjo3WPTQ9mAwDHx1y1DrqjVbEXQBRewjpRl"
-    },
-    {
-      "id": "29909892888595066",
-      "title": "GOD MADE GARMENTS OF SKIN FOR TWO PEOPLE WHO HAD JUST DISOBEYED HIM.",
-      "date": "2026-11-30T07:09:36+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0xoLarUNM1QvY46LKgrPUPtduQFMZPT28gLo486dvLVuV3uDHJtwA9j8GUQR1M8CFl"
-    },
-    {
-      "id": "29909833718600983",
-      "title": "ADAM AND EVE WERE COMPLETELY NAKED BEFORE EACH OTHER—WHY DID THEY FEEL NO SHAME?",
-      "date": "2026-11-30T07:01:29+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03548iVkLbTa4vWtMGEvPLBEto4dH5KU96U5EF4JcYSVfrm8YJZsEKAXn18sJVJCRjl"
-    },
-    {
-      "id": "29908588215392200",
-      "title": "THE PROSTITUTE AND THE BRIDE: THE TWO WOMEN IN REVELATION THAT REVEAL WHERE YOUR HEART TRULY BELONGS",
-      "date": "2026-11-30T04:04:50+00:00",
+      "id": "29921765200741168",
+      "title": "“IF YOU HURT MY DAUGHTERS, GOD WILL KNOW”: THE BIBLICAL WARNING EVERY HUSBAND NEEDS TO HEAR",
+      "date": "2026-12-01T06:21:25+00:00",
       "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03GAfa1zNgAVPaNWCQWDvbD2VbSiyY1ppPZjsrqtGyv1oakERZrmTqod1PaRyt6JKl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jWkXkThWqaM9icwmVBMiEZieLHxwULayCX2mhYzT5LwaimziFeypmAKiaAB8DqHsl"
+    },
+    {
+      "id": "29920783510839337",
+      "title": "SHE TRADED A NIGHT WITH HER HUSBAND FOR A HANDFUL OF ROOTS—BUT GOD WAS ABOUT TO EXPOSE WHAT HER HEART TRULY NEEDED",
+      "date": "2026-12-01T04:28:17+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02X8avRiZZt6kQmLmXZPLnuXdH13cgazraq8njvmTCDp5rA6jddpoSReUrjD2G5TkTl"
+    },
+    {
+      "id": "29920660274184994",
+      "title": "TWO SISTERS. ONE HUSBAND. A WAR FOR LOVE THAT NEITHER COULD WIN.",
+      "date": "2026-12-01T04:14:48+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02XouEEgGS6KUTCoaZVSdmP7tns46j7QanaYJCMBJkcfLQWrKwrsniGBvC9UHULkTnl"
+    },
+    {
+      "id": "29920448647539490",
+      "title": "SHE ALREADY HAD FOUR SONS—BUT STILL FELT LIKE SHE WAS LOSING.",
+      "date": "2026-12-01T03:51:33+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cxhZbBDp7T2aHRmt54tYQMxPC8LMzPmZDx8HuuT1esDeERhBdFWjDiyvRCxaJ8uCl"
+    },
+    {
+      "id": "29920328924218129",
+      "title": "SHE WANTED A CHILD SO DESPERATELY THAT SHE GAVE HER HUSBAND ANOTHER WOMAN—WHEN PAIN MAKES US DO WHAT FAITH SHOULD HAVE TAUGHT US TO WAIT FOR",
+      "date": "2026-12-01T03:38:57+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FqaiksWD6QCzKyEn2o78r97XDHMK8xTR79CqZeMrr1aS2EfMWLQtneBqEagRe171l"
+    },
+    {
+      "id": "29920253317559023",
+      "title": "SHE NAMED HER BABY AFTER THE LOVE SHE NEVER RECEIVED.",
+      "date": "2026-12-01T03:30:47+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CNCUs9moBYZ1FUutvDfdUXaaJH8haYjPbSh8SSXAuj19AyJbEUwZizX6Z52unZXul"
+    },
+    {
+      "id": "29920138710903817",
+      "title": "HE LOVED HER SISTER, BUT GOD SAW HER TEARS: THE WOMAN WHO WAS NEVER HIS FIRST CHOICE",
+      "date": "2026-12-01T03:19:02+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02hdDLoBhZgkRqBx4qBgVPescMLTswBrUoSVG8g5xMaxbxDjtN4sChJ3MCHL5jfHYnl"
+    },
+    {
+      "id": "29919364497647905",
+      "title": "HE WORKED SEVEN YEARS FOR THE WOMAN HE LOVED. BUT GOD SAW THE WOMAN NOBODY WANTED.",
+      "date": "2026-12-01T01:52:29+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VapHEM4zC4zwSFvhGZx8q1AmBJuu8Bt55gLanuxai8DEf7d4tfRiRaUnfyF6JjF1l"
+    },
+    {
+      "id": "29919217767662578",
+      "title": "ISAAC MARRIED HER BEFORE HE LOVED HER—AND WHAT HAPPENED NEXT EXPOSES SOMETHING OUR GENERATION HAS FORGOTTEN ABOUT LOVE",
+      "date": "2026-12-01T01:36:25+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02VbMtg8whQRiw4fXFXWWtxvTsGy1Wh3fbE6QgETfcC1w1C2F9e9hUpaauuhutLH3ql"
+    },
+    {
+      "id": "29919044224346599",
+      "title": "SHE SLEPT WITH HER OWN FATHER. GENERATIONS LATER, HER BLOODLINE ENTERED THE FAMILY TREE OF JESUS CHRIST.",
+      "date": "2026-12-01T01:17:01+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0w3zV3dcbKX4VR52P2hqYmo59wQQgcTAS6URP2SG9FnkrtryHo8BPNvYR7nWyMZUGl"
+    },
+    {
+      "id": "29915919814659040",
+      "title": "LOT’S DAUGHTERS THOUGHT THERE WAS NO MAN LEFT FOR THEM—BUT WHAT IF FEAR MADE THEM BELIEVE A LIE?",
+      "date": "2026-11-30T18:41:49+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0mjBbQ2Ae2sbZTTK1E17eKcD5TLNGR9JnSvnB54N3rTHYP78CwpYfGjr1EWm3WELLl"
+    },
+    {
+      "id": "29915784878005867",
+      "title": "WHY DID LOT OFFER HIS OWN DAUGHTERS TO A MOB? WHEN THE MAN WHO SHOULD PROTECT YOU BECOMES THE ONE WHO BETRAYS YOU",
+      "date": "2026-11-30T18:26:20+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021ayCqf1tqSQ2z761iLLJQ67x3H54cbrMpYVvF38hwnNYfjxGBbwaJw2vMwiFoZtFl"
+    },
+    {
+      "id": "29915516271366061",
+      "title": "SHE WAS 90. HER WOMB WAS BEYOND CHILDBEARING. THEN GOD ASKED A QUESTION THAT SHATTERED EVERY HUMAN LIMITATION.",
+      "date": "2026-11-30T17:56:17+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0RLDgrisswFDqwMfFQTC2xTuNmdSgyaDmGe1o4hSFfyKzgLD8HePYG7NmGDRKpByyl"
+    },
+    {
+      "id": "29915179781399710",
+      "title": "GOD CHOSE ISAAC… BUT HE NEVER FORGOT ISHMAEL.",
+      "date": "2026-11-30T17:19:18+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02h395MxDt31SA8nPtvnbKLdtdT6P5rWVmysAX3rFwFqgksWoPL2AHZzLg8f7Vfj7sl"
+    },
+    {
+      "id": "29914867064764315",
+      "title": "“YOU ARE A DEAD MAN”: WHY GOD THREATENED A KING FOR TAKING ANOTHER MAN’S WIFE—EVEN WHEN HE DIDN’T KNOW",
+      "date": "2026-11-30T16:45:05+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0wDpZVsYJscxW2QZZd38Rsj78jx4hXc7Efgv7zdvcAgHgQgCmBwiXm35xE1m5eLd2l"
+    },
+    {
+      "id": "29914640481453640",
+      "title": "ABRAHAM WAS WILLING TO RISK HIS WIFE TO SAVE HIMSELF. AND GOD STILL CALLED HIM.",
+      "date": "2026-11-30T16:21:00+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02BhknebCxxnQrbMbCLYdy44zueB1ciNCjfVFrxzpSjvqNeV6ax6JBoQh8D2uJHH3ul"
+    },
+    {
+      "id": "29914556404795381",
+      "title": "HAM SINNED. CANAAN WAS CURSED. BUT WHY WOULD GOD ALLOW THE SON TO CARRY THE CONSEQUENCES OF HIS FATHER'S SHAME?",
+      "date": "2026-11-30T16:12:14+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid034GGP9rzMPGKyVwgTyrzPomSxFdkJ9NYYh7GX43wN7tajcJ1ijRrkx1oXQVCyvwQVl"
+    },
+    {
+      "id": "29914336324817389",
+      "title": "WHAT DID HAM REALLY DO TO NOAH? THE DISTURBING QUESTION BEHIND ONE OF THE BIBLE’S MOST MISUNDERSTOOD CURSES",
+      "date": "2026-11-30T15:49:42+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02sX7WsSUL77C7wL32EUqD8LpdCm4RkxLEXBY6Xs57JYa3wv1pSYh8MAXwkfbivRmdl"
+    },
+    {
+      "id": "29914265478157807",
+      "title": "THE NEPHILIM: WHAT REALLY HAPPENED WHEN THE SONS OF GOD TOOK HUMAN WIVES?",
+      "date": "2026-11-30T15:42:24+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0UTHmYkEDAs9jtDkzRcjBMeWw1ucP8iEcA8NNg1ZA3kQ43BjMKvAyC6ri35E7Q61Wl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-11-30T15:20:28Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-01T06:49:13Z",
+  "discovered": 19,
+  "processed": 19,
+  "discoveredLastRun": 19,
+  "pagesScanned": 2,
   "latest": {
-    "id": "29909968358587519",
-    "title": "THE FIRST MAN IN THE BIBLE RECORDED WITH TWO WIVES WAS ALSO A MAN WHO BOASTED ABOUT KILLING.",
-    "date": "2026-11-30T07:21:15+00:00"
+    "id": "29921765200741168",
+    "title": "“IF YOU HURT MY DAUGHTERS, GOD WILL KNOW”: THE BIBLICAL WARNING EVERY HUSBAND NEEDS TO HEAR",
+    "date": "2026-12-01T06:21:25+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-11-30T15:21:19Z",
+  "lastImportCount": 19,
+  "lastImportAt": "2026-12-01T06:50:25Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10529,
+  "structuredMetadata": 10548,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-068e22821dee48a8e920766fc100c70f31d47ca101bd4296f9e283af8efcff73",
-  "statusGeneratedAt": "2026-11-30T15:21:19Z"
+  "contentRevision": "sha256-648cefa5353cff75a8474d94fd2b78aae7094a772b48024d481404b81c373821",
+  "statusGeneratedAt": "2026-12-01T06:50:26Z"
 }
