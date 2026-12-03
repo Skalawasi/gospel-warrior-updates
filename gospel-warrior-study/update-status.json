@@ -1,156 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 17 new public studies.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-02T04:25:08Z",
-  "lastSuccess": "2026-12-02T04:25:08Z",
-  "currentTotal": 10565,
-  "totalWords": 19115939,
+  "lastCheck": "2026-12-03T04:57:41Z",
+  "lastSuccess": "2026-12-03T04:57:41Z",
+  "currentTotal": 10567,
+  "totalWords": 19120879,
   "subjects": 17,
-  "addedLastRun": 17,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "29931098226474532",
-      "title": "WILL SMOKERS AND VAPERS GO TO HEAVEN? THE ANSWER MAY EXPOSE SOMETHING DEEPER THAN YOUR ADDICTION.",
-      "date": "2026-12-01T23:11:09+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0ApD8sPWc3YnwxvDXkTkHYwtYj91J2oiKAHvnoEtSaccUEnaAe1kq57fxnNrJvGu6l"
+      "id": "29940345695549785",
+      "title": "THE SONG YOU KEEP PLAYING MAY BE SHAPING THE SOUL YOU KEEP PRAYING FOR",
+      "date": "2026-12-02T15:45:36+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0cPwSXJctYwgigLa7G32MwFJKTdRHpzDj13tte6g4dDyLxXS6qzHC8fUuqnKXHCLwl"
     },
     {
-      "id": "29931058003145221",
-      "title": "CAN YOU DRINK ALCOHOL AND STILL BE A FAITHFUL CHRISTIAN? THE ANSWER MAY EXPOSE SOMETHING DEEPER THAN WHAT’S IN YOUR GLASS.",
-      "date": "2026-12-01T23:06:40+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0X8b2mQjvzQzT72Yeq5F79UJfshpNKVNmZbLPSZmoMo56VpiLg4o2txnQqbDH5kMdl"
-    },
-    {
-      "id": "29928515446732810",
-      "title": "YOU STOPPED WATCHING PORN. BUT WHAT ABOUT WHAT YOU STILL DO IN SECRET?",
-      "date": "2026-12-01T18:07:28+00:00",
+      "id": "29937805045803850",
+      "title": "YOU NEVER TOUCHED ANOTHER PERSON… BUT WERE YOU STILL UNFAITHFUL? WHAT JESUS REALLY SAYS ABOUT WATCHING PORN",
+      "date": "2026-12-02T11:47:57+00:00",
       "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0GKDJ3P6Hp2is4dWxKQvLDfG4ZyVhXgGh6AiiuHSgWnpha7bVHwBcr26jfrThS1K6l"
-    },
-    {
-      "id": "29928421356742219",
-      "title": "IS YOUR TATTOO A SIN… OR HAVE WE BEEN CONDEMNING PEOPLE FOR SOMETHING GOD NEVER FORBADE CHRISTIANS TO DO?",
-      "date": "2026-12-01T17:56:58+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02V5138GQYzcD8JcFTCE3QgBNYNzdsDmEkMqcPg4zTCnN2zpYT3B1gBAQJycSCFzyrl"
-    },
-    {
-      "id": "29927999136784441",
-      "title": "GOD FORBADE A MAN FROM TAKING HIS BROTHER’S WIFE—THEN COMMANDED IT. DID GOD CONTRADICT HIMSELF?",
-      "date": "2026-12-01T17:11:59+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02hrRpzBJVhUUwPu6JWyWM3asZqr6VzzCqmQg8Ys4kDLQLukBwcCCwXDFzu3ZRqgKal"
-    },
-    {
-      "id": "29927600536824301",
-      "title": "THE BIBLE FORBADE A MAN FROM UNCOVERING HIS MOTHER’S NAKEDNESS—BUT WHAT GOD WAS PROTECTING GOES FAR DEEPER THAN YOU THINK",
-      "date": "2026-12-01T16:32:25+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0ezsEgvPDt59ASRxWp9SM9dps7k8tj9d2Mc5phvwQEfCy7LRhfjSwuyyDJeoW83sLl"
-    },
-    {
-      "id": "29927447900172898",
-      "title": "TWO MEN FOUGHT. A PREGNANT WOMAN SUFFERED. AND GOD DEMANDED JUSTICE.",
-      "date": "2026-12-01T16:17:10+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0ij1vW9A2CaB9dhAM6Jq9jfnHDqcPgstpGipxmDptvfL6eXf5zzZELmkjcMLoHHol"
-    },
-    {
-      "id": "29927270450190643",
-      "title": "HE COULD WALK FREE… BUT HIS WIFE AND CHILDREN HAD TO STAY BEHIND.",
-      "date": "2026-12-01T15:59:55+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02LRQ6UBGb9z6MQ1tx1gmCk6kxB2F1qMCUpVWFrJLAcnzuencCe4F8TZzEJ7fweLM7l"
-    },
-    {
-      "id": "29926343656949989",
-      "title": "GOD NAMED THE WOMAN HISTORY ALMOST FORGOT — AND HER FAMILY CONNECTIONS REVEAL SOMETHING EXTRAORDINARY",
-      "date": "2026-12-01T14:28:44+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02TkE5aZBtWezd9Qeowys5FkpaokNpsE1xnQzuuPfMG8VgFQqsXYKLcwkDe6pdkevml"
-    },
-    {
-      "id": "29926275553623466",
-      "title": "PHARAOH ORDERED HER BABY TO BE THROWN INTO THE NILE. SHE PUT HIM IN THE WATER—BUT REFUSED TO LET DEATH HAVE THE FINAL WORD.",
-      "date": "2026-12-01T14:22:14+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0Xb1uQTPPf7io13Jfcc8WzGtdfydi7a826LfVQho5aW51vMxtgAtTSYphLnaD1aX5l"
-    },
-    {
-      "id": "29925870060330682",
-      "title": "SHE TEMPTED HIM EVERY DAY. HE WOULD RATHER LOSE EVERYTHING THAN BETRAY GOD.",
-      "date": "2026-12-01T13:41:27+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0t6rs4XDxF5QQmfRKqo2ApwTe27DDb3foEXcFYHAqUWuJTn53koWwPj2Z6b274iSZl"
-    },
-    {
-      "id": "29925806310337057",
-      "title": "HE WAS READY TO CONDEMN HER—UNTIL THE EVIDENCE EXPOSED HIS OWN SIN.",
-      "date": "2026-12-01T13:35:18+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eoHkeDUx3S5zFGEksz3sfU3Q2DSUwJJKDQvrBUXHuhVu8FaL6SLczQrj8XD2iULHl"
-    },
-    {
-      "id": "29925697807014574",
-      "title": "TAMAR TOOK OFF HER WIDOW’S CLOTHES AND WAITED FOR HER FATHER-IN-LAW—BUT THE REAL SCANDAL WAS NOT WHAT EVERYONE THOUGHT.",
-      "date": "2026-12-01T13:24:48+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02vAZ3iBsgTxLPkYTNfWZTnViRHMfADqSSXRWetnXq6UurE73xJ4M1Qmd9pgoAd9WFl"
-    },
-    {
-      "id": "29925627740354914",
-      "title": "THE DEVIL QUOTED SCRIPTURE, TOO.",
-      "date": "2026-12-01T13:18:05+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZGecARDkBusXiez3GZSUMY6Wm4xhvU1x4AeQtnf9FMWbAQuAC9JAxjXifwqD7vkCl"
-    },
-    {
-      "id": "29925501500367538",
-      "title": "JUDAH CHOSE HIS OWN WIFE. THEN HE CHOSE HIS SON’S. BUT HE NEVER SAW WHAT GOD WAS ABOUT TO REWRITE.",
-      "date": "2026-12-01T13:06:19+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02FfyH33pyonSu1AXpbkTvgYm2DzF1Q3neug1BqeQxVdko8yvxAh31PXcQQRPw9NS1l"
-    },
-    {
-      "id": "29923926233858398",
-      "title": "HE VIOLATED HER. THEN HE OFFERED TO PAY ANY PRICE TO MAKE HER HIS WIFE.",
-      "date": "2026-12-01T10:28:18+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02be31jNgE5L7ppFhUQ21RneLiy826RrGg32Mz5U7TXDoS4gESm93riMyYBuhaByisl"
-    },
-    {
-      "id": "29923859253865096",
-      "title": "JACOB PUT HIS LEAST FAVORED FAMILY MEMBERS IN FRONT OF DANGER—BUT JESUS PUT HIMSELF IN FRONT OF US.",
-      "date": "2026-12-01T10:21:17+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid038Az9rbpUgE8Yttj8hquHMnj89z2rzpW6FdxrJErmG6JjcGxGaT4NepXRUBsHGgCjl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZZgjt2xb1ewtbytkygXwLXZ9rfpjQMXU7MQWhK6ha7N88E8K9kkZqw6QgBCPXNnVl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-02T04:23:59Z",
-  "discovered": 17,
-  "processed": 17,
-  "discoveredLastRun": 17,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-12-03T04:56:49Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
+  "pagesScanned": 1,
   "latest": {
-    "id": "29931098226474532",
-    "title": "WILL SMOKERS AND VAPERS GO TO HEAVEN? THE ANSWER MAY EXPOSE SOMETHING DEEPER THAN YOUR ADDICTION.",
-    "date": "2026-12-01T23:11:09+00:00"
+    "id": "29940345695549785",
+    "title": "THE SONG YOU KEEP PLAYING MAY BE SHAPING THE SOUL YOU KEEP PRAYING FOR",
+    "date": "2026-12-02T15:45:36+00:00"
   },
-  "lastImportCount": 17,
-  "lastImportAt": "2026-12-02T04:25:08Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-03T04:57:41Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10565,
+  "structuredMetadata": 10567,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-c457e0ad9376299be5b4a303a95ee1bb1e29b9fffeb64ba1742bc06c5c01b768",
-  "statusGeneratedAt": "2026-12-02T04:25:08Z"
+  "contentRevision": "sha256-d17a5ce1aca2a7a44f8ee2e07aab6a8fc68fb3cde25455e2f9322541b3bc1ec3",
+  "statusGeneratedAt": "2026-12-03T04:57:41Z"
 }
