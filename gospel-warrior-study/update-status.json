@@ -1,51 +1,100 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 9 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-03T04:57:41Z",
-  "lastSuccess": "2026-12-03T04:57:41Z",
-  "currentTotal": 10567,
-  "totalWords": 19120879,
+  "lastCheck": "2026-12-04T05:55:34Z",
+  "lastSuccess": "2026-12-04T05:55:34Z",
+  "currentTotal": 10576,
+  "totalWords": 19147161,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 9,
   "recentAdded": [
     {
-      "id": "29940345695549785",
-      "title": "THE SONG YOU KEEP PLAYING MAY BE SHAPING THE SOUL YOU KEEP PRAYING FOR",
-      "date": "2026-12-02T15:45:36+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0cPwSXJctYwgigLa7G32MwFJKTdRHpzDj13tte6g4dDyLxXS6qzHC8fUuqnKXHCLwl"
+      "id": "29954629714121383",
+      "title": "THE KISS THAT COULD COST YOU MORE THAN YOU THINK: Is Kissing Before Marriage Crossing God's Boundaries?",
+      "date": "2026-12-03T19:06:14+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02nmaTo3qMBshy6vftksMsk68duxGmfYge9xRceZoTvpbP584KGy5TpEmb6k2QsTwol"
     },
     {
-      "id": "29937805045803850",
-      "title": "YOU NEVER TOUCHED ANOTHER PERSON… BUT WERE YOU STILL UNFAITHFUL? WHAT JESUS REALLY SAYS ABOUT WATCHING PORN",
-      "date": "2026-12-02T11:47:57+00:00",
+      "id": "29954254184158936",
+      "title": "YOU SHARE A HOME, BUT NOT A MARRIAGE BED. DOES GOD STILL CALL IT SIN?",
+      "date": "2026-12-03T18:24:23+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02xQWpzJZtainPPQrVs3rh8Qk6KFQ9zHmeo4XsocJWeVkVhTfSrHWTWfxYafAjsrb2l"
+    },
+    {
+      "id": "29954080940842927",
+      "title": "YOU HAD SEX BEFORE MARRIAGE. DOES GOD STILL WANT YOU?",
+      "date": "2026-12-03T18:05:02+00:00",
       "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZZgjt2xb1ewtbytkygXwLXZ9rfpjQMXU7MQWhK6ha7N88E8K9kkZqw6QgBCPXNnVl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PiC41AcKy3sNru2hZaXNjWg4QJkmMQZbQfSNtJGq1LVEuSqxzRAujMjyVELUGGQEl"
+    },
+    {
+      "id": "29954035097514178",
+      "title": "YOU BEGGED GOD TO FORGIVE YOU LAST NIGHT. SO WHY ARE YOU FALLING INTO LUST AGAIN TODAY?",
+      "date": "2026-12-03T17:59:50+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eax68FkpVbn9bKbSS28aqbbgUdbNmzjTWqsXF5dcrbnMN52tXd6YmW2RAPyCMt18l"
+    },
+    {
+      "id": "29953980310852990",
+      "title": "IS IT A SIN TO HAVE SEXUAL THOUGHTS ABOUT SOMEONE YOU LOVE? The Truth About Desire, Lust, and the Heart That God Sees",
+      "date": "2026-12-03T17:53:33+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0AfNAbuwGCpEU2ZEcRgWU39eVoq6kyftjtyma5b2j7B2wVuTmPbUDeb9Qui9Xajhol"
+    },
+    {
+      "id": "29953447534239601",
+      "title": "YOUR CHILD WANTS CANDY. THE WORLD CELEBRATES DARKNESS. WHAT SHOULD A CHRISTIAN DO ABOUT HALLOWEEN?",
+      "date": "2026-12-03T16:55:35+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0F67qaPKQoakZeY2QehCncZtAmsvRMDHgoUSErXUsc5NfYoQTkFrB9dbgxAzpA3F6l"
+    },
+    {
+      "id": "29953225687595119",
+      "title": "IS IT A SIN TO SWEAR WHEN YOU’RE ANGRY? WHAT YOUR MOUTH REVEALS ABOUT THE CONDITION OF YOUR SOUL",
+      "date": "2026-12-03T16:32:54+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031CFjVDh1fAbGXds1WsxpzWXNkJt9nGcaMXWmisvmgEXAioqHi7XY7UYLkunaMqJLl"
+    },
+    {
+      "id": "29951044354479919",
+      "title": "YOU WON THE JACKPOT, GAVE GOD HIS SHARE… BUT DID YOU REALLY HONOR HIM?",
+      "date": "2026-12-03T12:57:20+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid06aNxUtXDoTWTrDyJam4dGYFMahp9eqVKdKMmG3346qAQL7KwnSnPVemCXZJswq7Gl"
+    },
+    {
+      "id": "29950893367828351",
+      "title": "PIERCED SKIN, UNPIERCED HEART: Does God Really Condemn Christians Who Have Piercings?",
+      "date": "2026-12-03T12:41:45+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02t5SXvNS2G9goE2FFbMkWjMv1KG9hwwwnNqgjyAPwMTNnXjK43tkiYUu9pqqNVCQrl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-03T04:56:49Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-04T05:54:46Z",
+  "discovered": 9,
+  "processed": 9,
+  "discoveredLastRun": 9,
+  "pagesScanned": 2,
   "latest": {
-    "id": "29940345695549785",
-    "title": "THE SONG YOU KEEP PLAYING MAY BE SHAPING THE SOUL YOU KEEP PRAYING FOR",
-    "date": "2026-12-02T15:45:36+00:00"
+    "id": "29954629714121383",
+    "title": "THE KISS THAT COULD COST YOU MORE THAN YOU THINK: Is Kissing Before Marriage Crossing God's Boundaries?",
+    "date": "2026-12-03T19:06:14+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-03T04:57:41Z",
+  "lastImportCount": 9,
+  "lastImportAt": "2026-12-04T05:55:34Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10567,
+  "structuredMetadata": 10576,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-d17a5ce1aca2a7a44f8ee2e07aab6a8fc68fb3cde25455e2f9322541b3bc1ec3",
-  "statusGeneratedAt": "2026-12-03T04:57:41Z"
+  "contentRevision": "sha256-28a3c9e21195241ac32ef99c6e97602d1ed7b9423aa2b7ec24590b4c16b6fcb7",
+  "statusGeneratedAt": "2026-12-04T05:55:34Z"
 }
