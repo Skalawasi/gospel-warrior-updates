@@ -1,100 +1,65 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 9 new public studies.",
+  "message": "Added 4 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-04T05:55:34Z",
-  "lastSuccess": "2026-12-04T05:55:34Z",
-  "currentTotal": 10576,
-  "totalWords": 19147161,
+  "lastCheck": "2026-12-04T14:45:59Z",
+  "lastSuccess": "2026-12-04T14:45:59Z",
+  "currentTotal": 10580,
+  "totalWords": 19158047,
   "subjects": 17,
-  "addedLastRun": 9,
+  "addedLastRun": 4,
   "recentAdded": [
     {
-      "id": "29954629714121383",
-      "title": "THE KISS THAT COULD COST YOU MORE THAN YOU THINK: Is Kissing Before Marriage Crossing God's Boundaries?",
-      "date": "2026-12-03T19:06:14+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02nmaTo3qMBshy6vftksMsk68duxGmfYge9xRceZoTvpbP584KGy5TpEmb6k2QsTwol"
-    },
-    {
-      "id": "29954254184158936",
-      "title": "YOU SHARE A HOME, BUT NOT A MARRIAGE BED. DOES GOD STILL CALL IT SIN?",
-      "date": "2026-12-03T18:24:23+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02xQWpzJZtainPPQrVs3rh8Qk6KFQ9zHmeo4XsocJWeVkVhTfSrHWTWfxYafAjsrb2l"
-    },
-    {
-      "id": "29954080940842927",
-      "title": "YOU HAD SEX BEFORE MARRIAGE. DOES GOD STILL WANT YOU?",
-      "date": "2026-12-03T18:05:02+00:00",
+      "id": "29964280089823012",
+      "title": "CAN YOU STRUGGLE WITH SAME-SEX ATTRACTION AND STILL BELONG TO JESUS?",
+      "date": "2026-12-04T14:41:03+00:00",
       "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PiC41AcKy3sNru2hZaXNjWg4QJkmMQZbQfSNtJGq1LVEuSqxzRAujMjyVELUGGQEl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0gMcFzkU2kdinEYwG5KFvk2JeYX7iwMCrnEJuF6bTo2jDY1ShK5tegdyycX3QnUBYl"
     },
     {
-      "id": "29954035097514178",
-      "title": "YOU BEGGED GOD TO FORGIVE YOU LAST NIGHT. SO WHY ARE YOU FALLING INTO LUST AGAIN TODAY?",
-      "date": "2026-12-03T17:59:50+00:00",
+      "id": "29964183939832627",
+      "title": "IS ORAL SEX WITHIN MARRIAGE A SIN? What the Bible Actually Says About the Bedroom That Many Christians Are Afraid to Discuss",
+      "date": "2026-12-04T14:32:34+00:00",
       "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eax68FkpVbn9bKbSS28aqbbgUdbNmzjTWqsXF5dcrbnMN52tXd6YmW2RAPyCMt18l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02H9vMcFiux5JkNbNndYpCnfkmfHVDfxUH3cFN6G19YzpcpQk41thfVLPc3zEcfLEQl"
     },
     {
-      "id": "29953980310852990",
-      "title": "IS IT A SIN TO HAVE SEXUAL THOUGHTS ABOUT SOMEONE YOU LOVE? The Truth About Desire, Lust, and the Heart That God Sees",
-      "date": "2026-12-03T17:53:33+00:00",
+      "id": "29964119026505785",
+      "title": "IS IT A SIN FOR MARRIED COUPLES TO USE SEX TOYS? WHAT GOD NEVER SAID—AND WHAT CHRISTIANS MUST NEVER IGNORE",
+      "date": "2026-12-04T14:26:16+00:00",
       "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0AfNAbuwGCpEU2ZEcRgWU39eVoq6kyftjtyma5b2j7B2wVuTmPbUDeb9Qui9Xajhol"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08Bs2ANaJVFZfF6UwCZWSSC3xhejzKDVxKp96BFAjGvzGfA1pZr2n36KALGuFfxwal"
     },
     {
-      "id": "29953447534239601",
-      "title": "YOUR CHILD WANTS CANDY. THE WORLD CELEBRATES DARKNESS. WHAT SHOULD A CHRISTIAN DO ABOUT HALLOWEEN?",
-      "date": "2026-12-03T16:55:35+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0F67qaPKQoakZeY2QehCncZtAmsvRMDHgoUSErXUsc5NfYoQTkFrB9dbgxAzpA3F6l"
-    },
-    {
-      "id": "29953225687595119",
-      "title": "IS IT A SIN TO SWEAR WHEN YOU’RE ANGRY? WHAT YOUR MOUTH REVEALS ABOUT THE CONDITION OF YOUR SOUL",
-      "date": "2026-12-03T16:32:54+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031CFjVDh1fAbGXds1WsxpzWXNkJt9nGcaMXWmisvmgEXAioqHi7XY7UYLkunaMqJLl"
-    },
-    {
-      "id": "29951044354479919",
-      "title": "YOU WON THE JACKPOT, GAVE GOD HIS SHARE… BUT DID YOU REALLY HONOR HIM?",
-      "date": "2026-12-03T12:57:20+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid06aNxUtXDoTWTrDyJam4dGYFMahp9eqVKdKMmG3346qAQL7KwnSnPVemCXZJswq7Gl"
-    },
-    {
-      "id": "29950893367828351",
-      "title": "PIERCED SKIN, UNPIERCED HEART: Does God Really Condemn Christians Who Have Piercings?",
-      "date": "2026-12-03T12:41:45+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02t5SXvNS2G9goE2FFbMkWjMv1KG9hwwwnNqgjyAPwMTNnXjK43tkiYUu9pqqNVCQrl"
+      "id": "29964009859850035",
+      "title": "CAN YOU BE FILLED WITH THE HOLY SPIRIT AND STILL STRUGGLE WITH PORN? THE SIN YOU HIDE AND THE SAVIOR WHO STILL SEES YOU",
+      "date": "2026-12-04T14:15:45+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid06gVfvEnbnuKSGStFLpYyKqtFg1MixdJjsyZjd3So9CKcictCAE18UJhZGGfyPk6Ml"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-04T05:54:46Z",
-  "discovered": 9,
-  "processed": 9,
-  "discoveredLastRun": 9,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-12-04T14:45:04Z",
+  "discovered": 4,
+  "processed": 4,
+  "discoveredLastRun": 4,
+  "pagesScanned": 1,
   "latest": {
-    "id": "29954629714121383",
-    "title": "THE KISS THAT COULD COST YOU MORE THAN YOU THINK: Is Kissing Before Marriage Crossing God's Boundaries?",
-    "date": "2026-12-03T19:06:14+00:00"
+    "id": "29964280089823012",
+    "title": "CAN YOU STRUGGLE WITH SAME-SEX ATTRACTION AND STILL BELONG TO JESUS?",
+    "date": "2026-12-04T14:41:03+00:00"
   },
-  "lastImportCount": 9,
-  "lastImportAt": "2026-12-04T05:55:34Z",
+  "lastImportCount": 4,
+  "lastImportAt": "2026-12-04T14:45:59Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10576,
+  "structuredMetadata": 10580,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-28a3c9e21195241ac32ef99c6e97602d1ed7b9423aa2b7ec24590b4c16b6fcb7",
-  "statusGeneratedAt": "2026-12-04T05:55:34Z"
+  "contentRevision": "sha256-f71808d731e736da2884b75e09f67bd3872a727321ef1327ef4126217026e0e7",
+  "statusGeneratedAt": "2026-12-04T14:45:59Z"
 }
