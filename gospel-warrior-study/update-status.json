@@ -1,51 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-05T04:19:17Z",
-  "lastSuccess": "2026-12-05T04:19:17Z",
-  "currentTotal": 10589,
-  "totalWords": 19183070,
+  "lastCheck": "2026-12-05T14:19:03Z",
+  "lastSuccess": "2026-12-05T14:19:03Z",
+  "currentTotal": 10594,
+  "totalWords": 19198277,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "29970796962504658",
-      "title": "JESUS ATE WITH SINNERS—BUT NOT FOR THE REASON MOST PEOPLE THINK.",
-      "date": "2026-12-05T02:53:36+00:00",
+      "id": "29975537412030613",
+      "title": "ARE YOU FOLLOWING JESUS… OR JUST FOLLOWING YOUR RELIGION?",
+      "date": "2026-12-05T12:46:40+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0cCN6FXY5fTdxibV9dXcvmR5DHw7AVQQ6Mw5QPTzNqufj6xnxm9tv7BvNa8rt3cNLl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Mbf5u2BEarSbfCY61XH5umRJEAjJ2bZQUwSRbxfJZ9yCxa4qowqyR8cfpDsSgMfVl"
     },
     {
-      "id": "29970608842523470",
-      "title": "BEFORE YOU CONDEMN THE COVER, ASK YOURSELF WHY JESUS SAT WITH SINNERS.",
-      "date": "2026-12-05T02:30:38+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021BVUiFwrS3cBKzSgR3GSDNQfUnwtr5G8LFHPADcm74i9UYFTTkCNit9x2bdPZNuMl"
+      "id": "29975369112047443",
+      "title": "CAN WOMEN PREACH AND LEAD CHURCHES? THE BIBLE DOES NOT NEED OUR OPINIONS—IT NEEDS OUR OBEDIENCE.",
+      "date": "2026-12-05T12:28:28+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03639LNBnewnd7s3YaNRs1XUwnHgtq1Uhvt2v6irbb6K1hDCibALuRM6VmVt7unMQ9l"
+    },
+    {
+      "id": "29974843212100033",
+      "title": "IS IT A SIN TO LEAVE A CHURCH BECAUSE OF ITS PASTOR? WHAT IF STAYING IS ACTUALLY THE WRONG DECISION?",
+      "date": "2026-12-05T11:29:15+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qzmHMf6AFkuWphh6mJkLoYxSov7HKVfzJEg4KuY5qd3RrqHYyCdZGYzgWr8TFHGql"
+    },
+    {
+      "id": "29974428475474840",
+      "title": "YOU SAY YOU LOVE JESUS… BUT YOU REFUSE TO GO TO CHURCH. WHAT IF HE ASKED YOU WHY?",
+      "date": "2026-12-05T10:39:20+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02M4kWZfb1rTrQU2BHHUM6b1r1xTydU5fbeW2Xrgkxv2Yk87VJScKLuEhZLAkMUJUEl"
+    },
+    {
+      "id": "29974357108815310",
+      "title": "CAN DIVORCED CHRISTIANS REMARRY WITHOUT COMMITTING ADULTERY? THE TRUTH THAT COULD CHANGE THE REST OF YOUR LIFE",
+      "date": "2026-12-05T10:30:37+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wAyxgnrcLrsmp8GKGzBcazvRqMtBYDaZE7dGLwxaGgL9bgKCTizY3vHqGH1k9t1Ql"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-05T04:18:34Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2026-12-05T14:18:14Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "29970796962504658",
-    "title": "JESUS ATE WITH SINNERS—BUT NOT FOR THE REASON MOST PEOPLE THINK.",
-    "date": "2026-12-05T02:53:36+00:00"
+    "id": "29975537412030613",
+    "title": "ARE YOU FOLLOWING JESUS… OR JUST FOLLOWING YOUR RELIGION?",
+    "date": "2026-12-05T12:46:40+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-05T04:19:17Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2026-12-05T14:19:03Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10589,
+  "structuredMetadata": 10594,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-4bdbeb2a1c6ff6073c3f9d082ee44668fe26e6e893b115982b4ec69d30dae2e6",
-  "statusGeneratedAt": "2026-12-05T04:19:17Z"
+  "contentRevision": "sha256-1f0306d0d44cabdb2a501c37bd1823e92a6bda120ea173aa8e639f61dac96a7e",
+  "statusGeneratedAt": "2026-12-05T14:19:03Z"
 }
