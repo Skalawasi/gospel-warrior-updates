@@ -1,72 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-05T14:19:03Z",
-  "lastSuccess": "2026-12-05T14:19:03Z",
-  "currentTotal": 10594,
-  "totalWords": 19198277,
+  "lastCheck": "2026-12-05T22:18:04Z",
+  "lastSuccess": "2026-12-05T22:18:04Z",
+  "currentTotal": 10595,
+  "totalWords": 19201885,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "29975537412030613",
-      "title": "ARE YOU FOLLOWING JESUS… OR JUST FOLLOWING YOUR RELIGION?",
-      "date": "2026-12-05T12:46:40+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Mbf5u2BEarSbfCY61XH5umRJEAjJ2bZQUwSRbxfJZ9yCxa4qowqyR8cfpDsSgMfVl"
-    },
-    {
-      "id": "29975369112047443",
-      "title": "CAN WOMEN PREACH AND LEAD CHURCHES? THE BIBLE DOES NOT NEED OUR OPINIONS—IT NEEDS OUR OBEDIENCE.",
-      "date": "2026-12-05T12:28:28+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03639LNBnewnd7s3YaNRs1XUwnHgtq1Uhvt2v6irbb6K1hDCibALuRM6VmVt7unMQ9l"
-    },
-    {
-      "id": "29974843212100033",
-      "title": "IS IT A SIN TO LEAVE A CHURCH BECAUSE OF ITS PASTOR? WHAT IF STAYING IS ACTUALLY THE WRONG DECISION?",
-      "date": "2026-12-05T11:29:15+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qzmHMf6AFkuWphh6mJkLoYxSov7HKVfzJEg4KuY5qd3RrqHYyCdZGYzgWr8TFHGql"
-    },
-    {
-      "id": "29974428475474840",
-      "title": "YOU SAY YOU LOVE JESUS… BUT YOU REFUSE TO GO TO CHURCH. WHAT IF HE ASKED YOU WHY?",
-      "date": "2026-12-05T10:39:20+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02M4kWZfb1rTrQU2BHHUM6b1r1xTydU5fbeW2Xrgkxv2Yk87VJScKLuEhZLAkMUJUEl"
-    },
-    {
-      "id": "29974357108815310",
-      "title": "CAN DIVORCED CHRISTIANS REMARRY WITHOUT COMMITTING ADULTERY? THE TRUTH THAT COULD CHANGE THE REST OF YOUR LIFE",
-      "date": "2026-12-05T10:30:37+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wAyxgnrcLrsmp8GKGzBcazvRqMtBYDaZE7dGLwxaGgL9bgKCTizY3vHqGH1k9t1Ql"
+      "id": "29978180308432990",
+      "title": "CAN A BORN-AGAIN CHRISTIAN BE POSSESSED BY A DEMON? THE TRUTH SATAN WOULD RATHER YOU NEVER UNDERSTAND.",
+      "date": "2026-12-05T17:14:26+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FR1gEgXXFRnTcufht8tJVyHWWfNxfJeyJStdfCkC39PEbkqc7Xx25NvXxJse8cRpl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-05T14:18:14Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-05T22:17:33Z",
+  "discovered": 1,
+  "processed": 1,
+  "discoveredLastRun": 1,
   "pagesScanned": 1,
   "latest": {
-    "id": "29975537412030613",
-    "title": "ARE YOU FOLLOWING JESUS… OR JUST FOLLOWING YOUR RELIGION?",
-    "date": "2026-12-05T12:46:40+00:00"
+    "id": "29978180308432990",
+    "title": "CAN A BORN-AGAIN CHRISTIAN BE POSSESSED BY A DEMON? THE TRUTH SATAN WOULD RATHER YOU NEVER UNDERSTAND.",
+    "date": "2026-12-05T17:14:26+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-12-05T14:19:03Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-05T22:18:04Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10594,
+  "structuredMetadata": 10595,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-1f0306d0d44cabdb2a501c37bd1823e92a6bda120ea173aa8e639f61dac96a7e",
-  "statusGeneratedAt": "2026-12-05T14:19:03Z"
+  "contentRevision": "sha256-7a8793a82eb65d77799eaeb0bc61e4f82435c48121c6e617c76686f8cc7e5432",
+  "statusGeneratedAt": "2026-12-05T22:18:05Z"
 }
