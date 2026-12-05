@@ -1,86 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 7 new public studies.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-04T22:30:05Z",
-  "lastSuccess": "2026-12-04T22:30:05Z",
-  "currentTotal": 10587,
-  "totalWords": 19178354,
+  "lastCheck": "2026-12-05T04:19:17Z",
+  "lastSuccess": "2026-12-05T04:19:17Z",
+  "currentTotal": 10589,
+  "totalWords": 19183070,
   "subjects": 17,
-  "addedLastRun": 7,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "29965520873032267",
-      "title": "THE ONE SIN GOD WILL NEVER FORGIVE: HAVE YOU ALREADY COMMITTED IT WITHOUT REALIZING IT?",
-      "date": "2026-12-04T16:42:55+00:00",
+      "id": "29970796962504658",
+      "title": "JESUS ATE WITH SINNERS—BUT NOT FOR THE REASON MOST PEOPLE THINK.",
+      "date": "2026-12-05T02:53:36+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid09vLVn4a4RqmnkdUjWXArPmdtztAV1Mt7NbXLkQ4gZAcp5sFebuYCaFL4SUyQeqcLl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0cCN6FXY5fTdxibV9dXcvmR5DHw7AVQQ6Mw5QPTzNqufj6xnxm9tv7BvNa8rt3cNLl"
     },
     {
-      "id": "29965457243038630",
-      "title": "CAN YOU LOSE YOUR SALVATION WITHOUT REALIZING IT? THE TERRIFYING DANGER OF THINKING YOU ARE SAVED WHEN YOUR HEART HAS ALREADY WALKED AWAY",
-      "date": "2026-12-04T16:36:25+00:00",
-      "subject": "Faith, Grace & Salvation",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jYHLHUTs31gMdHuiQ4z9gXxMaDTdcKRvvTz8gRJU7uig91oNk2SFrEBDUjm9JTR3l"
-    },
-    {
-      "id": "29965020409748980",
-      "title": "WILL CHRISTIANS WHO DIE BY SUICIDE GO TO HELL? THE QUESTION THAT BREAKS HEARTS—AND THE GOSPEL THAT SPEAKS INTO THE DARKNESS",
-      "date": "2026-12-04T15:52:09+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0XN8YYFFHdUEMEdCWNQvnyc4p6LKpmnBHvJ7E15CGYNpFVEGacVG7rLdeSzGyqEc7l"
-    },
-    {
-      "id": "29964602999790721",
-      "title": "WILL GOOD PEOPLE WHO DON'T BELIEVE IN JESUS GO TO HEAVEN? THE ANSWER THAT COULD SHATTER EVERYTHING YOU BELIEVE ABOUT ETERNITY",
-      "date": "2026-12-04T15:11:38+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0Jp8rmGBd7nn35AGM7vUQbzx2uaZcW2Br6YF6D62RRS9WmNh7hPUugrq5Bip9FbZdl"
-    },
-    {
-      "id": "29964526646465023",
-      "title": "WHAT IF YOU DIE ONE SECOND BEFORE CONFESSING YOUR LAST SIN?",
-      "date": "2026-12-04T15:04:18+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid01K2bbTvTvTGbXmR71dio1iZBzkkDady5zwczXSx8hb4ygBtdrKXcR4D92j62Btvil"
-    },
-    {
-      "id": "29964450046472683",
-      "title": "ONCE SAVED, ALWAYS SAVED? THE DANGEROUS DIFFERENCE BETWEEN TRUSTING JESUS AND USING HIM AS AN EXCUSE TO SIN",
-      "date": "2026-12-04T14:56:53+00:00",
+      "id": "29970608842523470",
+      "title": "BEFORE YOU CONDEMN THE COVER, ASK YOURSELF WHY JESUS SAT WITH SINNERS.",
+      "date": "2026-12-05T02:30:38+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wqruXhuH18bfMFra2qVw16BZhmUcaW3fysP8sVuPH1y3bbeZh9k5dYamw4CCCY4Xl"
-    },
-    {
-      "id": "29964346183149736",
-      "title": "CAN YOU BELIEVE IN JESUS AND STILL END UP IN HELL?",
-      "date": "2026-12-04T14:47:13+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021vdWMYhvyfctNE3b87eMYCkrbnuS6zfpQtycZKB5YCnh5Ys1hoUYEpDTVQNfEqZxl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021BVUiFwrS3cBKzSgR3GSDNQfUnwtr5G8LFHPADcm74i9UYFTTkCNit9x2bdPZNuMl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-04T22:29:27Z",
-  "discovered": 7,
-  "processed": 7,
-  "discoveredLastRun": 7,
+  "lastCheckStarted": "2026-12-05T04:18:34Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "29965520873032267",
-    "title": "THE ONE SIN GOD WILL NEVER FORGIVE: HAVE YOU ALREADY COMMITTED IT WITHOUT REALIZING IT?",
-    "date": "2026-12-04T16:42:55+00:00"
+    "id": "29970796962504658",
+    "title": "JESUS ATE WITH SINNERS—BUT NOT FOR THE REASON MOST PEOPLE THINK.",
+    "date": "2026-12-05T02:53:36+00:00"
   },
-  "lastImportCount": 7,
-  "lastImportAt": "2026-12-04T22:30:05Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-05T04:19:17Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10587,
+  "structuredMetadata": 10589,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-7e52e2c86ba8c99ddc44adf6af279b78721a984f584b649a534b076f3833b527",
-  "statusGeneratedAt": "2026-12-04T22:30:05Z"
+  "contentRevision": "sha256-4bdbeb2a1c6ff6073c3f9d082ee44668fe26e6e893b115982b4ec69d30dae2e6",
+  "statusGeneratedAt": "2026-12-05T04:19:17Z"
 }
