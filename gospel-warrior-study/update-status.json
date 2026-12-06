@@ -1,58 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-06T13:24:44Z",
-  "lastSuccess": "2026-12-06T13:24:44Z",
-  "currentTotal": 10602,
-  "totalWords": 19221203,
+  "lastCheck": "2026-12-06T21:50:44Z",
+  "lastSuccess": "2026-12-06T21:50:44Z",
+  "currentTotal": 10603,
+  "totalWords": 19223519,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "29986654817585539",
-      "title": "WHAT IF IT'S NOT THE DEVIL ATTACKING YOU?",
-      "date": "2026-12-06T11:23:20+00:00",
+      "id": "29987906847460336",
+      "title": "CAN SATAN HEAR THE THOUGHTS YOU NEVER SAY OUT LOUD?",
+      "date": "2026-12-06T13:29:47+00:00",
       "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02tv3KaGD2uPwzUnS8o1QoeEYdUvMDwuBWGK9RoJJ79kVvrspLbs5wzuWAmiXfrLNdl"
-    },
-    {
-      "id": "29986188374298850",
-      "title": "YOUR FAMILY MAY HAVE PASSED DOWN THE BROKENNESS, BUT JESUS DOES NOT HAVE TO LET IT END WITH YOU.",
-      "date": "2026-12-06T10:27:13+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0vX67CA9BJopFfR5GiuGdkJuPTqRSRJV6KEMXaJ79fchz3SPw9sWR8iD9oVEPi3qdl"
-    },
-    {
-      "id": "29984501824467505",
-      "title": "THEY CURSED YOUR NAME… BUT CAN THEIR WORDS OVERRULE WHAT GOD HAS SPOKEN OVER YOUR LIFE?",
-      "date": "2026-12-06T06:53:17+00:00",
-      "subject": "Wisdom, Psalms & Worship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0hW7ss7fBVHfqnnLqH9AiyquMenWCdW3vDw53zwf6UmZ4ciDSWDf21yY67kqG7u8hl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0N8Zk8qJiahsVJHdpNdNkt3AuM3jCypQxmUrhiaMhX7PTdm5SQadmXC8XvnzC1dxel"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-06T13:23:48Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-06T21:49:51Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "29986654817585539",
-    "title": "WHAT IF IT'S NOT THE DEVIL ATTACKING YOU?",
-    "date": "2026-12-06T11:23:20+00:00"
+    "id": "29987906847460336",
+    "title": "CAN SATAN HEAR THE THOUGHTS YOU NEVER SAY OUT LOUD?",
+    "date": "2026-12-06T13:29:47+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-06T13:24:44Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-06T21:50:44Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10602,
+  "structuredMetadata": 10603,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-1db96577f4c194dd04ebe6075d018e6c22704a6ae87f025304ddff0e62b977d0",
-  "statusGeneratedAt": "2026-12-06T13:24:45Z"
+  "contentRevision": "sha256-ca255ffbd9d8cfab4f1af5031628809c48346f8c933b6240333fdeffa3670144",
+  "statusGeneratedAt": "2026-12-06T21:50:44Z"
 }
