@@ -1,44 +1,100 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 9 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-07T15:11:16Z",
-  "lastSuccess": "2026-12-07T15:11:16Z",
-  "currentTotal": 10603,
-  "totalWords": 19223519,
+  "lastCheck": "2026-12-08T04:20:56Z",
+  "lastSuccess": "2026-12-08T04:20:56Z",
+  "currentTotal": 10612,
+  "totalWords": 19247846,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 9,
   "recentAdded": [
     {
-      "id": "29987906847460336",
-      "title": "CAN SATAN HEAR THE THOUGHTS YOU NEVER SAY OUT LOUD?",
-      "date": "2026-12-06T13:29:47+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0N8Zk8qJiahsVJHdpNdNkt3AuM3jCypQxmUrhiaMhX7PTdm5SQadmXC8XvnzC1dxel"
+      "id": "30007522685498752",
+      "title": "WOULD YOU LIE TO SAVE SOMEONE YOU LOVE—EVEN IF IT MEANT SINNING AGAINST GOD?",
+      "date": "2026-12-08T04:06:50+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FMJPXVnVCoRhkQ9dziDNmWUfzQXgaqRsLdytwH99kF27uEwENevYe5y822q8i3hVl"
+    },
+    {
+      "id": "30007275035523517",
+      "title": "IS IT A SIN TO EAT PORK? What Jesus Revealed About What Really Makes a Person Unclean",
+      "date": "2026-12-08T03:37:47+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0JYjrxrxuQvGMKYvVsSjxxrryeW4roEt6gdrCuv3ti1yPzAfrWL9GBV1XJvUAXJ2rl"
+    },
+    {
+      "id": "30007197248864629",
+      "title": "IS IT A SIN TO WEAR REVEALING CLOTHES AS A CHRISTIAN? THE TRUTH THAT BOTH THE CHURCH AND THE WORLD NEED TO HEAR",
+      "date": "2026-12-08T03:29:00+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PkNtGdYRa5dVshJHfv4jAxFQUjQozoxZhaFXNnX7b2faMpQTgTcqoGLt5sTdYibGl"
+    },
+    {
+      "id": "30007117155539305",
+      "title": "WILL GOD STOP BLESSING YOU IF YOU DON'T TITHE? THE TRUTH THAT FEAR HAS KEPT TOO MANY CHRISTIANS FROM HEARING",
+      "date": "2026-12-08T03:19:57+00:00",
+      "subject": "Money & Stewardship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02TeYu9u4QxHznrTJPM3c6Qeaa31MBKJoXyuTSkBmwyLWMssoHboCdWoQER7LMLse7l"
+    },
+    {
+      "id": "30003083955942625",
+      "title": "IS IT A SIN FOR A CHRISTIAN TO WANT TO BECOME RICH? THE ANSWER MAY EXPOSE WHAT YOU REALLY WORSHIP.",
+      "date": "2026-12-07T19:19:35+00:00",
+      "subject": "Money & Stewardship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02kPRqirHwzog86hF7Q9HrHdNrm6YcR8ddNfw7FjwyVX5KeuFjr5eQWnAs2EwWh84Ll"
+    },
+    {
+      "id": "30001964692721218",
+      "title": "IF I REALLY TRUST GOD, WHY DO I STILL NEED ANTIDEPRESSANTS?",
+      "date": "2026-12-07T17:20:13+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0eHonEbimXibpKtYahh645UsrAND6dnb1htc4xbQUbRBiEzLJGRCcZ9Sc7cLBmjRpl"
+    },
+    {
+      "id": "29999403779643976",
+      "title": "IF YOUR FAITH IS STRONG, WHY DOES YOUR SOUL STILL HURT?",
+      "date": "2026-12-07T13:08:21+00:00",
+      "subject": "Faith, Grace & Salvation",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0LNEgke3CDc1ZFjmJTK1b14XUqYERinVK2EfUAMNExvMnnGRBNuC7eVtJqHwUiTBQl"
+    },
+    {
+      "id": "29997645889819765",
+      "title": "WHY DOES GOD ALLOW WICKED PEOPLE TO PROSPER WHILE HIS FAITHFUL CHILDREN SUFFER?",
+      "date": "2026-12-07T09:45:02+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid029DAaAcLNCPEsYeZsFGLd2Y6r62ZKU6XmhxFbBtUw25NE7t56tmgTTRhfyuXoNaRLl"
+    },
+    {
+      "id": "29997570529827301",
+      "title": "WHY DOES GOD STAY SILENT WHEN YOU’RE BEGGING HIM FOR HELP?",
+      "date": "2026-12-07T09:36:01+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0dnDDVgBqwbEqaWAHLQX7dzV9TaE8oox2ymK5QX1oJcLvztJVUfbweSRxSnFrYoqcl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-07T15:10:51Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-08T04:20:11Z",
+  "discovered": 11,
+  "processed": 11,
+  "discoveredLastRun": 11,
+  "pagesScanned": 2,
   "latest": {
-    "id": "29987906847460336",
-    "title": "CAN SATAN HEAR THE THOUGHTS YOU NEVER SAY OUT LOUD?",
-    "date": "2026-12-06T13:29:47+00:00"
+    "id": "30007522685498752",
+    "title": "WOULD YOU LIE TO SAVE SOMEONE YOU LOVE—EVEN IF IT MEANT SINNING AGAINST GOD?",
+    "date": "2026-12-08T04:06:50+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-06T21:50:44Z",
+  "lastImportCount": 9,
+  "lastImportAt": "2026-12-08T04:20:56Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10603,
+  "structuredMetadata": 10612,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-ca255ffbd9d8cfab4f1af5031628809c48346f8c933b6240333fdeffa3670144",
-  "statusGeneratedAt": "2026-12-07T15:11:17Z"
+  "contentRevision": "sha256-21df09574ac922d641621e50254dd67c2164baab863f1fbefdf887283c9898f2",
+  "statusGeneratedAt": "2026-12-08T04:20:56Z"
 }
