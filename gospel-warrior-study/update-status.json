@@ -1,121 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 12 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-09T02:34:30Z",
-  "lastSuccess": "2026-12-09T02:34:30Z",
-  "currentTotal": 10624,
-  "totalWords": 19280868,
+  "lastCheck": "2026-12-09T16:32:27Z",
+  "lastSuccess": "2026-12-09T16:32:27Z",
+  "currentTotal": 10627,
+  "totalWords": 19290340,
   "subjects": 17,
-  "addedLastRun": 12,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30014695664781454",
-      "title": "IS IT A SIN TO SECRETLY WISH SOMEONE WOULD FAIL? THE DARKNESS WE HIDE BEHIND OUR CHRISTIAN SMILES",
-      "date": "2026-12-08T16:54:00+00:00",
+      "id": "30027198496864504",
+      "title": "IS USING BIRTH CONTROL A SIN? What God Actually Says About the Womb, Marriage, and the Decisions We Make Behind Closed Doors",
+      "date": "2026-12-09T16:21:27+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0t8B81JgFnHz43iELQs6CrNpCBDSLH3Kn2k7qDH9XSwPoBh4D7WD8C9pt3mpNYysPl"
+    },
+    {
+      "id": "30025763483674672",
+      "title": "YOU NEVER TOUCHED EACH OTHER… BUT DID YOU ALREADY CROSS THE LINE?",
+      "date": "2026-12-09T14:01:19+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02uqzTYrKuCZmCGQYUfFxPWmSwTFxLy5hfgqYuSL8xZaxwREFuRDeLk9XFfYgcfgfjl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02EPVdkR8ntnRYphUELp2LpJLUMEM8JdGy8uJAaEK1CCD3oTxGuN9cQc35o2NkecR9l"
     },
     {
-      "id": "30014027541514933",
-      "title": "YOU WOULDN’T STEAL A BIBLE FROM A BOOKSTORE… SO WHY IS THERE A PIRATED MOVIE ON YOUR PHONE?",
-      "date": "2026-12-08T15:48:02+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02L7WsHS3NNeGJZGyqUWhf3PtBvNscFsyhYni5xUqh6G5gixGdWUUeHsKuqcwHFrql"
-    },
-    {
-      "id": "30013935194857501",
-      "title": "IS IT A SIN TO EAT FOOD OFFERED TO IDOLS? THE BIBLICAL TRUTH THAT MAY OFFEND BOTH THE RELIGIOUS AND THE COMPROMISING CHRISTIAN",
-      "date": "2026-12-08T15:39:32+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021rGGDciT3PmzGoBn8TEF2JyUDgEqfBLobwkrdVhiEQ3qyxE9dnsPtyRmndgBcXndl"
-    },
-    {
-      "id": "30011201215130899",
-      "title": "IF MARIJUANA CAN EASE YOUR PAIN, DOES USING IT BETRAY JESUS?",
-      "date": "2026-12-08T11:30:35+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02YdjrFoEj7g6kxpZSnFhN1dWU9Gno6sLSouBdzCjy8ThYGRHb4gZvNgUBeDpyYAGvl"
-    },
-    {
-      "id": "30010594705191550",
-      "title": "YOU LAUGHED. BUT DID THE HOLY SPIRIT GRIEVE?",
-      "date": "2026-12-08T10:24:00+00:00",
-      "subject": "Wisdom, Psalms & Worship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0KczMAPASayL2ggS9vjkeEEyVhcQw6D3BWiCCUr6CHvsrc95fT9mT1FfUpbAtFPRil"
-    },
-    {
-      "id": "30010522118532142",
-      "title": "THE MIDDLE FINGER: ONE SECOND OF ANGER, A REVELATION OF THE HEART",
-      "date": "2026-12-08T10:16:10+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0tmR47BQJWkDDxRzPF8TZqbxbbk3JwNdqLq1Amdk9TxubRpg15X1HF1YLNbySdH3Fl"
-    },
-    {
-      "id": "30010306468553707",
-      "title": "YOU PULLED THE TRIGGER… BUT DID YOU SIN?",
-      "date": "2026-12-08T09:50:55+00:00",
+      "id": "30025052990412388",
+      "title": "THE BIBLE NEVER SAID IT WAS A SIN… BUT DOES THAT MEAN GOD APPROVES?",
+      "date": "2026-12-09T12:53:31+00:00",
       "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02d1yrrquACaZk7GJEWM5TjyL8kQKeMHFnWZXMDrsN71xXANwDvYYAeDarEn6eWb4ul"
-    },
-    {
-      "id": "30010108421906845",
-      "title": "IS IT A SIN TO WATCH MOVIES WITH SEX SCENES? WHAT YOU CALL ENTERTAINMENT MAY BE QUIETLY CHANGING YOUR SOUL.",
-      "date": "2026-12-08T09:27:30+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02FMJNvkAXT8cqvBYbNZVmwtXwGb1vmvaFb9u4DCdxYCKYKjrJorTa2TgdZURgbZZgl"
-    },
-    {
-      "id": "30009632868621067",
-      "title": "IS IT A SIN TO DRINK ALCOHOL IF YOU NEVER GET DRUNK? THE QUESTION MOST CHRISTIANS ARE AFRAID TO ANSWER HONESTLY",
-      "date": "2026-12-08T08:29:49+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mR4JjWNttV5df8rAnwFQGUmtsZErEkMbxg8EdypjwkrGKPZsnQ5m7DRjogFCxm7Al"
-    },
-    {
-      "id": "30008736175377403",
-      "title": "YOU WORKED ON SUNDAY INSTEAD OF GOING TO CHURCH. DID YOU DISAPPOINT GOD?",
-      "date": "2026-12-08T06:35:29+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021AjHeFW2yCdRmkqaLGtwMpyLmp5ofN64BnAEERrnhThXgDuBmBazfrEHFG9jofRPl"
-    },
-    {
-      "id": "30008145538769800",
-      "title": "IS IT WRONG FOR CHRISTIANS TO GO TO NIGHTCLUBS? THE QUESTION IS DEEPER THAN YOU THINK.",
-      "date": "2026-12-08T05:21:26+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid037JD1CiGHP9xCsfDRNYp6LMDRgbv96NxPXN24cyW6JmJUXkFxQUGSiU3SJECjfhtsl"
-    },
-    {
-      "id": "30007661065484914",
-      "title": "IF GOD MADE YOU BEAUTIFUL, WHY DO YOU WANT TO CHANGE YOUR FACE?",
-      "date": "2026-12-08T04:23:18+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid01JGP6DqYd4eoAwh1yH5gM4AU7je3vnVnFHnnFPPiXaKv4ZnCc3AeqVzDsnDqJPgpl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid022TeYFHFRqMaeJigFwf8hvGhCGEGbogjC7QXMuLKMjc9rahFXKtfYC2VNg2HtYnSFl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-09T02:33:36Z",
-  "discovered": 12,
-  "processed": 12,
-  "discoveredLastRun": 12,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-12-09T16:31:47Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
+  "pagesScanned": 1,
   "latest": {
-    "id": "30014695664781454",
-    "title": "IS IT A SIN TO SECRETLY WISH SOMEONE WOULD FAIL? THE DARKNESS WE HIDE BEHIND OUR CHRISTIAN SMILES",
-    "date": "2026-12-08T16:54:00+00:00"
+    "id": "30027198496864504",
+    "title": "IS USING BIRTH CONTROL A SIN? What God Actually Says About the Womb, Marriage, and the Decisions We Make Behind Closed Doors",
+    "date": "2026-12-09T16:21:27+00:00"
   },
-  "lastImportCount": 12,
-  "lastImportAt": "2026-12-09T02:34:30Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-09T16:32:27Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10624,
+  "structuredMetadata": 10627,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-3c3d05d6f93256dd9d2dbf355d4d5495f5bf70c35226ece97bda4bc3c4897526",
-  "statusGeneratedAt": "2026-12-09T02:34:30Z"
+  "contentRevision": "sha256-162880ccd6c664dff766b28a99f7ef10765b73dae667f971d74b9645e33ec276",
+  "statusGeneratedAt": "2026-12-09T16:32:27Z"
 }
