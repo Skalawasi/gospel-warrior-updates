@@ -1,100 +1,121 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 12 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-08T16:39:25Z",
-  "lastSuccess": "2026-12-08T16:39:25Z",
-  "currentTotal": 10612,
-  "totalWords": 19247846,
+  "lastCheck": "2026-12-09T02:34:30Z",
+  "lastSuccess": "2026-12-09T02:34:30Z",
+  "currentTotal": 10624,
+  "totalWords": 19280868,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 12,
   "recentAdded": [
     {
-      "id": "30007522685498752",
-      "title": "WOULD YOU LIE TO SAVE SOMEONE YOU LOVE—EVEN IF IT MEANT SINNING AGAINST GOD?",
-      "date": "2026-12-08T04:06:50+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FMJPXVnVCoRhkQ9dziDNmWUfzQXgaqRsLdytwH99kF27uEwENevYe5y822q8i3hVl"
-    },
-    {
-      "id": "30007275035523517",
-      "title": "IS IT A SIN TO EAT PORK? What Jesus Revealed About What Really Makes a Person Unclean",
-      "date": "2026-12-08T03:37:47+00:00",
+      "id": "30014695664781454",
+      "title": "IS IT A SIN TO SECRETLY WISH SOMEONE WOULD FAIL? THE DARKNESS WE HIDE BEHIND OUR CHRISTIAN SMILES",
+      "date": "2026-12-08T16:54:00+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0JYjrxrxuQvGMKYvVsSjxxrryeW4roEt6gdrCuv3ti1yPzAfrWL9GBV1XJvUAXJ2rl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02uqzTYrKuCZmCGQYUfFxPWmSwTFxLy5hfgqYuSL8xZaxwREFuRDeLk9XFfYgcfgfjl"
     },
     {
-      "id": "30007197248864629",
-      "title": "IS IT A SIN TO WEAR REVEALING CLOTHES AS A CHRISTIAN? THE TRUTH THAT BOTH THE CHURCH AND THE WORLD NEED TO HEAR",
-      "date": "2026-12-08T03:29:00+00:00",
+      "id": "30014027541514933",
+      "title": "YOU WOULDN’T STEAL A BIBLE FROM A BOOKSTORE… SO WHY IS THERE A PIRATED MOVIE ON YOUR PHONE?",
+      "date": "2026-12-08T15:48:02+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02L7WsHS3NNeGJZGyqUWhf3PtBvNscFsyhYni5xUqh6G5gixGdWUUeHsKuqcwHFrql"
+    },
+    {
+      "id": "30013935194857501",
+      "title": "IS IT A SIN TO EAT FOOD OFFERED TO IDOLS? THE BIBLICAL TRUTH THAT MAY OFFEND BOTH THE RELIGIOUS AND THE COMPROMISING CHRISTIAN",
+      "date": "2026-12-08T15:39:32+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021rGGDciT3PmzGoBn8TEF2JyUDgEqfBLobwkrdVhiEQ3qyxE9dnsPtyRmndgBcXndl"
+    },
+    {
+      "id": "30011201215130899",
+      "title": "IF MARIJUANA CAN EASE YOUR PAIN, DOES USING IT BETRAY JESUS?",
+      "date": "2026-12-08T11:30:35+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02YdjrFoEj7g6kxpZSnFhN1dWU9Gno6sLSouBdzCjy8ThYGRHb4gZvNgUBeDpyYAGvl"
+    },
+    {
+      "id": "30010594705191550",
+      "title": "YOU LAUGHED. BUT DID THE HOLY SPIRIT GRIEVE?",
+      "date": "2026-12-08T10:24:00+00:00",
+      "subject": "Wisdom, Psalms & Worship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0KczMAPASayL2ggS9vjkeEEyVhcQw6D3BWiCCUr6CHvsrc95fT9mT1FfUpbAtFPRil"
+    },
+    {
+      "id": "30010522118532142",
+      "title": "THE MIDDLE FINGER: ONE SECOND OF ANGER, A REVELATION OF THE HEART",
+      "date": "2026-12-08T10:16:10+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0tmR47BQJWkDDxRzPF8TZqbxbbk3JwNdqLq1Amdk9TxubRpg15X1HF1YLNbySdH3Fl"
+    },
+    {
+      "id": "30010306468553707",
+      "title": "YOU PULLED THE TRIGGER… BUT DID YOU SIN?",
+      "date": "2026-12-08T09:50:55+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02d1yrrquACaZk7GJEWM5TjyL8kQKeMHFnWZXMDrsN71xXANwDvYYAeDarEn6eWb4ul"
+    },
+    {
+      "id": "30010108421906845",
+      "title": "IS IT A SIN TO WATCH MOVIES WITH SEX SCENES? WHAT YOU CALL ENTERTAINMENT MAY BE QUIETLY CHANGING YOUR SOUL.",
+      "date": "2026-12-08T09:27:30+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02FMJNvkAXT8cqvBYbNZVmwtXwGb1vmvaFb9u4DCdxYCKYKjrJorTa2TgdZURgbZZgl"
+    },
+    {
+      "id": "30009632868621067",
+      "title": "IS IT A SIN TO DRINK ALCOHOL IF YOU NEVER GET DRUNK? THE QUESTION MOST CHRISTIANS ARE AFRAID TO ANSWER HONESTLY",
+      "date": "2026-12-08T08:29:49+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mR4JjWNttV5df8rAnwFQGUmtsZErEkMbxg8EdypjwkrGKPZsnQ5m7DRjogFCxm7Al"
+    },
+    {
+      "id": "30008736175377403",
+      "title": "YOU WORKED ON SUNDAY INSTEAD OF GOING TO CHURCH. DID YOU DISAPPOINT GOD?",
+      "date": "2026-12-08T06:35:29+00:00",
       "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PkNtGdYRa5dVshJHfv4jAxFQUjQozoxZhaFXNnX7b2faMpQTgTcqoGLt5sTdYibGl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021AjHeFW2yCdRmkqaLGtwMpyLmp5ofN64BnAEERrnhThXgDuBmBazfrEHFG9jofRPl"
     },
     {
-      "id": "30007117155539305",
-      "title": "WILL GOD STOP BLESSING YOU IF YOU DON'T TITHE? THE TRUTH THAT FEAR HAS KEPT TOO MANY CHRISTIANS FROM HEARING",
-      "date": "2026-12-08T03:19:57+00:00",
-      "subject": "Money & Stewardship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02TeYu9u4QxHznrTJPM3c6Qeaa31MBKJoXyuTSkBmwyLWMssoHboCdWoQER7LMLse7l"
+      "id": "30008145538769800",
+      "title": "IS IT WRONG FOR CHRISTIANS TO GO TO NIGHTCLUBS? THE QUESTION IS DEEPER THAN YOU THINK.",
+      "date": "2026-12-08T05:21:26+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid037JD1CiGHP9xCsfDRNYp6LMDRgbv96NxPXN24cyW6JmJUXkFxQUGSiU3SJECjfhtsl"
     },
     {
-      "id": "30003083955942625",
-      "title": "IS IT A SIN FOR A CHRISTIAN TO WANT TO BECOME RICH? THE ANSWER MAY EXPOSE WHAT YOU REALLY WORSHIP.",
-      "date": "2026-12-07T19:19:35+00:00",
-      "subject": "Money & Stewardship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02kPRqirHwzog86hF7Q9HrHdNrm6YcR8ddNfw7FjwyVX5KeuFjr5eQWnAs2EwWh84Ll"
-    },
-    {
-      "id": "30001964692721218",
-      "title": "IF I REALLY TRUST GOD, WHY DO I STILL NEED ANTIDEPRESSANTS?",
-      "date": "2026-12-07T17:20:13+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0eHonEbimXibpKtYahh645UsrAND6dnb1htc4xbQUbRBiEzLJGRCcZ9Sc7cLBmjRpl"
-    },
-    {
-      "id": "29999403779643976",
-      "title": "IF YOUR FAITH IS STRONG, WHY DOES YOUR SOUL STILL HURT?",
-      "date": "2026-12-07T13:08:21+00:00",
-      "subject": "Faith, Grace & Salvation",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0LNEgke3CDc1ZFjmJTK1b14XUqYERinVK2EfUAMNExvMnnGRBNuC7eVtJqHwUiTBQl"
-    },
-    {
-      "id": "29997645889819765",
-      "title": "WHY DOES GOD ALLOW WICKED PEOPLE TO PROSPER WHILE HIS FAITHFUL CHILDREN SUFFER?",
-      "date": "2026-12-07T09:45:02+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid029DAaAcLNCPEsYeZsFGLd2Y6r62ZKU6XmhxFbBtUw25NE7t56tmgTTRhfyuXoNaRLl"
-    },
-    {
-      "id": "29997570529827301",
-      "title": "WHY DOES GOD STAY SILENT WHEN YOU’RE BEGGING HIM FOR HELP?",
-      "date": "2026-12-07T09:36:01+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0dnDDVgBqwbEqaWAHLQX7dzV9TaE8oox2ymK5QX1oJcLvztJVUfbweSRxSnFrYoqcl"
+      "id": "30007661065484914",
+      "title": "IF GOD MADE YOU BEAUTIFUL, WHY DO YOU WANT TO CHANGE YOUR FACE?",
+      "date": "2026-12-08T04:23:18+00:00",
+      "subject": "Kings & Prophets",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid01JGP6DqYd4eoAwh1yH5gM4AU7je3vnVnFHnnFPPiXaKv4ZnCc3AeqVzDsnDqJPgpl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-08T16:38:45Z",
+  "lastCheckStarted": "2026-12-09T02:33:36Z",
   "discovered": 12,
   "processed": 12,
   "discoveredLastRun": 12,
   "pagesScanned": 2,
   "latest": {
-    "id": "30007522685498752",
-    "title": "WOULD YOU LIE TO SAVE SOMEONE YOU LOVE—EVEN IF IT MEANT SINNING AGAINST GOD?",
-    "date": "2026-12-08T04:06:50+00:00"
+    "id": "30014695664781454",
+    "title": "IS IT A SIN TO SECRETLY WISH SOMEONE WOULD FAIL? THE DARKNESS WE HIDE BEHIND OUR CHRISTIAN SMILES",
+    "date": "2026-12-08T16:54:00+00:00"
   },
-  "lastImportCount": 9,
-  "lastImportAt": "2026-12-08T04:20:56Z",
+  "lastImportCount": 12,
+  "lastImportAt": "2026-12-09T02:34:30Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10612,
+  "structuredMetadata": 10624,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-21df09574ac922d641621e50254dd67c2164baab863f1fbefdf887283c9898f2",
-  "statusGeneratedAt": "2026-12-08T16:39:25Z"
+  "contentRevision": "sha256-3c3d05d6f93256dd9d2dbf355d4d5495f5bf70c35226ece97bda4bc3c4897526",
+  "statusGeneratedAt": "2026-12-09T02:34:30Z"
 }
