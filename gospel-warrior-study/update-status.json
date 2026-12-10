@@ -1,58 +1,86 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 7 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-09T16:32:27Z",
-  "lastSuccess": "2026-12-09T16:32:27Z",
-  "currentTotal": 10627,
-  "totalWords": 19290340,
+  "lastCheck": "2026-12-10T06:50:05Z",
+  "lastSuccess": "2026-12-10T06:50:05Z",
+  "currentTotal": 10634,
+  "totalWords": 19311286,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 7,
   "recentAdded": [
     {
-      "id": "30027198496864504",
-      "title": "IS USING BIRTH CONTROL A SIN? What God Actually Says About the Womb, Marriage, and the Decisions We Make Behind Closed Doors",
-      "date": "2026-12-09T16:21:27+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0t8B81JgFnHz43iELQs6CrNpCBDSLH3Kn2k7qDH9XSwPoBh4D7WD8C9pt3mpNYysPl"
-    },
-    {
-      "id": "30025763483674672",
-      "title": "YOU NEVER TOUCHED EACH OTHER… BUT DID YOU ALREADY CROSS THE LINE?",
-      "date": "2026-12-09T14:01:19+00:00",
+      "id": "30030314956552858",
+      "title": "WHAT IF THE CROSS WAS ENOUGH? Does the Bible Really Teach That Purgatory Exists?",
+      "date": "2026-12-09T22:11:47+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02EPVdkR8ntnRYphUELp2LpJLUMEM8JdGy8uJAaEK1CCD3oTxGuN9cQc35o2NkecR9l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0EUC4gMVGFGUGEnV1ByTWcfApib8guxy9bTjGLqUHsA6WSc8FCMpdfnz77kgQxGbJl"
     },
     {
-      "id": "30025052990412388",
-      "title": "THE BIBLE NEVER SAID IT WAS A SIN… BUT DOES THAT MEAN GOD APPROVES?",
-      "date": "2026-12-09T12:53:31+00:00",
+      "id": "30030173743233646",
+      "title": "CAN CATHOLICS AND PROTESTANTS BOTH BE SAVED? WHAT IF HEAVEN DOESN’T RECOGNIZE THE LABEL YOU’VE BEEN DEFENDING?",
+      "date": "2026-12-09T21:54:08+00:00",
+      "subject": "Faith, Grace & Salvation",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02756zArEbFXb2iyAJdn99YD4R7b9yaiSzMbCUqGPT5WCxfn7t8JpibmqWGxXgKCfsl"
+    },
+    {
+      "id": "30027821826802171",
+      "title": "IS WEARING A ROSARY A SIN? WHAT IF THE REAL DANGER ISN’T WHAT’S AROUND YOUR NECK, BUT WHAT’S INSIDE YOUR HEART?",
+      "date": "2026-12-09T17:25:25+00:00",
       "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid022TeYFHFRqMaeJigFwf8hvGhCGEGbogjC7QXMuLKMjc9rahFXKtfYC2VNg2HtYnSFl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02uo9pU3yxjpua6Qg6yGpsR9bQJ9gfPmScacagaUD7ZpethR8L1n8E7Vw8ZbizpQnAl"
+    },
+    {
+      "id": "30027747803476240",
+      "title": "IS PRAYING TO MARY BIBLICAL OR IDOLATRY? THE QUESTION EVERY CHRISTIAN MUST HAVE THE COURAGE TO FACE.",
+      "date": "2026-12-09T17:17:41+00:00",
+      "subject": "Prayer & Spiritual Life",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0gmdyhDdFiLNWgthyTRmJYtAJX2cW2dJ1zmftWh8WyFLg9DaBBX6hQ3aD1q2mGfNYl"
+    },
+    {
+      "id": "30027616093489411",
+      "title": "YOU FELT THE ATTRACTION. DID YOU ALREADY SIN? WHAT JESUS REALLY SAID ABOUT SEXUAL DESIRE WILL CHANGE EVERYTHING.",
+      "date": "2026-12-09T17:03:58+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SXaCAEoyXP7E1bRXnXSEfRdKm3PKQ5ANWJ3KmnFDio5Ny3D4SSsJNAoJg5DQRU3Hl"
+    },
+    {
+      "id": "30027494716834882",
+      "title": "IS WATCHING PORN TOGETHER AS A MARRIED COUPLE STILL A SIN?",
+      "date": "2026-12-09T16:51:11+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02AmGKrHGdnNReSXaydWaoe6LNVPDeesxJR5KfKJXjbBR4XmQsQVfBbj6pT7EGB5qQl"
+    },
+    {
+      "id": "30027414216842932",
+      "title": "IS IT A SIN TO REFUSE SEX WITH YOUR SPOUSE? THE BIBLICAL TRUTH THAT MANY MARRIED CHRISTIANS ARE AFRAID TO TALK ABOUT",
+      "date": "2026-12-09T16:43:15+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02XCCFHE9LbJgMNxyjyZe2rehvq4k8dMidt4GHMdDRQ79F6WbL71jAYdR7ccuFqkfzl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-09T16:31:47Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "lastCheckStarted": "2026-12-10T06:49:15Z",
+  "discovered": 7,
+  "processed": 7,
+  "discoveredLastRun": 7,
   "pagesScanned": 1,
   "latest": {
-    "id": "30027198496864504",
-    "title": "IS USING BIRTH CONTROL A SIN? What God Actually Says About the Womb, Marriage, and the Decisions We Make Behind Closed Doors",
-    "date": "2026-12-09T16:21:27+00:00"
+    "id": "30030314956552858",
+    "title": "WHAT IF THE CROSS WAS ENOUGH? Does the Bible Really Teach That Purgatory Exists?",
+    "date": "2026-12-09T22:11:47+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-09T16:32:27Z",
+  "lastImportCount": 7,
+  "lastImportAt": "2026-12-10T06:50:05Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10627,
+  "structuredMetadata": 10634,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-162880ccd6c664dff766b28a99f7ef10765b73dae667f971d74b9645e33ec276",
-  "statusGeneratedAt": "2026-12-09T16:32:27Z"
+  "contentRevision": "sha256-37e3b9e623f35229e4ebda6dd165da1d9eee4cd11ab5bf90af085dd79025345b",
+  "statusGeneratedAt": "2026-12-10T06:50:05Z"
 }
