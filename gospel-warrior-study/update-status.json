@@ -1,86 +1,107 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 7 new public studies.",
+  "message": "Added 10 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-10T06:50:05Z",
-  "lastSuccess": "2026-12-10T06:50:05Z",
-  "currentTotal": 10634,
-  "totalWords": 19311286,
+  "lastCheck": "2026-12-11T00:03:56Z",
+  "lastSuccess": "2026-12-11T00:03:56Z",
+  "currentTotal": 10644,
+  "totalWords": 19342088,
   "subjects": 17,
-  "addedLastRun": 7,
+  "addedLastRun": 10,
   "recentAdded": [
     {
-      "id": "30030314956552858",
-      "title": "WHAT IF THE CROSS WAS ENOUGH? Does the Bible Really Teach That Purgatory Exists?",
-      "date": "2026-12-09T22:11:47+00:00",
+      "id": "30042854165298937",
+      "title": "THEY DIED WITHOUT EVER HEARING THE NAME OF JESUS. DID GOD SEND THEM TO HELL?",
+      "date": "2026-12-10T22:36:35+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Hb3SZz4z2ntoWzv3QQ5rV8sufRTuEjcLBpH7dG83KD3VjjEj823gd79S5GGGLiUZl"
+    },
+    {
+      "id": "30040376692213351",
+      "title": "CAN THE DEAD SEE WHAT IS HAPPENING TO US ON EARTH? THE BIBLICAL TRUTH THAT MAY CHANGE THE WAY YOU GRIEVE FOREVER",
+      "date": "2026-12-10T17:29:24+00:00",
+      "subject": "Wisdom, Psalms & Worship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cdV4sZhndjR7v6xnAnczMsG6oEFPFjTxUx888VZVFXnVcozpob2t7AL8EDMon3rwl"
+    },
+    {
+      "id": "30040254308892256",
+      "title": "WILL OUR PETS BE WITH US IN HEAVEN? The Question Every Brokenhearted Animal Lover Is Afraid to Ask God",
+      "date": "2026-12-10T17:16:01+00:00",
+      "subject": "Healing & Encouragement",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02fzKHEMnpgpnTHGhbVT3pEzcT9BwuqrwtPJRas2v7UpwpUKbvAMCkfJZY3dc4ye1ql"
+    },
+    {
+      "id": "30040156725568681",
+      "title": "IF MY BABY NEVER HAD THE CHANCE TO KNOW JESUS, WILL I EVER HOLD THEM AGAIN IN HEAVEN?",
+      "date": "2026-12-10T17:05:48+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0EUC4gMVGFGUGEnV1ByTWcfApib8guxy9bTjGLqUHsA6WSc8FCMpdfnz77kgQxGbJl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021UK99MHx7uAC6Hake9GTX8HZV5pMBSYSHLX4niUTyoBTUxb2KuVR59pemCnwAadpl"
     },
     {
-      "id": "30030173743233646",
-      "title": "CAN CATHOLICS AND PROTESTANTS BOTH BE SAVED? WHAT IF HEAVEN DOESN’T RECOGNIZE THE LABEL YOU’VE BEEN DEFENDING?",
-      "date": "2026-12-09T21:54:08+00:00",
-      "subject": "Faith, Grace & Salvation",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02756zArEbFXb2iyAJdn99YD4R7b9yaiSzMbCUqGPT5WCxfn7t8JpibmqWGxXgKCfsl"
+      "id": "30040042522246768",
+      "title": "IF THERE IS ONLY ONE JESUS, WHY ARE THERE SO MANY CHRISTIAN DENOMINATIONS?",
+      "date": "2026-12-10T16:53:55+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0mX4pZahxuAgJki4JF76ANfkhLonAQv6BPW36yW7D9PDFaXkzWwfSSh8bn2diN86bl"
     },
     {
-      "id": "30027821826802171",
-      "title": "IS WEARING A ROSARY A SIN? WHAT IF THE REAL DANGER ISN’T WHAT’S AROUND YOUR NECK, BUT WHAT’S INSIDE YOUR HEART?",
-      "date": "2026-12-09T17:25:25+00:00",
+      "id": "30039912965593057",
+      "title": "SATURDAY OR SUNDAY: HAVE WE BEEN WORSHIPING GOD ON THE WRONG DAY?",
+      "date": "2026-12-10T16:40:28+00:00",
+      "subject": "Wisdom, Psalms & Worship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0qf7LXoyVckA99yfnFQPPWRH5ZCS2urZXTcnNtKuh8YgHT1FnnMKd3fNbHZHbodzxl"
+    },
+    {
+      "id": "30039483572302663",
+      "title": "IF YOU HAVE NEVER SPOKEN IN TONGUES, DOES THAT MEAN THE HOLY SPIRIT IS NOT IN YOU?",
+      "date": "2026-12-10T15:56:40+00:00",
       "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02uo9pU3yxjpua6Qg6yGpsR9bQJ9gfPmScacagaUD7ZpethR8L1n8E7Vw8ZbizpQnAl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0efYQb77RUSyZmrD945XYZK7VJus7r1mC9m6qoLsyaHRX9vps49w8kwN3HHZQtmvCl"
     },
     {
-      "id": "30027747803476240",
-      "title": "IS PRAYING TO MARY BIBLICAL OR IDOLATRY? THE QUESTION EVERY CHRISTIAN MUST HAVE THE COURAGE TO FACE.",
-      "date": "2026-12-09T17:17:41+00:00",
-      "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0gmdyhDdFiLNWgthyTRmJYtAJX2cW2dJ1zmftWh8WyFLg9DaBBX6hQ3aD1q2mGfNYl"
+      "id": "30038462269071460",
+      "title": "YOU WERE BAPTIZED BEFORE YOU COULD EVEN SAY THE NAME OF JESUS… BUT WAS THAT THE BAPTISM HE INTENDED?",
+      "date": "2026-12-10T14:16:05+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02fYS456H8phjUBScLziGawLAjpCV1vSCEaYNmgweWA3WkhLTduy7Anb8hnVpSFZ82l"
     },
     {
-      "id": "30027616093489411",
-      "title": "YOU FELT THE ATTRACTION. DID YOU ALREADY SIN? WHAT JESUS REALLY SAID ABOUT SEXUAL DESIRE WILL CHANGE EVERYTHING.",
-      "date": "2026-12-09T17:03:58+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SXaCAEoyXP7E1bRXnXSEfRdKm3PKQ5ANWJ3KmnFDio5Ny3D4SSsJNAoJg5DQRU3Hl"
+      "id": "30038312669086420",
+      "title": "YOUR KNEES MAY BE BOWED BEFORE A STATUE… BUT WHO REALLY HAS YOUR HEART?",
+      "date": "2026-12-10T14:01:52+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02YcKaasLxZovtR3gRjwyjsHX9b2LpYrWroS8ZNGL7fibZaEC3miYWS9fpzuoA3MuSl"
     },
     {
-      "id": "30027494716834882",
-      "title": "IS WATCHING PORN TOGETHER AS A MARRIED COUPLE STILL A SIN?",
-      "date": "2026-12-09T16:51:11+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02AmGKrHGdnNReSXaydWaoe6LNVPDeesxJR5KfKJXjbBR4XmQsQVfBbj6pT7EGB5qQl"
-    },
-    {
-      "id": "30027414216842932",
-      "title": "IS IT A SIN TO REFUSE SEX WITH YOUR SPOUSE? THE BIBLICAL TRUTH THAT MANY MARRIED CHRISTIANS ARE AFRAID TO TALK ABOUT",
-      "date": "2026-12-09T16:43:15+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02XCCFHE9LbJgMNxyjyZe2rehvq4k8dMidt4GHMdDRQ79F6WbL71jAYdR7ccuFqkfzl"
+      "id": "30038206035763750",
+      "title": "IF JESUS ALREADY PAID FOR YOUR SINS, WHY DO YOU NEED TO CONFESS THEM TO A PRIEST?",
+      "date": "2026-12-10T13:51:33+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0Bd4oK9y8PWmyE3BLBZcp9DHtH4XUEvGaurD3prbRfgAVGYaWYWrgnMuBByo5YAcil"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-10T06:49:15Z",
-  "discovered": 7,
-  "processed": 7,
-  "discoveredLastRun": 7,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-11T00:03:10Z",
+  "discovered": 10,
+  "processed": 10,
+  "discoveredLastRun": 10,
+  "pagesScanned": 2,
   "latest": {
-    "id": "30030314956552858",
-    "title": "WHAT IF THE CROSS WAS ENOUGH? Does the Bible Really Teach That Purgatory Exists?",
-    "date": "2026-12-09T22:11:47+00:00"
+    "id": "30042854165298937",
+    "title": "THEY DIED WITHOUT EVER HEARING THE NAME OF JESUS. DID GOD SEND THEM TO HELL?",
+    "date": "2026-12-10T22:36:35+00:00"
   },
-  "lastImportCount": 7,
-  "lastImportAt": "2026-12-10T06:50:05Z",
+  "lastImportCount": 10,
+  "lastImportAt": "2026-12-11T00:03:56Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10634,
+  "structuredMetadata": 10644,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-37e3b9e623f35229e4ebda6dd165da1d9eee4cd11ab5bf90af085dd79025345b",
-  "statusGeneratedAt": "2026-12-10T06:50:05Z"
+  "contentRevision": "sha256-de0ecace4e950530c5ca5862a1d01c01bc30e5e59b5ca4c05f7b3e99fbab666a",
+  "statusGeneratedAt": "2026-12-11T00:03:56Z"
 }
