@@ -1,58 +1,121 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 12 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-11T14:59:12Z",
-  "lastSuccess": "2026-12-11T14:59:12Z",
-  "currentTotal": 10647,
-  "totalWords": 19351444,
+  "lastCheck": "2026-12-12T07:41:19Z",
+  "lastSuccess": "2026-12-12T07:41:19Z",
+  "currentTotal": 10659,
+  "totalWords": 19385913,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 12,
   "recentAdded": [
     {
-      "id": "30050867674497586",
-      "title": "YOU PROMISED FOREVER… BUT WHAT IF YOUR HEART NO LONGER FEELS ANYTHING?",
-      "date": "2026-12-11T13:58:39+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Xg3WmNt51KH9jHErhw1CpMc9zHCZPjLgKC5BigGpKTiE3mtTWGcduzqpLmrjEGgMl"
+      "id": "30058684383715915",
+      "title": "THE MYSTERIOUS PRIEST WHO HAD NO RECORDED BEGINNING OR END: WHO WAS MELCHIZEDEK?",
+      "date": "2026-12-12T04:46:25+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0kvtGcckhzyZsquNSUt3iBMqggD4YarVKjkB9AiurkFVyhGkWweUPCQ951UCckKhRl"
     },
     {
-      "id": "30044431688474518",
-      "title": "THEY’RE SEPARATED, BUT STILL MARRIED: Is Your Love Story Becoming Someone Else’s Heartbreak?",
-      "date": "2026-12-11T01:59:13+00:00",
+      "id": "30058358470415173",
+      "title": "CAN CHRISTIANS WORK IN BARS, CASINOS OR NIGHTCLUBS? WHAT IF YOUR PAYCHECK COMES FROM SOMEONE ELSE'S TEMPTATION?",
+      "date": "2026-12-12T04:06:03+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0P81hY5msnGfn6GbA6Ha5CV5K6HMicqXDdPkZu5JWHoWL5h8VtFPUgsRzsnpsB5K6l"
+    },
+    {
+      "id": "30057910703793283",
+      "title": "CAN GOD BLESS MONEY EARNED THROUGH DISHONEST MEANS?",
+      "date": "2026-12-12T03:12:09+00:00",
+      "subject": "Money & Stewardship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CQVqzhaUS536QKoCuSebrZjKDRTkWC6PpxdXWGaBYSGvZDg3tYDD9wzaeGv1g25kl"
+    },
+    {
+      "id": "30057131300537890",
+      "title": "IS IT A SIN TO CHARGE INTEREST WHEN LENDING MONEY TO SOMEONE?",
+      "date": "2026-12-12T01:38:53+00:00",
+      "subject": "Money & Stewardship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02EVq6Fsq2FuH7UpEmVUrYHzbwMYQPHeMRmBAHfKwph23TSnA61jrG8uRWvPhEpiRvl"
+    },
+    {
+      "id": "30056934413890912",
+      "title": "DOES EVERY CHRISTIAN HAVE A GUARDIAN ANGEL? THE BIBLICAL TRUTH THAT MAY SURPRISE YOU",
+      "date": "2026-12-12T01:14:31+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid05dfoUwSEvY5Po9KQcZhnwUHutYo4woLeBec6Yx13gaK2MA1nnWa7sDC8znpRHV15l"
+    },
+    {
+      "id": "30054074414176912",
+      "title": "CAN SATAN ANSWER YOUR PRAYERS TO DECEIVE YOU?",
+      "date": "2026-12-11T19:23:21+00:00",
+      "subject": "Prayer & Spiritual Life",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02235SrczYJn7ZyMS3x1MUnYrdcQFqKUJKrxKfGpoH7e5Ty4bLGpK7JoHyRgzMRC4yl"
+    },
+    {
+      "id": "30053237644260589",
+      "title": "CAN CHRISTIANS JOIN RELIGIOUS FIESTAS? WHEN TRADITION AND JESUS COLLIDE",
+      "date": "2026-12-11T17:50:25+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eZXzVyLkpfFPpidGwvZCrCQJ95S2BjTG5vQP5TSMdR1xq2162xQrK5Bc5s3pgjpFl"
+    },
+    {
+      "id": "30052991970951823",
+      "title": "Or would you fall on your knees begging for mercy?",
+      "date": "2026-12-11T17:24:38+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CjPgeznasvWDssravuHCijgQ5XnqeqXpuxeYRFi9X4GLP1S2Qcn5EFjUWL6jijEZl"
+    },
+    {
+      "id": "30052747417642945",
+      "title": "CAN CHRISTIANS CELEBRATE VALENTINE’S DAY? WHEN THE WORLD CELEBRATES LOVE, WHAT DOES JESUS SEE?",
+      "date": "2026-12-11T17:00:17+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SSmYBnt6MeVjZRcg3Zt5DXoKnDh9vf2DTJfZ6ouyemYwNbF5uqAq3d91QLkZhiUDl"
+    },
+    {
+      "id": "30052434291007591",
+      "title": "IS CHRISTMAS PAGAN? The Uncomfortable Truth Every Christian Needs to Hear Before December 25",
+      "date": "2026-12-11T16:28:14+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08CxdmzAA1PqKNamZxrEYQY54N5fvAaVUXsJY2ynDAAzHsT8Md4oRQwKDBsiodTBMl"
+    },
+    {
+      "id": "30051691224415231",
+      "title": "SHE MADE THE FIRST MOVE… BUT DID SHE DISOBEY GOD? The Biblical Truth About Women Pursuing Men That the Church Rarely Talks About",
+      "date": "2026-12-11T15:16:11+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cBGusPr5WLh9Nsz4DDtH6rBMCK2PQ4yVdpWkdt8k79gAtxuftj2jTcMnJ5K5UjXgl"
+    },
+    {
+      "id": "30051540747763612",
+      "title": "DOES A WIFE HAVE TO OBEY HER HUSBAND EVEN WHEN HE'S WRONG? WHAT GOD NEVER ASKED A WOMAN TO ENDURE",
+      "date": "2026-12-11T15:02:19+00:00",
       "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03NwjPsjozMs9mhDq8iubTXbxYAoCmB5rK57BKqnx2nbxxodZoypKvwpcWihGdoPnl"
-    },
-    {
-      "id": "30043529171898103",
-      "title": "WHAT IF EVERYTHING YOU BELIEVED ABOUT HELL WAS INCOMPLETE?",
-      "date": "2026-12-11T00:07:05+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0323WhUyUNkSGBF9EJnxBheSEukrAttw5XqRfSwuBSSZ8eDkbccgEa67BjFTYvNWh2l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZXQ3VqRdS8cULyA73BtJMeS8F6uAt91y5GABCihMXD56gSWDM1PzpKDAZN5NmAYAl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-11T14:58:17Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-12T07:40:20Z",
+  "discovered": 12,
+  "processed": 12,
+  "discoveredLastRun": 12,
+  "pagesScanned": 2,
   "latest": {
-    "id": "30050867674497586",
-    "title": "YOU PROMISED FOREVER… BUT WHAT IF YOUR HEART NO LONGER FEELS ANYTHING?",
-    "date": "2026-12-11T13:58:39+00:00"
+    "id": "30058684383715915",
+    "title": "THE MYSTERIOUS PRIEST WHO HAD NO RECORDED BEGINNING OR END: WHO WAS MELCHIZEDEK?",
+    "date": "2026-12-12T04:46:25+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-11T14:59:12Z",
+  "lastImportCount": 12,
+  "lastImportAt": "2026-12-12T07:41:19Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10647,
+  "structuredMetadata": 10659,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-621aa1ee110494532f2204259a004991b93462c1215404d407e00a28be52810a",
-  "statusGeneratedAt": "2026-12-11T14:59:12Z"
+  "contentRevision": "sha256-112a166a18da233a9c9c7fc80fec486bef01a6c5ae620e50244e6185ea6292a0",
+  "statusGeneratedAt": "2026-12-12T07:41:19Z"
 }
