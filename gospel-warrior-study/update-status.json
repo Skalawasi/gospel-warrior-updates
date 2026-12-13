@@ -1,93 +1,79 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 8 new public studies.",
+  "message": "Added 6 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-13T00:02:56Z",
-  "lastSuccess": "2026-12-13T00:02:56Z",
-  "currentTotal": 10667,
-  "totalWords": 19411368,
+  "lastCheck": "2026-12-13T13:21:14Z",
+  "lastSuccess": "2026-12-13T13:21:14Z",
+  "currentTotal": 10673,
+  "totalWords": 19431129,
   "subjects": 17,
-  "addedLastRun": 8,
+  "addedLastRun": 6,
   "recentAdded": [
     {
-      "id": "30066213959629624",
-      "title": "WHY THE NUMBER 1 ALWAYS POINTS BACK TO GOD ALONE",
-      "date": "2026-12-12T19:17:30+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0V2H67iPkySW2t6iGkKk8NXX1nKvHHP3mKqPa3CQacB8xr2xcRps6RApUy4DQFB3Nl"
-    },
-    {
-      "id": "30065923579658662",
-      "title": "THE MYSTERY OF THE NUMBER 6: WHY HUMANITY ALWAYS FALLS SHORT WITHOUT GOD",
-      "date": "2026-12-12T18:40:44+00:00",
+      "id": "30071905389060481",
+      "title": "SEVEN: THE NUMBER GOD KEEPS REPEATING — AND THE MESSAGE MOST PEOPLE MISS",
+      "date": "2026-12-13T08:48:36+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NPRLD4Ai8LkrhrmK3z6XwxWmDWKUx5ypZyri1SL37vuCYaJLT7E66hGU1psVmPSFl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wUMLuNFnM4PSCN2MKoVaBUt6StEHtUZuX9XAeDvUSA6HAh393RXWmeS45wuedRxhl"
     },
     {
-      "id": "30065550356362651",
-      "title": "WHY THE NUMBER 10 IS LINKED TO TESTING: WHAT IF YOUR GREATEST STRUGGLE IS REVEALING WHAT YOU TRULY BELIEVE?",
-      "date": "2026-12-12T17:57:13+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02viT11trP9JmXKk7mY6KHEvtrtAfUjCfj5bMGfu87FpJC4FFH2JvL7kByHmtNnYtJl"
-    },
-    {
-      "id": "30065345653049788",
-      "title": "WHY THE NUMBER 3 SIGNALS TURNING POINTS IN THE BIBLE: WHEN GOD REWRITES WHAT SEEMS TO BE THE END",
-      "date": "2026-12-12T17:34:16+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02pukgPqN79844m1SZV4EJ6yFtePZiDLHAJUr27Hg3GR6hodwUJ9KPEVs1SqYBQXYMl"
-    },
-    {
-      "id": "30065153106402376",
-      "title": "THE MYSTERY OF 12: Why God Keeps Returning to This Number Throughout Scripture",
-      "date": "2026-12-12T17:13:01+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02d4Afh5C9xwpACgegMc47BeeZdw24MqMgaxtTDzLivp3dErMtMhRoc8EJYPkerKfJl"
-    },
-    {
-      "id": "30064331906484496",
-      "title": "THE NUMBER 7: GOD WAS REVEALING SOMETHING FAR GREATER THAN COMPLETION",
-      "date": "2026-12-12T15:47:40+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0T5nspy1tkayS1bZfpQR3uy55KxYCcRkZcgXMMhSKru33SCLD3iNsko3Vvcem6wSel"
-    },
-    {
-      "id": "30064024756515211",
-      "title": "THE 3-DAY PATTERN YOU KEEP IGNORING IN THE BIBLE",
-      "date": "2026-12-12T15:16:59+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0DPHeVKgP2DG7i9XawbiPAGERMtZEnedjRXwQo2EFZJisVQfAXVjx3ihqXQ5qxRuxl"
-    },
-    {
-      "id": "30062931096624577",
-      "title": "WHY DOES GOD KEEP USING THE NUMBER 40 BEFORE EVERYTHING CHANGES?",
-      "date": "2026-12-12T13:26:22+00:00",
+      "id": "30071534292430924",
+      "title": "THE MYSTERY OF 7: WHY GOD'S STORY BEGINS WITH SEVEN AND ENDS WITH SEVEN",
+      "date": "2026-12-13T07:55:42+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mjBvtZW632d57RbAotPGXgc3KtJ23gkwU9P1GwdF1qVF811wVBc4Vy1tTLPKW9kJl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VLxEaNTDitGZwLhrtAihtye1HdieRtTYb1dNupXdyGLNHXCpjzMzqsH8YHJk9NDal"
+    },
+    {
+      "id": "30070984759152544",
+      "title": "WHY DOES GOD KEEP USING THE NUMBER 40? THE BIBLICAL PATTERN THAT CHANGES HOW YOU SEE YOUR WAITING SEASON",
+      "date": "2026-12-13T06:35:15+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PixiLeD4P2wh4owidUFWMc1rUi9j219u7tZSHqU8P8mC9yY75c4iZV9NGiTGxNKal"
+    },
+    {
+      "id": "30070215349229485",
+      "title": "WHY JESUS FASTED 40 DAYS: THE BIBLICAL PATTERN THAT CONNECTS THE FLOOD, MOSES, ISRAEL, ELIJAH, AND YOUR DARKEST SEASON",
+      "date": "2026-12-13T04:44:59+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02i3FHQmchCUiniX39yt2ssCudDhMKs8czXgaFt1xAjkdtX68u7kWTzUmz4ccrwjn8l"
+    },
+    {
+      "id": "30070152459235774",
+      "title": "WE HATE CORRUPTION—UNTIL IT BENEFITS US.",
+      "date": "2026-12-13T04:36:32+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0uDUCVC2jmwAMXZfhxQkMjrxxLAN4gsM6zNozLCrC6nrTPJXRteoQzND3uN8QFaJl"
+    },
+    {
+      "id": "30070093235908363",
+      "title": "THE MYSTERY OF NUMBER 8: WHEN GOD WRITES A NEW BEGINNING AFTER EVERYTHING SEEMS OVER",
+      "date": "2026-12-13T04:28:34+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0rjgx47drmYsS7o24Ae6rGSYQAzaxVz3ZREB9LpvPPfwhqqSFkNxPVoTj8A6a9tMrl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-13T00:01:56Z",
-  "discovered": 8,
-  "processed": 8,
-  "discoveredLastRun": 8,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-12-13T13:20:25Z",
+  "discovered": 6,
+  "processed": 6,
+  "discoveredLastRun": 6,
+  "pagesScanned": 1,
   "latest": {
-    "id": "30066213959629624",
-    "title": "WHY THE NUMBER 1 ALWAYS POINTS BACK TO GOD ALONE",
-    "date": "2026-12-12T19:17:30+00:00"
+    "id": "30071905389060481",
+    "title": "SEVEN: THE NUMBER GOD KEEPS REPEATING — AND THE MESSAGE MOST PEOPLE MISS",
+    "date": "2026-12-13T08:48:36+00:00"
   },
-  "lastImportCount": 8,
-  "lastImportAt": "2026-12-13T00:02:56Z",
+  "lastImportCount": 6,
+  "lastImportAt": "2026-12-13T13:21:14Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10667,
+  "structuredMetadata": 10673,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-314bbc1a3b98d5b3d39ca5ab114416a7479b9e80eca20cb4f0e792bb81f771e4",
-  "statusGeneratedAt": "2026-12-13T00:02:56Z"
+  "contentRevision": "sha256-687da4dfd3461ea2411bdeb1f3fe34e5491c808c43a9fde3c8729afd018e80da",
+  "statusGeneratedAt": "2026-12-13T13:21:14Z"
 }
