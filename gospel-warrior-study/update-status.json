@@ -1,121 +1,93 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 12 new public studies.",
+  "message": "Added 8 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-12T07:41:19Z",
-  "lastSuccess": "2026-12-12T07:41:19Z",
-  "currentTotal": 10659,
-  "totalWords": 19385913,
+  "lastCheck": "2026-12-13T00:02:56Z",
+  "lastSuccess": "2026-12-13T00:02:56Z",
+  "currentTotal": 10667,
+  "totalWords": 19411368,
   "subjects": 17,
-  "addedLastRun": 12,
+  "addedLastRun": 8,
   "recentAdded": [
     {
-      "id": "30058684383715915",
-      "title": "THE MYSTERIOUS PRIEST WHO HAD NO RECORDED BEGINNING OR END: WHO WAS MELCHIZEDEK?",
-      "date": "2026-12-12T04:46:25+00:00",
+      "id": "30066213959629624",
+      "title": "WHY THE NUMBER 1 ALWAYS POINTS BACK TO GOD ALONE",
+      "date": "2026-12-12T19:17:30+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0V2H67iPkySW2t6iGkKk8NXX1nKvHHP3mKqPa3CQacB8xr2xcRps6RApUy4DQFB3Nl"
+    },
+    {
+      "id": "30065923579658662",
+      "title": "THE MYSTERY OF THE NUMBER 6: WHY HUMANITY ALWAYS FALLS SHORT WITHOUT GOD",
+      "date": "2026-12-12T18:40:44+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0kvtGcckhzyZsquNSUt3iBMqggD4YarVKjkB9AiurkFVyhGkWweUPCQ951UCckKhRl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NPRLD4Ai8LkrhrmK3z6XwxWmDWKUx5ypZyri1SL37vuCYaJLT7E66hGU1psVmPSFl"
     },
     {
-      "id": "30058358470415173",
-      "title": "CAN CHRISTIANS WORK IN BARS, CASINOS OR NIGHTCLUBS? WHAT IF YOUR PAYCHECK COMES FROM SOMEONE ELSE'S TEMPTATION?",
-      "date": "2026-12-12T04:06:03+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0P81hY5msnGfn6GbA6Ha5CV5K6HMicqXDdPkZu5JWHoWL5h8VtFPUgsRzsnpsB5K6l"
+      "id": "30065550356362651",
+      "title": "WHY THE NUMBER 10 IS LINKED TO TESTING: WHAT IF YOUR GREATEST STRUGGLE IS REVEALING WHAT YOU TRULY BELIEVE?",
+      "date": "2026-12-12T17:57:13+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02viT11trP9JmXKk7mY6KHEvtrtAfUjCfj5bMGfu87FpJC4FFH2JvL7kByHmtNnYtJl"
     },
     {
-      "id": "30057910703793283",
-      "title": "CAN GOD BLESS MONEY EARNED THROUGH DISHONEST MEANS?",
-      "date": "2026-12-12T03:12:09+00:00",
-      "subject": "Money & Stewardship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CQVqzhaUS536QKoCuSebrZjKDRTkWC6PpxdXWGaBYSGvZDg3tYDD9wzaeGv1g25kl"
+      "id": "30065345653049788",
+      "title": "WHY THE NUMBER 3 SIGNALS TURNING POINTS IN THE BIBLE: WHEN GOD REWRITES WHAT SEEMS TO BE THE END",
+      "date": "2026-12-12T17:34:16+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02pukgPqN79844m1SZV4EJ6yFtePZiDLHAJUr27Hg3GR6hodwUJ9KPEVs1SqYBQXYMl"
     },
     {
-      "id": "30057131300537890",
-      "title": "IS IT A SIN TO CHARGE INTEREST WHEN LENDING MONEY TO SOMEONE?",
-      "date": "2026-12-12T01:38:53+00:00",
-      "subject": "Money & Stewardship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02EVq6Fsq2FuH7UpEmVUrYHzbwMYQPHeMRmBAHfKwph23TSnA61jrG8uRWvPhEpiRvl"
+      "id": "30065153106402376",
+      "title": "THE MYSTERY OF 12: Why God Keeps Returning to This Number Throughout Scripture",
+      "date": "2026-12-12T17:13:01+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02d4Afh5C9xwpACgegMc47BeeZdw24MqMgaxtTDzLivp3dErMtMhRoc8EJYPkerKfJl"
     },
     {
-      "id": "30056934413890912",
-      "title": "DOES EVERY CHRISTIAN HAVE A GUARDIAN ANGEL? THE BIBLICAL TRUTH THAT MAY SURPRISE YOU",
-      "date": "2026-12-12T01:14:31+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid05dfoUwSEvY5Po9KQcZhnwUHutYo4woLeBec6Yx13gaK2MA1nnWa7sDC8znpRHV15l"
+      "id": "30064331906484496",
+      "title": "THE NUMBER 7: GOD WAS REVEALING SOMETHING FAR GREATER THAN COMPLETION",
+      "date": "2026-12-12T15:47:40+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0T5nspy1tkayS1bZfpQR3uy55KxYCcRkZcgXMMhSKru33SCLD3iNsko3Vvcem6wSel"
     },
     {
-      "id": "30054074414176912",
-      "title": "CAN SATAN ANSWER YOUR PRAYERS TO DECEIVE YOU?",
-      "date": "2026-12-11T19:23:21+00:00",
-      "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02235SrczYJn7ZyMS3x1MUnYrdcQFqKUJKrxKfGpoH7e5Ty4bLGpK7JoHyRgzMRC4yl"
+      "id": "30064024756515211",
+      "title": "THE 3-DAY PATTERN YOU KEEP IGNORING IN THE BIBLE",
+      "date": "2026-12-12T15:16:59+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0DPHeVKgP2DG7i9XawbiPAGERMtZEnedjRXwQo2EFZJisVQfAXVjx3ihqXQ5qxRuxl"
     },
     {
-      "id": "30053237644260589",
-      "title": "CAN CHRISTIANS JOIN RELIGIOUS FIESTAS? WHEN TRADITION AND JESUS COLLIDE",
-      "date": "2026-12-11T17:50:25+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eZXzVyLkpfFPpidGwvZCrCQJ95S2BjTG5vQP5TSMdR1xq2162xQrK5Bc5s3pgjpFl"
-    },
-    {
-      "id": "30052991970951823",
-      "title": "Or would you fall on your knees begging for mercy?",
-      "date": "2026-12-11T17:24:38+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CjPgeznasvWDssravuHCijgQ5XnqeqXpuxeYRFi9X4GLP1S2Qcn5EFjUWL6jijEZl"
-    },
-    {
-      "id": "30052747417642945",
-      "title": "CAN CHRISTIANS CELEBRATE VALENTINE’S DAY? WHEN THE WORLD CELEBRATES LOVE, WHAT DOES JESUS SEE?",
-      "date": "2026-12-11T17:00:17+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SSmYBnt6MeVjZRcg3Zt5DXoKnDh9vf2DTJfZ6ouyemYwNbF5uqAq3d91QLkZhiUDl"
-    },
-    {
-      "id": "30052434291007591",
-      "title": "IS CHRISTMAS PAGAN? The Uncomfortable Truth Every Christian Needs to Hear Before December 25",
-      "date": "2026-12-11T16:28:14+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08CxdmzAA1PqKNamZxrEYQY54N5fvAaVUXsJY2ynDAAzHsT8Md4oRQwKDBsiodTBMl"
-    },
-    {
-      "id": "30051691224415231",
-      "title": "SHE MADE THE FIRST MOVE… BUT DID SHE DISOBEY GOD? The Biblical Truth About Women Pursuing Men That the Church Rarely Talks About",
-      "date": "2026-12-11T15:16:11+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cBGusPr5WLh9Nsz4DDtH6rBMCK2PQ4yVdpWkdt8k79gAtxuftj2jTcMnJ5K5UjXgl"
-    },
-    {
-      "id": "30051540747763612",
-      "title": "DOES A WIFE HAVE TO OBEY HER HUSBAND EVEN WHEN HE'S WRONG? WHAT GOD NEVER ASKED A WOMAN TO ENDURE",
-      "date": "2026-12-11T15:02:19+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZXQ3VqRdS8cULyA73BtJMeS8F6uAt91y5GABCihMXD56gSWDM1PzpKDAZN5NmAYAl"
+      "id": "30062931096624577",
+      "title": "WHY DOES GOD KEEP USING THE NUMBER 40 BEFORE EVERYTHING CHANGES?",
+      "date": "2026-12-12T13:26:22+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mjBvtZW632d57RbAotPGXgc3KtJ23gkwU9P1GwdF1qVF811wVBc4Vy1tTLPKW9kJl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-12T07:40:20Z",
-  "discovered": 12,
-  "processed": 12,
-  "discoveredLastRun": 12,
+  "lastCheckStarted": "2026-12-13T00:01:56Z",
+  "discovered": 8,
+  "processed": 8,
+  "discoveredLastRun": 8,
   "pagesScanned": 2,
   "latest": {
-    "id": "30058684383715915",
-    "title": "THE MYSTERIOUS PRIEST WHO HAD NO RECORDED BEGINNING OR END: WHO WAS MELCHIZEDEK?",
-    "date": "2026-12-12T04:46:25+00:00"
+    "id": "30066213959629624",
+    "title": "WHY THE NUMBER 1 ALWAYS POINTS BACK TO GOD ALONE",
+    "date": "2026-12-12T19:17:30+00:00"
   },
-  "lastImportCount": 12,
-  "lastImportAt": "2026-12-12T07:41:19Z",
+  "lastImportCount": 8,
+  "lastImportAt": "2026-12-13T00:02:56Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10659,
+  "structuredMetadata": 10667,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-112a166a18da233a9c9c7fc80fec486bef01a6c5ae620e50244e6185ea6292a0",
-  "statusGeneratedAt": "2026-12-12T07:41:19Z"
+  "contentRevision": "sha256-314bbc1a3b98d5b3d39ca5ab114416a7479b9e80eca20cb4f0e792bb81f771e4",
+  "statusGeneratedAt": "2026-12-13T00:02:56Z"
 }
