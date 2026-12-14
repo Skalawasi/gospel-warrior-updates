@@ -1,58 +1,121 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 12 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-14T05:01:26Z",
-  "lastSuccess": "2026-12-14T05:01:26Z",
-  "currentTotal": 10676,
-  "totalWords": 19443357,
+  "lastCheck": "2026-12-14T22:29:31Z",
+  "lastSuccess": "2026-12-14T22:29:31Z",
+  "currentTotal": 10688,
+  "totalWords": 19492399,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 12,
   "recentAdded": [
     {
-      "id": "30076365248614495",
-      "title": "TWELVE TRIBES. TWELVE APOSTLES. TWELVE GATES: THE BIBLICAL PATTERN THAT FINALLY MAKES SENSE IN REVELATION",
-      "date": "2026-12-13T17:25:22+00:00",
+      "id": "30089578720626481",
+      "title": "IF JESUS IS GOD, THEN WHO WAS HE TALKING TO? AND WHO WAS THE VOICE FROM HEAVEN CALLING HIM “MY BELOVED SON”?",
+      "date": "2026-12-14T21:49:32+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031VJDJ8PGEpZtgZjCDu5ZR5YUSGjbomYFqo9m7kkG2iw2tesYgVbHxwPM8X78MQChl"
+    },
+    {
+      "id": "30089457237305296",
+      "title": "THE GOD WHO BRINGS YOU THROUGH THE WATER: Why Noah’s Flood, the Red Sea, and Baptism Tell the Same Extraordinary Story",
+      "date": "2026-12-14T21:32:48+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VzrFHAdDYcWbkCke1ANY766EyqZX42NytvUnk4VAA4S1t4Awvd1oFoiUfZFJceFxl"
+    },
+    {
+      "id": "30087083067542713",
+      "title": "THE WOMEN AT THE WELLS: THE BIBLICAL PATTERN THAT CHANGES EVERYTHING ABOUT JESUS AND THE SAMARITAN WOMAN",
+      "date": "2026-12-14T16:52:19+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0221sqx6cKcWn6GXyh3gA122kREPqzsBmgng2SsenPfKQnc32Gbtwgddo3ch44Nv12l"
+    },
+    {
+      "id": "30086687970915556",
+      "title": "THE FIRST ADAM LOST PARADISE. THE LAST ADAM OPENED IT AGAIN.",
+      "date": "2026-12-14T16:12:49+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0k5QywkRCohPkEcMjzEmD6YZm9JKRnjPkwT9pgqWTZjAUDiiVDKr8jBtSw5z21WqVl"
+    },
+    {
+      "id": "30085774247673595",
+      "title": "THE FATHER, THE SON, AND THE SACRIFICE THAT CHANGED EVERYTHING",
+      "date": "2026-12-14T14:46:48+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0318DiR1im4g9nrwBRUNZGGG8XrUwwEZnQVfx8v5Z1q7ZG1MFtay5UvKV88EMxAYozl"
+    },
+    {
+      "id": "30085591667691853",
+      "title": "THE SCARLET THREAD: THE PROSTITUTE, THE FALLEN WALLS, AND THE BLOOD THAT CHANGED EVERYTHING",
+      "date": "2026-12-14T14:31:10+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02LCJQvraM2Lyd8fBcyeNKTSQiKUFkkqtrxfzGiowHkKZyEFwgj9GVqb7jgwzQLxFul"
+    },
+    {
+      "id": "30085489771035376",
+      "title": "THE 1,000 YEARS OF REVELATION: THE PROPHECY THAT HAS DIVIDED CHRISTIANS FOR CENTURIES",
+      "date": "2026-12-14T14:21:13+00:00",
       "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZEoKcjdBqXKuWDAmo2kE5TkWzFoSdLLT14QxHikgPtUo4rbg7TsHXaRUyjbB7Yqnl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02gWtxA3g7zAyEHECG2ppiKLTNxBt7LwRqaCMFb6V1Tk8uFWvuSVSoteKmwU8ACT3ql"
     },
     {
-      "id": "30076171511967202",
-      "title": "THE NUMBER 12: THE BIBLICAL PATTERN THAT CONNECTS ISRAEL, JESUS, AND YOUR ETERNAL DESTINY",
-      "date": "2026-12-13T17:03:32+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid09PmFFNZUQ7yMuCWwNYo274tT2MZzBjNscDJoAeimecPuQb6zPU5ENAZNmYw62nv3l"
+      "id": "30084529167798103",
+      "title": "WHAT IF THE 144,000 ISN’T ABOUT HOW FEW PEOPLE GOD WILL SAVE?",
+      "date": "2026-12-14T12:43:57+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0autUQ8UzbMEZsx17t97uZ8LfwJ1PshjFnmFuPvKwjeL7YKirbyiNueLkpuvqAMK3l"
     },
     {
-      "id": "30076089741975379",
-      "title": "JONAH WAS SWALLOWED. JESUS WAS BURIED. THREE DAYS LATER, EVERYTHING CHANGED.",
-      "date": "2026-12-13T16:54:34+00:00",
+      "id": "30083823967868623",
+      "title": "666: THE NUMBER EVERYONE FEARS—BUT FEW TRULY UNDERSTAND",
+      "date": "2026-12-14T11:28:22+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0oPBp9djT2FrPHWoTGwqQpNbEktah9S3ZMVRLasdhGQaihxZad6WvtgJTzJjAmfdXl"
+    },
+    {
+      "id": "30083719437879076",
+      "title": "WHY DID PENTECOST COME EXACTLY 50 DAYS AFTER PASSOVER? THE BIBLICAL CONNECTION THAT CHANGES EVERYTHING",
+      "date": "2026-12-14T11:16:50+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid033XToVR1Qjb6zmbC3yxmie59iBqWCmVTAPt6xJzK8kVuUniA89XbcE4LqJwphg9uel"
+    },
+    {
+      "id": "30083563497894670",
+      "title": "FOUR MEN. FORTY DAYS. ONE DIVINE PATTERN: What God Was Revealing Through Noah, Moses, Elijah, and Jesus",
+      "date": "2026-12-14T10:58:55+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02xAsMMnuGcPB5uLRJcuQcQJmkVAHvXY7TBwcxunumH2Aqi2W5jZUSgCRgPS3kAp79l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qQ9eEEWp2u2WFebtgm9mL5U6uHU8C4RjMVpfzwXVKghZWTGpLPeynKL6QWjMHH7Gl"
+    },
+    {
+      "id": "30076011135316573",
+      "title": "WHY JESUS ROSE ON THE THIRD DAY: THE BIBLICAL PATTERN THAT BEGAN LONG BEFORE THE CROSS",
+      "date": "2026-12-13T16:46:04+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wBCvg23NGoAUEt7nN9N6o6WQUeHwZpaqeLQsah6aC5CL3srifjk8xyMafwt1xkrMl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-14T05:00:34Z",
-  "discovered": 4,
-  "processed": 4,
-  "discoveredLastRun": 4,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-14T22:28:33Z",
+  "discovered": 12,
+  "processed": 12,
+  "discoveredLastRun": 12,
+  "pagesScanned": 2,
   "latest": {
-    "id": "30076365248614495",
-    "title": "TWELVE TRIBES. TWELVE APOSTLES. TWELVE GATES: THE BIBLICAL PATTERN THAT FINALLY MAKES SENSE IN REVELATION",
-    "date": "2026-12-13T17:25:22+00:00"
+    "id": "30089578720626481",
+    "title": "IF JESUS IS GOD, THEN WHO WAS HE TALKING TO? AND WHO WAS THE VOICE FROM HEAVEN CALLING HIM “MY BELOVED SON”?",
+    "date": "2026-12-14T21:49:32+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-14T05:01:26Z",
+  "lastImportCount": 12,
+  "lastImportAt": "2026-12-14T22:29:31Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10676,
+  "structuredMetadata": 10688,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-61173e1055a94a6add4abda4f9cb6970528394325a60b273b6ce2f7997296108",
-  "statusGeneratedAt": "2026-12-14T05:01:26Z"
+  "contentRevision": "sha256-45709f2a615a5403f7e2d64945ceff63d3849d79e47b1b9ea429d7ad07066c5e",
+  "statusGeneratedAt": "2026-12-14T22:29:31Z"
 }
