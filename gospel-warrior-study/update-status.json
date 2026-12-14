@@ -1,79 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 6 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-13T13:21:14Z",
-  "lastSuccess": "2026-12-13T13:21:14Z",
-  "currentTotal": 10673,
-  "totalWords": 19431129,
+  "lastCheck": "2026-12-14T05:01:26Z",
+  "lastSuccess": "2026-12-14T05:01:26Z",
+  "currentTotal": 10676,
+  "totalWords": 19443357,
   "subjects": 17,
-  "addedLastRun": 6,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30071905389060481",
-      "title": "SEVEN: THE NUMBER GOD KEEPS REPEATING — AND THE MESSAGE MOST PEOPLE MISS",
-      "date": "2026-12-13T08:48:36+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wUMLuNFnM4PSCN2MKoVaBUt6StEHtUZuX9XAeDvUSA6HAh393RXWmeS45wuedRxhl"
+      "id": "30076365248614495",
+      "title": "TWELVE TRIBES. TWELVE APOSTLES. TWELVE GATES: THE BIBLICAL PATTERN THAT FINALLY MAKES SENSE IN REVELATION",
+      "date": "2026-12-13T17:25:22+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZEoKcjdBqXKuWDAmo2kE5TkWzFoSdLLT14QxHikgPtUo4rbg7TsHXaRUyjbB7Yqnl"
     },
     {
-      "id": "30071534292430924",
-      "title": "THE MYSTERY OF 7: WHY GOD'S STORY BEGINS WITH SEVEN AND ENDS WITH SEVEN",
-      "date": "2026-12-13T07:55:42+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VLxEaNTDitGZwLhrtAihtye1HdieRtTYb1dNupXdyGLNHXCpjzMzqsH8YHJk9NDal"
-    },
-    {
-      "id": "30070984759152544",
-      "title": "WHY DOES GOD KEEP USING THE NUMBER 40? THE BIBLICAL PATTERN THAT CHANGES HOW YOU SEE YOUR WAITING SEASON",
-      "date": "2026-12-13T06:35:15+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PixiLeD4P2wh4owidUFWMc1rUi9j219u7tZSHqU8P8mC9yY75c4iZV9NGiTGxNKal"
-    },
-    {
-      "id": "30070215349229485",
-      "title": "WHY JESUS FASTED 40 DAYS: THE BIBLICAL PATTERN THAT CONNECTS THE FLOOD, MOSES, ISRAEL, ELIJAH, AND YOUR DARKEST SEASON",
-      "date": "2026-12-13T04:44:59+00:00",
+      "id": "30076171511967202",
+      "title": "THE NUMBER 12: THE BIBLICAL PATTERN THAT CONNECTS ISRAEL, JESUS, AND YOUR ETERNAL DESTINY",
+      "date": "2026-12-13T17:03:32+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02i3FHQmchCUiniX39yt2ssCudDhMKs8czXgaFt1xAjkdtX68u7kWTzUmz4ccrwjn8l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid09PmFFNZUQ7yMuCWwNYo274tT2MZzBjNscDJoAeimecPuQb6zPU5ENAZNmYw62nv3l"
     },
     {
-      "id": "30070152459235774",
-      "title": "WE HATE CORRUPTION—UNTIL IT BENEFITS US.",
-      "date": "2026-12-13T04:36:32+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0uDUCVC2jmwAMXZfhxQkMjrxxLAN4gsM6zNozLCrC6nrTPJXRteoQzND3uN8QFaJl"
-    },
-    {
-      "id": "30070093235908363",
-      "title": "THE MYSTERY OF NUMBER 8: WHEN GOD WRITES A NEW BEGINNING AFTER EVERYTHING SEEMS OVER",
-      "date": "2026-12-13T04:28:34+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0rjgx47drmYsS7o24Ae6rGSYQAzaxVz3ZREB9LpvPPfwhqqSFkNxPVoTj8A6a9tMrl"
+      "id": "30076089741975379",
+      "title": "JONAH WAS SWALLOWED. JESUS WAS BURIED. THREE DAYS LATER, EVERYTHING CHANGED.",
+      "date": "2026-12-13T16:54:34+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02xAsMMnuGcPB5uLRJcuQcQJmkVAHvXY7TBwcxunumH2Aqi2W5jZUSgCRgPS3kAp79l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-13T13:20:25Z",
-  "discovered": 6,
-  "processed": 6,
-  "discoveredLastRun": 6,
+  "lastCheckStarted": "2026-12-14T05:00:34Z",
+  "discovered": 4,
+  "processed": 4,
+  "discoveredLastRun": 4,
   "pagesScanned": 1,
   "latest": {
-    "id": "30071905389060481",
-    "title": "SEVEN: THE NUMBER GOD KEEPS REPEATING — AND THE MESSAGE MOST PEOPLE MISS",
-    "date": "2026-12-13T08:48:36+00:00"
+    "id": "30076365248614495",
+    "title": "TWELVE TRIBES. TWELVE APOSTLES. TWELVE GATES: THE BIBLICAL PATTERN THAT FINALLY MAKES SENSE IN REVELATION",
+    "date": "2026-12-13T17:25:22+00:00"
   },
-  "lastImportCount": 6,
-  "lastImportAt": "2026-12-13T13:21:14Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-14T05:01:26Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10673,
+  "structuredMetadata": 10676,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-687da4dfd3461ea2411bdeb1f3fe34e5491c808c43a9fde3c8729afd018e80da",
-  "statusGeneratedAt": "2026-12-13T13:21:14Z"
+  "contentRevision": "sha256-61173e1055a94a6add4abda4f9cb6970528394325a60b273b6ce2f7997296108",
+  "statusGeneratedAt": "2026-12-14T05:01:26Z"
 }
