@@ -1,86 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 7 new public studies.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-15T16:45:40Z",
-  "lastSuccess": "2026-12-15T16:45:40Z",
-  "currentTotal": 10695,
-  "totalWords": 19521029,
+  "lastCheck": "2026-12-16T08:02:21Z",
+  "lastSuccess": "2026-12-16T08:02:21Z",
+  "currentTotal": 10700,
+  "totalWords": 19535680,
   "subjects": 17,
-  "addedLastRun": 7,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "30097916813126005",
-      "title": "THE MOUNTAIN WHERE THE ENTIRE BIBLE COLLIDED: WHY MOSES AND ELIJAH APPEARED WITH JESUS",
-      "date": "2026-12-15T14:11:04+00:00",
+      "id": "30102452006005819",
+      "title": "✝️ THREE CROSSES. TWO CRIMINALS. ONE INNOCENT KING: WHY JESUS WAS CRUCIFIED IN THE MIDDLE",
+      "date": "2026-12-15T21:57:25+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02aGeUq2rnRerLshS3gJtNUR5CZKSneCZJiJDmcUK7stDT5yBEcHwMeAiCoQVE6x4hl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0vzHcjSkGYfxPUA47pEqwZjAo1NGe3uzaoy1jeGia2kJgwxstfoRhot8HnzzGPh8Cl"
     },
     {
-      "id": "30097368923180794",
-      "title": "TWO MEN. TWO WILDERNESSES. FORTY DAYS. ONE ASTONISHING REVELATION ABOUT JESUS.",
-      "date": "2026-12-15T13:21:00+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08UoC2K9sypPZEk3whH4EK2Hvrk29j3DLeDMDWgYEbDZ9eyhvpKNSX7aqC2AefoExl"
+      "id": "30102342796016740",
+      "title": "THREE DENIALS. THREE QUESTIONS. ONE SAVIOR WHO REFUSED TO GIVE UP ON PETER.",
+      "date": "2026-12-15T21:47:53+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid024C1sxecDZViWrSTB1zQr3VSo6u5qxmUmeA7mjNHQLW6FphFp9vaJyxhzif6zFxpxl"
     },
     {
-      "id": "30097277386523281",
-      "title": "THE FIRE THAT NEVER STOPPED BURNING: From the Pillar of Fire to Mount Carmel to Pentecost",
-      "date": "2026-12-15T13:12:28+00:00",
+      "id": "30099981826252837",
+      "title": "“REMEMBER”: One of the Bible’s Most Spiritually Dangerous Commands to Ignore",
+      "date": "2026-12-15T17:34:33+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08UFYYY27B64764NMMVwWbKxtEePy5whn4j7HVsWkbwqzs2SSZ2u1R1WMzrw4XQ9al"
+    },
+    {
+      "id": "30099800269604326",
+      "title": "WHAT IF THE MOST DANGEROUS PEOPLE IN CHURCH ARE THE ONES WHO THINK THEY'RE ALREADY SAVED?",
+      "date": "2026-12-15T17:15:22+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0UucoWHuuhaEXsmT8jfYDv8qGorEe1Bwrs3XYAUiFpJe7Rj86dSrEGV4nP4wiJRznl"
+    },
+    {
+      "id": "30099723949611958",
+      "title": "GOD STOPPED A RIVER, BUT JOSHUA TOLD THEM TO CARRY STONES. WHY?",
+      "date": "2026-12-15T17:07:07+00:00",
       "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid028PmkwmY5qnWt8ad8qPvy6bFqtX1yKdRtDjFssmQ9RYyu59U8LDkBJQ2TijsZjfRCl"
-    },
-    {
-      "id": "30094356203482066",
-      "title": "PSALM 23 WILL NEVER SOUND THE SAME AGAIN ONCE YOU UNDERSTAND WHAT AN ANCIENT SHEPHERD REALLY DID",
-      "date": "2026-12-15T07:47:27+00:00",
-      "subject": "Wisdom, Psalms & Worship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02JMbwN5qdqv9zdDWiYG3QUzt1WbkC6sPfc8dHwostQuR1fTRokxLMogTp463s4rk8l"
-    },
-    {
-      "id": "30093822720202081",
-      "title": "FOUR SHEPHERDS. ONE DIVINE PATTERN. THE MYSTERY THAT REVEALS JESUS FROM GENESIS TO THE CROSS.",
-      "date": "2026-12-15T06:36:47+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02dCo9Enjepm7XAgtV6em3XomGG2C1MvEp8Me91ZLrLJjVAModL6vtrM6zmc8ZaRRbl"
-    },
-    {
-      "id": "30093729053544781",
-      "title": "THE BREAD THAT ROTTED OVERNIGHT: WHY GOD WOULDN’T LET ISRAEL STORE TOMORROW’S MANNA",
-      "date": "2026-12-15T06:24:28+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02PC48QXzsty6v3aQKEkquNoTMeQE5qejZVbUYcVgkCJ93n2BXHdyXLtHUc1p2UVc8l"
-    },
-    {
-      "id": "30093642520220101",
-      "title": "JESUS KNEW THEY HAD ALMOST NOTHING. SO WHY DID HE ASK WHAT THEY HAD?",
-      "date": "2026-12-15T06:13:37+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0zLu7TN3Z4YE8Rx6zg46AS8ioAXEJn86Ja4vh8f3izgaCvtiUyqHybYk48iNbVy7Xl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid033CgPxG7UaDjfeFKnLMHTK8ibeyTi3FqpfGykp9YCXQjMPncv4JsZwvPQ38LmLHtXl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-15T16:44:49Z",
-  "discovered": 7,
-  "processed": 7,
-  "discoveredLastRun": 7,
+  "lastCheckStarted": "2026-12-16T08:01:27Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "30097916813126005",
-    "title": "THE MOUNTAIN WHERE THE ENTIRE BIBLE COLLIDED: WHY MOSES AND ELIJAH APPEARED WITH JESUS",
-    "date": "2026-12-15T14:11:04+00:00"
+    "id": "30102452006005819",
+    "title": "✝️ THREE CROSSES. TWO CRIMINALS. ONE INNOCENT KING: WHY JESUS WAS CRUCIFIED IN THE MIDDLE",
+    "date": "2026-12-15T21:57:25+00:00"
   },
-  "lastImportCount": 7,
-  "lastImportAt": "2026-12-15T16:45:40Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2026-12-16T08:02:21Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10695,
+  "structuredMetadata": 10700,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-d550157749e1298804fc12dd5f7849eacd0255910c9a1fcbbcf95325dce50414",
-  "statusGeneratedAt": "2026-12-15T16:45:40Z"
+  "contentRevision": "sha256-ffb37f75199c3fcdfd60508993419501a47e2e578a3b7b28db02e6e096d334dd",
+  "statusGeneratedAt": "2026-12-16T08:02:21Z"
 }
