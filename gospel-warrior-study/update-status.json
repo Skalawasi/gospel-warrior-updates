@@ -1,72 +1,86 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 7 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-16T08:02:21Z",
-  "lastSuccess": "2026-12-16T08:02:21Z",
-  "currentTotal": 10700,
-  "totalWords": 19535680,
+  "lastCheck": "2026-12-16T18:55:38Z",
+  "lastSuccess": "2026-12-16T18:55:38Z",
+  "currentTotal": 10707,
+  "totalWords": 19553779,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 7,
   "recentAdded": [
     {
-      "id": "30102452006005819",
-      "title": "✝️ THREE CROSSES. TWO CRIMINALS. ONE INNOCENT KING: WHY JESUS WAS CRUCIFIED IN THE MIDDLE",
-      "date": "2026-12-15T21:57:25+00:00",
+      "id": "30112970934953926",
+      "title": "GOD SHUT THE DOOR OF NOAH’S ARK. THOUSANDS OF YEARS LATER, JESUS SAID, “I AM THE DOOR.”",
+      "date": "2026-12-16T17:12:07+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0vzHcjSkGYfxPUA47pEqwZjAo1NGe3uzaoy1jeGia2kJgwxstfoRhot8HnzzGPh8Cl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NpS1UsqhmAcxMpWzRCGsRJz63xYwEDYzDTx2BbHrakoH5T4Th7rDeP2bUTNfi7ngl"
     },
     {
-      "id": "30102342796016740",
-      "title": "THREE DENIALS. THREE QUESTIONS. ONE SAVIOR WHO REFUSED TO GIVE UP ON PETER.",
-      "date": "2026-12-15T21:47:53+00:00",
+      "id": "30112186041699082",
+      "title": "TWO DOVES. TWO WATERS. ONE INCREDIBLE REDEMPTION STORY.",
+      "date": "2026-12-16T15:52:52+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0314WQGbLdBD6VkW6x5HxhdiAhkpstP8fqKawhkE8LuFXiPf3kWfcwJSW1CnR7BMXPl"
+    },
+    {
+      "id": "30112097188374634",
+      "title": "WHY DID NOAH SEND OUT A RAVEN AND A DOVE? THE POWERFUL MESSAGE HIDDEN IN TWO BIRDS AFTER THE FLOOD",
+      "date": "2026-12-16T15:44:31+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0E8D8YP8QupiAiMePtJzxFF9JEqjiZkFmUjJwQ961o1B7XcZrWY4cVqxT7P5RCmnwl"
+    },
+    {
+      "id": "30111932871724399",
+      "title": "THEY BUILT A TOWER TO REACH HEAVEN. HEAVEN CAME DOWN TO REACH THEM.",
+      "date": "2026-12-16T15:28:35+00:00",
       "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid024C1sxecDZViWrSTB1zQr3VSo6u5qxmUmeA7mjNHQLW6FphFp9vaJyxhzif6zFxpxl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PV6M2cGyzm7xhP4cuWYzeisdaujYgDJRxiHnX6TKRkxzTJjkjhj2EXk9nvzAikf5l"
     },
     {
-      "id": "30099981826252837",
-      "title": "“REMEMBER”: One of the Bible’s Most Spiritually Dangerous Commands to Ignore",
-      "date": "2026-12-15T17:34:33+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08UFYYY27B64764NMMVwWbKxtEePy5whn4j7HVsWkbwqzs2SSZ2u1R1WMzrw4XQ9al"
+      "id": "30111790491738637",
+      "title": "EAST OF EDEN: WHY HUMANITY KEPT MOVING IN THE WRONG DIRECTION",
+      "date": "2026-12-16T15:14:58+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cQ4AGWzKAKSuGQDJxbSWCgqbG4emfnntKXYjdHYQXww6r1fgRJrxbs2n74kacQXvl"
     },
     {
-      "id": "30099800269604326",
-      "title": "WHAT IF THE MOST DANGEROUS PEOPLE IN CHURCH ARE THE ONES WHO THINK THEY'RE ALREADY SAVED?",
-      "date": "2026-12-15T17:15:22+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0UucoWHuuhaEXsmT8jfYDv8qGorEe1Bwrs3XYAUiFpJe7Rj86dSrEGV4nP4wiJRznl"
+      "id": "30111528108431542",
+      "title": "GOD MARKED A MURDERER—BUT NOT FOR THE REASON YOU THINK",
+      "date": "2026-12-16T14:50:38+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Eurm5si3YB1KQEmpopGTgxxvfTXx27HS6wxQ8heMm96o7ktqg6JttV38DJZ7Tb1Al"
     },
     {
-      "id": "30099723949611958",
-      "title": "GOD STOPPED A RIVER, BUT JOSHUA TOLD THEM TO CARRY STONES. WHY?",
-      "date": "2026-12-15T17:07:07+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid033CgPxG7UaDjfeFKnLMHTK8ibeyTi3FqpfGykp9YCXQjMPncv4JsZwvPQ38LmLHtXl"
+      "id": "30111399648444388",
+      "title": "THE FIRST ADAM BROUGHT THORNS. THE LAST ADAM WORE THEM.",
+      "date": "2026-12-16T14:38:37+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02KGgQH3vJiJjT8vzgYX2mCEv1isye5oEtHhEzGxqzp9WGkQPxmNsoT9MaGHZEX2F3l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-16T08:01:27Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-16T18:54:52Z",
+  "discovered": 7,
+  "processed": 7,
+  "discoveredLastRun": 7,
   "pagesScanned": 1,
   "latest": {
-    "id": "30102452006005819",
-    "title": "✝️ THREE CROSSES. TWO CRIMINALS. ONE INNOCENT KING: WHY JESUS WAS CRUCIFIED IN THE MIDDLE",
-    "date": "2026-12-15T21:57:25+00:00"
+    "id": "30112970934953926",
+    "title": "GOD SHUT THE DOOR OF NOAH’S ARK. THOUSANDS OF YEARS LATER, JESUS SAID, “I AM THE DOOR.”",
+    "date": "2026-12-16T17:12:07+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-12-16T08:02:21Z",
+  "lastImportCount": 7,
+  "lastImportAt": "2026-12-16T18:55:38Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10700,
+  "structuredMetadata": 10707,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-ffb37f75199c3fcdfd60508993419501a47e2e578a3b7b28db02e6e096d334dd",
-  "statusGeneratedAt": "2026-12-16T08:02:21Z"
+  "contentRevision": "sha256-bbd1d240a8fdd01337b30a534bdc4033750a0859ddbeb3a26eef2158db3575a0",
+  "statusGeneratedAt": "2026-12-16T18:55:38Z"
 }
