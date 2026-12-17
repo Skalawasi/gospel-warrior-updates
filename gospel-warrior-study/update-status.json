@@ -1,58 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-17T07:14:15Z",
-  "lastSuccess": "2026-12-17T07:14:15Z",
-  "currentTotal": 10710,
-  "totalWords": 19564139,
+  "lastCheck": "2026-12-17T14:21:21Z",
+  "lastSuccess": "2026-12-17T14:21:21Z",
+  "currentTotal": 10712,
+  "totalWords": 19571013,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30114892921428394",
-      "title": "NOBODY WOULD HAVE KNOWN… BUT GOD WOULD.",
-      "date": "2026-12-16T21:01:04+00:00",
+      "id": "30122832683967751",
+      "title": "MOSES SPENT 40 YEARS BECOMING SOMEBODY, 40 YEARS BECOMING NOBODY, AND 40 YEARS DISCOVERING WHAT GOD COULD DO THROUGH SOMEBODY WHO DEPENDED ON HIM",
+      "date": "2026-12-17T12:57:15+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SynePELtjDm66omfWcnjHMukiyjFA6m5R6zFv29srKdShYtMeUxLmf1rWERpgks5l"
+    },
+    {
+      "id": "30122722310645455",
+      "title": "THEY MEANT TO DESTROY YOU, BUT GOD WAS WRITING A DIFFERENT ENDING",
+      "date": "2026-12-17T12:47:06+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02VMpznBRrkhWYH2tZiEaoG6tdVy8pC56YVXhBP8J8uLwkLgiL3khaX7sD3FpmiKcNl"
-    },
-    {
-      "id": "30114591311458555",
-      "title": "THEY SOLD JOSEPH FOR 20 PIECES OF SILVER. THEY BETRAYED JESUS FOR 30. BUT WHAT HAPPENED NEXT CHANGES EVERYTHING.",
-      "date": "2026-12-16T20:22:50+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0dQNg9xv8LumZ1Ew2CAiYJKk2jbVUNSqJTfHZVeGL7Bfr1CjmHH9Zy8s6vV4h6kTbl"
-    },
-    {
-      "id": "30114489578135395",
-      "title": "THEY SOLD JOSEPH. THEY REJECTED JESUS. BUT HEAVEN WAS WRITING A DIFFERENT ENDING.",
-      "date": "2026-12-16T20:09:51+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03cVNLtSfpjsJWTkKUiogtYVJM1zGwNEEV3SHVjyLJCA9oV3WKRJ8DtdbUcu4A8ncl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0nEF1MsMocUdTExa7UvSPYoPXhWy93xQUR9PK4eBx8BGTWL8vgnjSFt3RKPfD7tAnl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-17T07:13:53Z",
-  "discovered": 3,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-17T14:20:42Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30114892921428394",
-    "title": "NOBODY WOULD HAVE KNOWN… BUT GOD WOULD.",
-    "date": "2026-12-16T21:01:04+00:00"
+    "id": "30122832683967751",
+    "title": "MOSES SPENT 40 YEARS BECOMING SOMEBODY, 40 YEARS BECOMING NOBODY, AND 40 YEARS DISCOVERING WHAT GOD COULD DO THROUGH SOMEBODY WHO DEPENDED ON HIM",
+    "date": "2026-12-17T12:57:15+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-17T00:55:33Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-17T14:21:21Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10710,
+  "structuredMetadata": 10712,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-2c1b874f14bfb788af5af6df9a35fa68dba5b4d29bb1a3e7bd4740a0e4c5c616",
-  "statusGeneratedAt": "2026-12-17T07:14:15Z"
+  "contentRevision": "sha256-fa52a294a19de260e9eb97712a1c51ec68eb788e581dc4ef0a38ce62a1859f15",
+  "statusGeneratedAt": "2026-12-17T14:21:22Z"
 }
