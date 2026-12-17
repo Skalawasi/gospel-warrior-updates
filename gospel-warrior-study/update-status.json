@@ -1,86 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 7 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-16T18:55:38Z",
-  "lastSuccess": "2026-12-16T18:55:38Z",
-  "currentTotal": 10707,
-  "totalWords": 19553779,
+  "lastCheck": "2026-12-17T00:55:33Z",
+  "lastSuccess": "2026-12-17T00:55:33Z",
+  "currentTotal": 10710,
+  "totalWords": 19564139,
   "subjects": 17,
-  "addedLastRun": 7,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30112970934953926",
-      "title": "GOD SHUT THE DOOR OF NOAH’S ARK. THOUSANDS OF YEARS LATER, JESUS SAID, “I AM THE DOOR.”",
-      "date": "2026-12-16T17:12:07+00:00",
+      "id": "30114892921428394",
+      "title": "NOBODY WOULD HAVE KNOWN… BUT GOD WOULD.",
+      "date": "2026-12-16T21:01:04+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02VMpznBRrkhWYH2tZiEaoG6tdVy8pC56YVXhBP8J8uLwkLgiL3khaX7sD3FpmiKcNl"
+    },
+    {
+      "id": "30114591311458555",
+      "title": "THEY SOLD JOSEPH FOR 20 PIECES OF SILVER. THEY BETRAYED JESUS FOR 30. BUT WHAT HAPPENED NEXT CHANGES EVERYTHING.",
+      "date": "2026-12-16T20:22:50+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NpS1UsqhmAcxMpWzRCGsRJz63xYwEDYzDTx2BbHrakoH5T4Th7rDeP2bUTNfi7ngl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0dQNg9xv8LumZ1Ew2CAiYJKk2jbVUNSqJTfHZVeGL7Bfr1CjmHH9Zy8s6vV4h6kTbl"
     },
     {
-      "id": "30112186041699082",
-      "title": "TWO DOVES. TWO WATERS. ONE INCREDIBLE REDEMPTION STORY.",
-      "date": "2026-12-16T15:52:52+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0314WQGbLdBD6VkW6x5HxhdiAhkpstP8fqKawhkE8LuFXiPf3kWfcwJSW1CnR7BMXPl"
-    },
-    {
-      "id": "30112097188374634",
-      "title": "WHY DID NOAH SEND OUT A RAVEN AND A DOVE? THE POWERFUL MESSAGE HIDDEN IN TWO BIRDS AFTER THE FLOOD",
-      "date": "2026-12-16T15:44:31+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0E8D8YP8QupiAiMePtJzxFF9JEqjiZkFmUjJwQ961o1B7XcZrWY4cVqxT7P5RCmnwl"
-    },
-    {
-      "id": "30111932871724399",
-      "title": "THEY BUILT A TOWER TO REACH HEAVEN. HEAVEN CAME DOWN TO REACH THEM.",
-      "date": "2026-12-16T15:28:35+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PV6M2cGyzm7xhP4cuWYzeisdaujYgDJRxiHnX6TKRkxzTJjkjhj2EXk9nvzAikf5l"
-    },
-    {
-      "id": "30111790491738637",
-      "title": "EAST OF EDEN: WHY HUMANITY KEPT MOVING IN THE WRONG DIRECTION",
-      "date": "2026-12-16T15:14:58+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02cQ4AGWzKAKSuGQDJxbSWCgqbG4emfnntKXYjdHYQXww6r1fgRJrxbs2n74kacQXvl"
-    },
-    {
-      "id": "30111528108431542",
-      "title": "GOD MARKED A MURDERER—BUT NOT FOR THE REASON YOU THINK",
-      "date": "2026-12-16T14:50:38+00:00",
+      "id": "30114489578135395",
+      "title": "THEY SOLD JOSEPH. THEY REJECTED JESUS. BUT HEAVEN WAS WRITING A DIFFERENT ENDING.",
+      "date": "2026-12-16T20:09:51+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Eurm5si3YB1KQEmpopGTgxxvfTXx27HS6wxQ8heMm96o7ktqg6JttV38DJZ7Tb1Al"
-    },
-    {
-      "id": "30111399648444388",
-      "title": "THE FIRST ADAM BROUGHT THORNS. THE LAST ADAM WORE THEM.",
-      "date": "2026-12-16T14:38:37+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02KGgQH3vJiJjT8vzgYX2mCEv1isye5oEtHhEzGxqzp9WGkQPxmNsoT9MaGHZEX2F3l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid03cVNLtSfpjsJWTkKUiogtYVJM1zGwNEEV3SHVjyLJCA9oV3WKRJ8DtdbUcu4A8ncl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-16T18:54:52Z",
-  "discovered": 7,
-  "processed": 7,
-  "discoveredLastRun": 7,
+  "lastCheckStarted": "2026-12-17T00:54:48Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30112970934953926",
-    "title": "GOD SHUT THE DOOR OF NOAH’S ARK. THOUSANDS OF YEARS LATER, JESUS SAID, “I AM THE DOOR.”",
-    "date": "2026-12-16T17:12:07+00:00"
+    "id": "30114892921428394",
+    "title": "NOBODY WOULD HAVE KNOWN… BUT GOD WOULD.",
+    "date": "2026-12-16T21:01:04+00:00"
   },
-  "lastImportCount": 7,
-  "lastImportAt": "2026-12-16T18:55:38Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-17T00:55:33Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10707,
+  "structuredMetadata": 10710,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-bbd1d240a8fdd01337b30a534bdc4033750a0859ddbeb3a26eef2158db3575a0",
-  "statusGeneratedAt": "2026-12-16T18:55:38Z"
+  "contentRevision": "sha256-2c1b874f14bfb788af5af6df9a35fa68dba5b4d29bb1a3e7bd4740a0e4c5c616",
+  "statusGeneratedAt": "2026-12-17T00:55:33Z"
 }
