@@ -1,15 +1,15 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 8 new public studies.",
+  "message": "Archive is current; no new public studies were found.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-17T19:43:27Z",
-  "lastSuccess": "2026-12-17T19:43:27Z",
+  "lastCheck": "2026-12-17T23:36:48Z",
+  "lastSuccess": "2026-12-17T23:36:48Z",
   "currentTotal": 10720,
   "totalWords": 19597649,
   "subjects": 17,
-  "addedLastRun": 8,
+  "addedLastRun": 0,
   "recentAdded": [
     {
       "id": "30126564596927893",
@@ -69,11 +69,11 @@
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-17T19:42:35Z",
+  "lastCheckStarted": "2026-12-17T23:36:31Z",
   "discovered": 8,
-  "processed": 8,
-  "discoveredLastRun": 8,
-  "pagesScanned": 2,
+  "processed": 0,
+  "discoveredLastRun": 0,
+  "pagesScanned": 1,
   "latest": {
     "id": "30126564596927893",
     "title": "“FOR I KNOW THE PLANS I HAVE FOR YOU” — THE SHOCKING TRUTH ABOUT JEREMIAH 29:11 THAT MANY CHRISTIANS NEVER HEAR",
@@ -89,5 +89,5 @@
   "autoRefresh": true,
   "nextCheck": null,
   "contentRevision": "sha256-7723c3d1014fb7c00d7a03628120de93eaf0adde0a0a339b2642c1dbf3001bf5",
-  "statusGeneratedAt": "2026-12-17T19:43:27Z"
+  "statusGeneratedAt": "2026-12-17T23:36:48Z"
 }
