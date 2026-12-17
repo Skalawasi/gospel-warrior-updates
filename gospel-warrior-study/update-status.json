@@ -1,51 +1,93 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 8 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-17T14:21:21Z",
-  "lastSuccess": "2026-12-17T14:21:21Z",
-  "currentTotal": 10712,
-  "totalWords": 19571013,
+  "lastCheck": "2026-12-17T19:43:27Z",
+  "lastSuccess": "2026-12-17T19:43:27Z",
+  "currentTotal": 10720,
+  "totalWords": 19597649,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 8,
   "recentAdded": [
     {
-      "id": "30122832683967751",
-      "title": "MOSES SPENT 40 YEARS BECOMING SOMEBODY, 40 YEARS BECOMING NOBODY, AND 40 YEARS DISCOVERING WHAT GOD COULD DO THROUGH SOMEBODY WHO DEPENDED ON HIM",
-      "date": "2026-12-17T12:57:15+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0SynePELtjDm66omfWcnjHMukiyjFA6m5R6zFv29srKdShYtMeUxLmf1rWERpgks5l"
+      "id": "30126564596927893",
+      "title": "“FOR I KNOW THE PLANS I HAVE FOR YOU” — THE SHOCKING TRUTH ABOUT JEREMIAH 29:11 THAT MANY CHRISTIANS NEVER HEAR",
+      "date": "2026-12-17T18:47:58+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid035tCJW6VeQkxQR43Pk9NRZGDyvJGqVPpkBNcmprBy8HcwqCru1bDRC2W5YJAGdLBal"
     },
     {
-      "id": "30122722310645455",
-      "title": "THEY MEANT TO DESTROY YOU, BUT GOD WAS WRITING A DIFFERENT ENDING",
-      "date": "2026-12-17T12:47:06+00:00",
+      "id": "30126403346944018",
+      "title": "YOUR SKIN HAS INK. BUT DOES YOUR SOUL HAVE SIN? Is Getting a Tattoo Really a Sin, or Have Christians Misunderstood the Bible?",
+      "date": "2026-12-17T18:33:20+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid026dZ4P1fSFB6rtjs9ZrhLM8g9eFrdfLfr6hQF65Uz7SAMCZF3aK4xq6YeYR1pFnQgl"
+    },
+    {
+      "id": "30126196090298077",
+      "title": "HE LOVED RACHEL MORE… AND LEAH HAD TO SLEEP WITH THAT REALITY",
+      "date": "2026-12-17T18:13:04+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0nEF1MsMocUdTExa7UvSPYoPXhWy93xQUR9PK4eBx8BGTWL8vgnjSFt3RKPfD7tAnl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CYoSZz49hnWvQXAV4QKyiXKbJMA6CJFgUFrR6v28n9P6nETRZ4hV7j1oxtVrr1e7l"
+    },
+    {
+      "id": "30126069173644102",
+      "title": "MOSES STRUCK THE ROCK. CENTURIES LATER, PAUL REVEALED THAT THE ROCK WAS CHRIST.",
+      "date": "2026-12-17T18:00:41+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0F8JwdSHce6tt3Bv9LYnXfLNe62Z5bsbKceAg9rvxbxJM7JpLCWxyo6M25vya9NJYl"
+    },
+    {
+      "id": "30125901606994192",
+      "title": "WHEN YOU START MISSING THE CHAINS GOD BROKE",
+      "date": "2026-12-17T17:43:47+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0HxnFZtZJcDT6GRDnE8vZ27CFUbGumLyAbaR3mYkY6s5cmiZDqrrfTkpJDKgvChGul"
+    },
+    {
+      "id": "30125670040350682",
+      "title": "THE GOD THEY PIERCED: The Ancient Prophecy That Reveals Who Was Really Hanging on the Cross",
+      "date": "2026-12-17T17:20:40+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02oAQkde64L5xNDitjvmyRBWWd3WJSnxmbZQecd7aoWUCa89THQxnRmMS9n3wnS718l"
+    },
+    {
+      "id": "30125523847031968",
+      "title": "THE NIGHT GOD MARKED WITH BLOOD: Why Jesus Had to Die at Passover",
+      "date": "2026-12-17T17:05:53+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZBXPsbYMM5RxqENr2K3usWsWdRMRRybGFU4XJawnxqMuLGrBzBALyHsUVpGk58yvl"
+    },
+    {
+      "id": "30125366987047654",
+      "title": "WHEN MOSES ASKED GOD HIS NAME, HE RECEIVED AN ANSWER THAT WOULD SHAKE ETERNITY: “I AM”",
+      "date": "2026-12-17T16:50:50+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ck9g93VwpdXZfrKdk1CQgc1UwdBLj9KbdcXq1fvXJSuJ8F34fzDuxxVQbTqQddXJl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-17T14:20:42Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-17T19:42:35Z",
+  "discovered": 8,
+  "processed": 8,
+  "discoveredLastRun": 8,
+  "pagesScanned": 2,
   "latest": {
-    "id": "30122832683967751",
-    "title": "MOSES SPENT 40 YEARS BECOMING SOMEBODY, 40 YEARS BECOMING NOBODY, AND 40 YEARS DISCOVERING WHAT GOD COULD DO THROUGH SOMEBODY WHO DEPENDED ON HIM",
-    "date": "2026-12-17T12:57:15+00:00"
+    "id": "30126564596927893",
+    "title": "“FOR I KNOW THE PLANS I HAVE FOR YOU” — THE SHOCKING TRUTH ABOUT JEREMIAH 29:11 THAT MANY CHRISTIANS NEVER HEAR",
+    "date": "2026-12-17T18:47:58+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-17T14:21:21Z",
+  "lastImportCount": 8,
+  "lastImportAt": "2026-12-17T19:43:27Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10712,
+  "structuredMetadata": 10720,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-fa52a294a19de260e9eb97712a1c51ec68eb788e581dc4ef0a38ce62a1859f15",
-  "statusGeneratedAt": "2026-12-17T14:21:22Z"
+  "contentRevision": "sha256-7723c3d1014fb7c00d7a03628120de93eaf0adde0a0a339b2642c1dbf3001bf5",
+  "statusGeneratedAt": "2026-12-17T19:43:27Z"
 }
