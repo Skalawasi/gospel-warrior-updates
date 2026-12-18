@@ -1,93 +1,79 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 6 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-17T23:36:48Z",
-  "lastSuccess": "2026-12-17T23:36:48Z",
-  "currentTotal": 10720,
-  "totalWords": 19597649,
+  "lastCheck": "2026-12-18T05:14:51Z",
+  "lastSuccess": "2026-12-18T05:14:51Z",
+  "currentTotal": 10726,
+  "totalWords": 19622002,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "recentAdded": [
     {
-      "id": "30126564596927893",
-      "title": "“FOR I KNOW THE PLANS I HAVE FOR YOU” — THE SHOCKING TRUTH ABOUT JEREMIAH 29:11 THAT MANY CHRISTIANS NEVER HEAR",
-      "date": "2026-12-17T18:47:58+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid035tCJW6VeQkxQR43Pk9NRZGDyvJGqVPpkBNcmprBy8HcwqCru1bDRC2W5YJAGdLBal"
+      "id": "30131535579764128",
+      "title": "ARE YOU SAVED BECAUSE YOU DO GOOD WORKS… OR DO YOU DO GOOD WORKS BECAUSE YOU ARE SAVED?",
+      "date": "2026-12-18T04:13:11+00:00",
+      "subject": "Faith, Grace & Salvation",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08MhZt5evzbQLrD6fNWXL7UXGAkojEevQGnAdkPY1SGFwFbrnFYqiDV1vbTuSAVuXl"
     },
     {
-      "id": "30126403346944018",
-      "title": "YOUR SKIN HAS INK. BUT DOES YOUR SOUL HAVE SIN? Is Getting a Tattoo Really a Sin, or Have Christians Misunderstood the Bible?",
-      "date": "2026-12-17T18:33:20+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid026dZ4P1fSFB6rtjs9ZrhLM8g9eFrdfLfr6hQF65Uz7SAMCZF3aK4xq6YeYR1pFnQgl"
-    },
-    {
-      "id": "30126196090298077",
-      "title": "HE LOVED RACHEL MORE… AND LEAH HAD TO SLEEP WITH THAT REALITY",
-      "date": "2026-12-17T18:13:04+00:00",
+      "id": "30131320829785603",
+      "title": "HE WORKED 14 YEARS FOR THE WOMAN HE WANTED, BUT THE SAVIOR CAME THROUGH THE WOMAN HE NEGLECTED",
+      "date": "2026-12-18T03:47:50+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0CYoSZz49hnWvQXAV4QKyiXKbJMA6CJFgUFrR6v28n9P6nETRZ4hV7j1oxtVrr1e7l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0KUawLqN71vaZFZgKXXt9MAQwZXJSK53GYwqSY2duWcCJuyL6DsdfZ1tKDp9LUuYel"
     },
     {
-      "id": "30126069173644102",
-      "title": "MOSES STRUCK THE ROCK. CENTURIES LATER, PAUL REVEALED THAT THE ROCK WAS CHRIST.",
-      "date": "2026-12-17T18:00:41+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0F8JwdSHce6tt3Bv9LYnXfLNe62Z5bsbKceAg9rvxbxJM7JpLCWxyo6M25vya9NJYl"
-    },
-    {
-      "id": "30125901606994192",
-      "title": "WHEN YOU START MISSING THE CHAINS GOD BROKE",
-      "date": "2026-12-17T17:43:47+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0HxnFZtZJcDT6GRDnE8vZ27CFUbGumLyAbaR3mYkY6s5cmiZDqrrfTkpJDKgvChGul"
-    },
-    {
-      "id": "30125670040350682",
-      "title": "THE GOD THEY PIERCED: The Ancient Prophecy That Reveals Who Was Really Hanging on the Cross",
-      "date": "2026-12-17T17:20:40+00:00",
+      "id": "30130588669858819",
+      "title": "YOU ACCEPTED JESUS, BUT REFUSE TO CHANGE: ARE YOU REALLY FOLLOWING HIM?",
+      "date": "2026-12-18T02:26:56+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02oAQkde64L5xNDitjvmyRBWWd3WJSnxmbZQecd7aoWUCa89THQxnRmMS9n3wnS718l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02LYj1FhGbz5Xic9eAi7F9bBeesP4qu189nzAbEEWJS1SUfLUsnCCXSCs2KMBq4cTml"
     },
     {
-      "id": "30125523847031968",
-      "title": "THE NIGHT GOD MARKED WITH BLOOD: Why Jesus Had to Die at Passover",
-      "date": "2026-12-17T17:05:53+00:00",
+      "id": "30130340659883620",
+      "title": "CAN YOU LOSE YOUR SALVATION, OR WERE YOU NEVER TRULY SAVED?",
+      "date": "2026-12-18T02:00:46+00:00",
+      "subject": "Faith, Grace & Salvation",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02pt1WKEmRAX72Z9ScteYGLNDT62SEWngQgjsQtmDffLgZenGjgnNU2nCHbSHnhqp6l"
+    },
+    {
+      "id": "30129986459919040",
+      "title": "BEFORE ABRAHAM WAS, I AM: The Seven Declarations of Jesus That Reveal Who Was Really Walking Among Us",
+      "date": "2026-12-18T01:22:02+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ZBXPsbYMM5RxqENr2K3usWsWdRMRRybGFU4XJawnxqMuLGrBzBALyHsUVpGk58yvl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02d8DCuDbXC8z8LjUvoSGGn7qAJeAo89CVLMhV2SGgFctDkXTouEVoQDxDjUsftJhMl"
     },
     {
-      "id": "30125366987047654",
-      "title": "WHEN MOSES ASKED GOD HIS NAME, HE RECEIVED AN ANSWER THAT WOULD SHAKE ETERNITY: “I AM”",
-      "date": "2026-12-17T16:50:50+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ck9g93VwpdXZfrKdk1CQgc1UwdBLj9KbdcXq1fvXJSuJ8F34fzDuxxVQbTqQddXJl"
+      "id": "30129896449928041",
+      "title": "CHOSEN AT NIGHT, REJECTED BY MORNING: LEAH’S SILENT TRAUMA",
+      "date": "2026-12-18T01:11:58+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02j7cEAfmWVdaP9QDTxRJK46irZnAzAxJXDo8qFRJGQ7rxzi7vjKvVAg1qZVbL4z4Ul"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-17T23:36:31Z",
-  "discovered": 8,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-18T05:14:01Z",
+  "discovered": 6,
+  "processed": 6,
+  "discoveredLastRun": 6,
   "pagesScanned": 1,
   "latest": {
-    "id": "30126564596927893",
-    "title": "“FOR I KNOW THE PLANS I HAVE FOR YOU” — THE SHOCKING TRUTH ABOUT JEREMIAH 29:11 THAT MANY CHRISTIANS NEVER HEAR",
-    "date": "2026-12-17T18:47:58+00:00"
+    "id": "30131535579764128",
+    "title": "ARE YOU SAVED BECAUSE YOU DO GOOD WORKS… OR DO YOU DO GOOD WORKS BECAUSE YOU ARE SAVED?",
+    "date": "2026-12-18T04:13:11+00:00"
   },
-  "lastImportCount": 8,
-  "lastImportAt": "2026-12-17T19:43:27Z",
+  "lastImportCount": 6,
+  "lastImportAt": "2026-12-18T05:14:51Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10720,
+  "structuredMetadata": 10726,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-7723c3d1014fb7c00d7a03628120de93eaf0adde0a0a339b2642c1dbf3001bf5",
-  "statusGeneratedAt": "2026-12-17T23:36:48Z"
+  "contentRevision": "sha256-f0e336e7400934cfe386efacbf97c8741f745b4b178930ea0d6da0045ca3d689",
+  "statusGeneratedAt": "2026-12-18T05:14:51Z"
 }
