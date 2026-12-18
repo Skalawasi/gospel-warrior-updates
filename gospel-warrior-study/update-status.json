@@ -1,51 +1,107 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 10 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-18T11:18:12Z",
-  "lastSuccess": "2026-12-18T11:18:12Z",
-  "currentTotal": 10728,
-  "totalWords": 19629455,
+  "lastCheck": "2026-12-18T17:41:54Z",
+  "lastSuccess": "2026-12-18T17:41:54Z",
+  "currentTotal": 10738,
+  "totalWords": 19670531,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 10,
   "recentAdded": [
     {
-      "id": "30134571469460539",
-      "title": "WOULD JESUS BE WELCOME IN SOME OF OUR CHURCHES TODAY — OR WOULD WE BE THE ONES ASKING HIM TO LEAVE?",
-      "date": "2026-12-18T10:18:32+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021oDCimFy7yGg8CNwy9KiaHPDi5kFrP9b7vSqUwFV5pWzYwFx1mdB4ocRKiSD9n5vl"
+      "id": "30138295215754831",
+      "title": "THE PROSTITUTE IN THE BLOODLINE OF JESUS",
+      "date": "2026-12-18T16:22:58+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Z6cP5iDbQhTGNiBr5MRw9Rgz1Xh8M9D7pKUxGhSSMZpS3zWmPfmWoVWiSDD9bQEfl"
     },
     {
-      "id": "30134270049490681",
-      "title": "THE THIEF ON THE CROSS HAD NO TIME TO FIX HIS LIFE… YET JESUS GAVE HIM PARADISE",
-      "date": "2026-12-18T09:42:16+00:00",
+      "id": "30137789929138693",
+      "title": "THE WOMAN JESUS REFUSED TO SHAME",
+      "date": "2026-12-18T15:34:59+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid029JjwM19BTWA3PrnW17ZiFhbezCxXMokTEjjB1EY4ne4ruUk5DTPqKUh81EJxt3Enl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Ph79QcxS3MaJJFcVxMY8JLds9iyw2tLR3p3KbnB7KBFuJg5bLuZ4gFphThPUsrHjl"
+    },
+    {
+      "id": "30137372035847149",
+      "title": "WHEN YOUR POLITICIAN IS IMPEACHED AND YOUR CHRISTIAN CHARACTER COLLAPSES, WHO WAS REALLY SITTING ON THE THRONE OF YOUR HEART?",
+      "date": "2026-12-18T14:56:53+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid035XEBses7qvq36CyNeaA9MZGhxQmmxwjXcL7ngMDcmYuSWJBgjeG8zUPLmg7AL3CPl"
+    },
+    {
+      "id": "30137232175861135",
+      "title": "PHILIPPIANS 4:13 ISN’T ABOUT WINNING — WHAT IF CHRIST GIVES YOU STRENGTH TO LOSE?",
+      "date": "2026-12-18T14:43:56+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02zvkkPufvnPck1xaaqYSwTVGH8t72uVruURLNMN8Mw3RDacEvGHG4SzQn27AewwTMl"
+    },
+    {
+      "id": "30136888002562219",
+      "title": "WHAT IF THE BIBLE YOU HAVE BEEN READING IS SAYING MORE THAN YOU REALIZE?",
+      "date": "2026-12-18T14:12:29+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0XB7Ei1XrydvrbRYnCPkfitUUPfKjs9fnGmNZd8LYcw7V4A8mafqWRqFGNHaqWoLLl"
+    },
+    {
+      "id": "30136789992572020",
+      "title": "WHEN GOD'S ANOINTED FALLS: THE KING WHO STOLE A MAN'S WIFE, TOOK HIS LIFE, AND STILL FOUND GRACE",
+      "date": "2026-12-18T14:03:25+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0uB1Y1n6q7ipeHF3JT2manPbUeVUqf6c8UiM3mYbuwaZXManmSN8R67pJBrS17v1xl"
+    },
+    {
+      "id": "30136476115936741",
+      "title": "TWO GOSPELS OR ONE SAVIOR? DID JESUS DIE DIFFERENTLY FOR THE JEWS AND THE GENTILES?",
+      "date": "2026-12-18T13:35:51+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02VFPJdTYFpczQbHJ6fncLPnAvDEk87cRMwVutDqwBbehnMxLdk4tFnSxbwKAw7DTVl"
+    },
+    {
+      "id": "30136327569284929",
+      "title": "RIGHTLY DIVIDING THE WORD OF GOD: Are You Understanding Scripture—or Cutting It Apart to Fit Your Theology?",
+      "date": "2026-12-18T13:22:21+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0QHBSsqhBHW8eAjyxeLNLVdo231ztNyg4M3egQDqxYWM7QU4xuqZTyPmhNQT7C6PWl"
+    },
+    {
+      "id": "30135389936045359",
+      "title": "TWO SISTERS… ONE MAN… ENDLESS COMPARISON: The Woman Jacob Loved and the Woman God Saw",
+      "date": "2026-12-18T11:50:12+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid024LRgjxeAZk3ETrHE74hj5NTjDXZbaWd4FMeW1TJpJL3mmWuTxEganJzXiG6g5qqol"
+    },
+    {
+      "id": "30135277262723293",
+      "title": "YOU CAN READ THE BIBLE EVERY DAY AND STILL MISUNDERSTAND GOD",
+      "date": "2026-12-18T11:38:08+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0rhHmgJWXDv8zctT69Vu7fFVdZkBtQgJHLtcfupXYK8Ka2nHmfodv7qHBH5NmJnstl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-18T11:17:29Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
-  "pagesScanned": 1,
+  "lastCheckStarted": "2026-12-18T17:41:07Z",
+  "discovered": 10,
+  "processed": 10,
+  "discoveredLastRun": 10,
+  "pagesScanned": 2,
   "latest": {
-    "id": "30134571469460539",
-    "title": "WOULD JESUS BE WELCOME IN SOME OF OUR CHURCHES TODAY — OR WOULD WE BE THE ONES ASKING HIM TO LEAVE?",
-    "date": "2026-12-18T10:18:32+00:00"
+    "id": "30138295215754831",
+    "title": "THE PROSTITUTE IN THE BLOODLINE OF JESUS",
+    "date": "2026-12-18T16:22:58+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-18T11:18:12Z",
+  "lastImportCount": 10,
+  "lastImportAt": "2026-12-18T17:41:54Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10728,
+  "structuredMetadata": 10738,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-813138b8272e46e96d7a6f041457d0506575bfe0955e6860234764e58ad5c18a",
-  "statusGeneratedAt": "2026-12-18T11:18:13Z"
+  "contentRevision": "sha256-533523f629798880e4c9e7b556df5c1e948a058c764132f3d7f348b80f08d8b9",
+  "statusGeneratedAt": "2026-12-18T17:41:54Z"
 }
