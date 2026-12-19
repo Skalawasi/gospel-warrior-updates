@@ -1,72 +1,86 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 7 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-18T21:55:51Z",
-  "lastSuccess": "2026-12-18T21:55:51Z",
-  "currentTotal": 10743,
-  "totalWords": 19690932,
+  "lastCheck": "2026-12-19T01:16:03Z",
+  "lastSuccess": "2026-12-19T01:16:03Z",
+  "currentTotal": 10750,
+  "totalWords": 19716383,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 7,
   "recentAdded": [
     {
-      "id": "30141029988814687",
-      "title": "THE WIFE HE NEVER WANTED: When the Man You Love Wishes You Were Someone Else",
-      "date": "2026-12-18T21:32:58+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0HCLGCe28bpELt7C5hXrxU9ECUAkmH95kwP4taj4DH4f38zxA7sLBUcGzoLExoG4bl"
+      "id": "30142731881977831",
+      "title": "THE SINNER’S PRAYER: DID JESUS EVER TELL ANYONE TO PRAY IT TO BE SAVED?",
+      "date": "2026-12-19T01:00:22+00:00",
+      "subject": "Prayer & Spiritual Life",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0xguV9PqADvUEc4ebWym2ZKZhK1iRMMFTwwU9z21JUAhggJLrkDSXLbZHpaodAYtfl"
     },
     {
-      "id": "30140937722157247",
-      "title": "CAUGHT IN ADULTERY. SURROUNDED BY HYPOCRITES.",
-      "date": "2026-12-18T21:21:45+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0GxMVChQymYtdTa8UM3dtaAkb2W8AYsx38p1mDBAYTbdmMaMx6Ct6CnDANdn9GNCyl"
+      "id": "30142511968666489",
+      "title": "THE ALGORITHM LOVES A LIE, BUT THE WORLD NEEDS THE TRUTH",
+      "date": "2026-12-19T00:29:37+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid027kkbMEszKZMezc5abmf4ZRygEG7MtbS7XR8U8YPGhpSE7xdfFWbUuv8HJNJJWjEEl"
     },
     {
-      "id": "30140839875500365",
-      "title": "WHEN GOD TOLD A PROPHET TO MARRY AN UNFAITHFUL WOMAN",
-      "date": "2026-12-18T21:10:27+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0TG4TrfSQtvhrBuiv7yqQ3QqmUaa5Wh6odt6D9EVYnhyKNDuD1TtjYYXU14DZ33U9l"
+      "id": "30142322945352058",
+      "title": "ONCE SAVED, ALWAYS SAVED — CAN YOU WALK AWAY FROM JESUS AND STILL BELONG TO HIM?",
+      "date": "2026-12-19T00:06:04+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02BHjqSQss2qtL3ZM7qqWR8XfgwkLUhffpv25NCGHrUrW37FgkpKcNeeLEnAojSnTdl"
     },
     {
-      "id": "30140642202186799",
-      "title": "WHEN YOUR OWN FAMILY DESTROYS YOU: THE GOD WHO CAN REDEEM WHAT THEY MEANT FOR EVIL",
-      "date": "2026-12-18T20:45:47+00:00",
+      "id": "30142188532032166",
+      "title": "“DO NOT JUDGE ME!” — THE BIBLE VERSE PEOPLE USE TO SILENCE THE TRUTH",
+      "date": "2026-12-18T23:50:08+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid08uGAwtQu8Y1PUJU5b1GCQcPFxhyE8cr1ZeEpKZ9P9vJTnjv4FTYrhECyHTbsFDNRl"
+    },
+    {
+      "id": "30142137548703931",
+      "title": "IS MASTURBATION REALLY A SIN, OR DID THE CHURCH MAKE THAT RULE?",
+      "date": "2026-12-18T23:44:13+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Sz1JYtEUqC1FZMyANoQ8Zo9yWNFHBkQR4WQzH5QxVm7VRqtWKVxKftqKTq5hCG7zl"
+    },
+    {
+      "id": "30142082488709437",
+      "title": "THE PRINCE WHO SLEPT WITH HIS FATHER'S CONCUBINES ON A ROOFTOP — AND WANTED ALL ISRAEL TO KNOW",
+      "date": "2026-12-18T23:37:50+00:00",
       "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid023zSZ87AWWiNgq8LicG2RzCDJEds2gKE7cB7jpFYNbJaFpJrZB1cHXo3rLQ6EgN4yl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02QCA3EXiUzLe8bvxSC4FhYTXnroWykXL7VSo98ihpzgyqGUQPfSvbwj1LJpxefqK9l"
     },
     {
-      "id": "30140543255530027",
-      "title": "THE WOMAN WHO EXPOSED A HYPOCRITE: He Wanted Her Burned Until She Revealed Who Got Her Pregnant",
-      "date": "2026-12-18T20:32:49+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02izBZ1Mj33brev9jFoDGdSDjyDBTD97AZnpDvGZMn8R7bgdwzkrS2fUdow4XvzRszl"
+      "id": "30141966022054417",
+      "title": "GOD NEVER PROMISED YOU AN EASY LIFE: The Real Meaning of Jeremiah 29:11 Changes Everything",
+      "date": "2026-12-18T23:24:14+00:00",
+      "subject": "Kings & Prophets",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid035iawgjMgPscGDVntGmakZYuDr6G3TtK66Wu1E1ybpNaCQyXh1S9vbTxo2LCMwKbnl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-18T21:55:07Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-19T01:15:00Z",
+  "discovered": 7,
+  "processed": 7,
+  "discoveredLastRun": 7,
   "pagesScanned": 1,
   "latest": {
-    "id": "30141029988814687",
-    "title": "THE WIFE HE NEVER WANTED: When the Man You Love Wishes You Were Someone Else",
-    "date": "2026-12-18T21:32:58+00:00"
+    "id": "30142731881977831",
+    "title": "THE SINNER’S PRAYER: DID JESUS EVER TELL ANYONE TO PRAY IT TO BE SAVED?",
+    "date": "2026-12-19T01:00:22+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-12-18T21:55:51Z",
+  "lastImportCount": 7,
+  "lastImportAt": "2026-12-19T01:16:03Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10743,
+  "structuredMetadata": 10750,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-1e7614a07145e117bae92fc818bcee8f406a7814ddd713f7119cfe024a7276cc",
-  "statusGeneratedAt": "2026-12-18T21:55:51Z"
+  "contentRevision": "sha256-7cb6a3dcdd27bddc107e619cdd90dea30223832544106473c2cdb5a76cdd0fca",
+  "statusGeneratedAt": "2026-12-19T01:16:03Z"
 }
