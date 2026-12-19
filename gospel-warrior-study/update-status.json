@@ -1,65 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 4 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-19T06:13:14Z",
-  "lastSuccess": "2026-12-19T06:13:14Z",
-  "currentTotal": 10754,
-  "totalWords": 19732481,
+  "lastCheck": "2026-12-19T11:57:54Z",
+  "lastSuccess": "2026-12-19T11:57:54Z",
+  "currentTotal": 10757,
+  "totalWords": 19743070,
   "subjects": 17,
-  "addedLastRun": 4,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30143869135197439",
-      "title": "BEFORE YOU WERE BORN, HAD GOD ALREADY DECIDED YOUR ETERNITY?",
-      "date": "2026-12-19T03:27:40+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021d49Z9i2d17gEcf8eTxBgZPLj36KxuP4GP4hGQsSJC7dRuLZhrm6EbwXzjd89B4cl"
+      "id": "30146523181598701",
+      "title": "WHY DID DEMONS FLEE FROM PAUL’S HANDKERCHIEFS? THE MIRACLE THAT REVEALS A POWER DARKNESS COULD NOT RESIST",
+      "date": "2026-12-19T09:34:39+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02dnYXhb9WtWyc9jLxKiStc6GvKgBnseNSEDoDWUSCHnM4KKBxwM5V6ZPXGsk5EjfDl"
     },
     {
-      "id": "30143760038541682",
-      "title": "THE BIBLE IS OUTDATED? OR HAS THE WORLD LOST ITS WAY?",
-      "date": "2026-12-19T03:13:41+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02sGpJjJKAoSVs4QPS4P1oPcLvxUcmfkEBDEtPLmRgt7ZpFnGogsgxQj6pqCxfNvUbl"
+      "id": "30146399128277773",
+      "title": "THE NIGHT LOT’S DAUGHTERS GOT THEIR FATHER DRUNK: THE DARK STORY AFTER SODOM’S DESTRUCTION",
+      "date": "2026-12-19T09:17:48+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0aF7z7bPc4PfP72nCkiyCcSHfXmKgsdAjYtyeF6NQ7CmMMia5DvJGUZXkVPb3FUqRl"
     },
     {
-      "id": "30143551511895868",
-      "title": "CAN A BORN-AGAIN CHRISTIAN STILL END UP IN HELL?",
-      "date": "2026-12-19T02:47:44+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0sXfnprDaeiJQDvsLPyXZ6QwNabGdUsJNrLsD4jbEJ4vorCQjNQ3qrBDq1zj3Km4Rl"
-    },
-    {
-      "id": "30143410335243319",
-      "title": "IF WATER BAPTISM IS NECESSARY FOR SALVATION, WHY DID JESUS SAVE A MAN WHO NEVER TOUCHED THE WATER?",
-      "date": "2026-12-19T02:29:58+00:00",
+      "id": "30145569915027361",
+      "title": "SAVED BY GRACE BUT KEPT BY WORKS? THE CONTRADICTION MANY CHRISTIANS NEVER QUESTION",
+      "date": "2026-12-19T07:22:21+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0wVZJVwDNYjP9N3Awg1mxXSYxqEQHEPcVxVtdp7efusR4iSc8G2YweJvay8d8Eq8il"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0dVWTTCJqVgsy98wbMWieZqakeeeg7br7QontfpBPKnSkDjmEoaQGD4GZGkRJJmBol"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-19T06:12:19Z",
-  "discovered": 4,
-  "processed": 4,
-  "discoveredLastRun": 4,
+  "lastCheckStarted": "2026-12-19T11:57:13Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30143869135197439",
-    "title": "BEFORE YOU WERE BORN, HAD GOD ALREADY DECIDED YOUR ETERNITY?",
-    "date": "2026-12-19T03:27:40+00:00"
+    "id": "30146523181598701",
+    "title": "WHY DID DEMONS FLEE FROM PAUL’S HANDKERCHIEFS? THE MIRACLE THAT REVEALS A POWER DARKNESS COULD NOT RESIST",
+    "date": "2026-12-19T09:34:39+00:00"
   },
-  "lastImportCount": 4,
-  "lastImportAt": "2026-12-19T06:13:14Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-19T11:57:54Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10754,
+  "structuredMetadata": 10757,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-dfc7583a986b618b8eea5f6e1db5d25e3cd7b5192dc8ad7d59aa2decc89efc3c",
-  "statusGeneratedAt": "2026-12-19T06:13:15Z"
+  "contentRevision": "sha256-07b73804889fa70faecd4d8983ab0b68963a6cdd10feee3330bfeefaefa62ca9",
+  "statusGeneratedAt": "2026-12-19T11:57:54Z"
 }
