@@ -1,100 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 9 new public studies.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-20T19:19:20Z",
-  "lastSuccess": "2026-12-20T19:19:20Z",
-  "currentTotal": 10783,
-  "totalWords": 19845851,
+  "lastCheck": "2026-12-20T23:29:56Z",
+  "lastSuccess": "2026-12-20T23:29:56Z",
+  "currentTotal": 10784,
+  "totalWords": 19849304,
   "subjects": 17,
-  "addedLastRun": 9,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "30162761713308181",
-      "title": "BY HIS STRIPES WE ARE HEALED — THEN WHY ARE YOU STILL SICK?",
-      "date": "2026-12-20T18:50:31+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0QJvsJngsfBui9T1sEuesxciYarHY9JFAKJD32p8f4GN57Doz1JtaHa8YU72NxjH9l"
-    },
-    {
-      "id": "30162697223314630",
-      "title": "YOU PRAYED. YOU BELIEVED. YOU WAITED. SO WHY DIDN’T GOD GIVE YOU WHAT YOUR HEART DESIRED?",
-      "date": "2026-12-20T18:42:24+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid05mKU4iJa9NW4S5VM4ovXPfhYQxU3ZeNw67S4bviMqAchULKVvwNyCVCGLxhLdG9nl"
-    },
-    {
-      "id": "30162621383322214",
-      "title": "THE MAN GOD STRUCK DEAD FOR WHAT HE DID IN THE BEDROOM",
-      "date": "2026-12-20T18:33:24+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02TJgUSmw3RQHFd6iDgzjqWWGQFtpSFBm35E8564KKoM8FBrUdza4fMM9cMLiGjXgAl"
-    },
-    {
-      "id": "30161676446750041",
-      "title": "THE NIGHT A KING TOOK ANOTHER MAN'S WIFE — AND TRIED TO BURY HIS SECRET WITH A MURDER",
-      "date": "2026-12-20T16:57:44+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02C5AvzRmQkfuw8QVyuyxU37PDSBxGrx16qqGtD8ENiurragQWUyLSERH3ZScjSgR9l"
-    },
-    {
-      "id": "30161556520095367",
-      "title": "GOD TOLD A PROPHET TO MARRY A WOMAN OF PROSTITUTION. THEN HE TOLD HIM TO LOVE AGAIN.",
-      "date": "2026-12-20T16:45:09+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02SzfMia3L5hnTxSStyZQLrGCTa8ypmtpi3U5cF6ZtTbrcmK4ev7pozfXPkj4DCFWal"
-    },
-    {
-      "id": "30160973080153711",
-      "title": "ARE YOU ROBBING GOD EVERY TIME YOU FAIL TO GIVE TEN PERCENT?",
-      "date": "2026-12-20T15:40:56+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0pmTcZEwWFaTQJPRgFDiBaiJUCkhMZxFp8YMex5xQpa6P9ornbWGs7x11rJV5Hhc8l"
-    },
-    {
-      "id": "30160823453502007",
-      "title": "IT'S JUST A MIDDLE FINGER… OR IS IT?",
-      "date": "2026-12-20T15:24:50+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02sF8Va8KYfLuN86u3DHEdftf3p8fM4xz9uPLwEsnimbxbf6CjgcVMcbjDza4aN46l"
-    },
-    {
-      "id": "30160602003524152",
-      "title": "WHAT IF WE HAVE BEEN MISUNDERSTANDING ONE OF JESUS’ MOST COMFORTING PROMISES?",
-      "date": "2026-12-20T15:01:22+00:00",
-      "subject": "Healing & Encouragement",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02JjzctH393AoWW33e4UPwTMes5qSomRkUvpXdYnMQVky3c2KCkYRaxLyvki2XCwgXl"
-    },
-    {
-      "id": "30160483436869342",
-      "title": "YOU NEVER TOUCHED ANOTHER WOMAN… BUT DID YOU ALREADY COMMIT ADULTERY?",
-      "date": "2026-12-20T14:48:45+00:00",
-      "subject": "Sexuality & Purity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid07Dr8MaU8ht3dQ1T9NpUokeRriMxZSkdLiMxWteooCqsRrr69j8Hy9aGCdKv9Dvugl"
+      "id": "30164073456510340",
+      "title": "GOD NEVER GIVES YOU MORE THAN YOU CAN HANDLE? THEN WHY DID PAUL DESPAIR OF LIFE ITSELF?",
+      "date": "2026-12-20T21:58:05+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0bXbx4HQ6tJ58wojKSysX8yb5bkvdcgSPnkMjiFLaWKHeCWXPPH9it2K7JFPRZQLBl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-20T19:18:30Z",
-  "discovered": 9,
-  "processed": 9,
-  "discoveredLastRun": 9,
-  "pagesScanned": 2,
+  "lastCheckStarted": "2026-12-20T23:29:08Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
+  "pagesScanned": 1,
   "latest": {
-    "id": "30162761713308181",
-    "title": "BY HIS STRIPES WE ARE HEALED — THEN WHY ARE YOU STILL SICK?",
-    "date": "2026-12-20T18:50:31+00:00"
+    "id": "30164073456510340",
+    "title": "GOD NEVER GIVES YOU MORE THAN YOU CAN HANDLE? THEN WHY DID PAUL DESPAIR OF LIFE ITSELF?",
+    "date": "2026-12-20T21:58:05+00:00"
   },
-  "lastImportCount": 9,
-  "lastImportAt": "2026-12-20T19:19:20Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-20T23:29:56Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10783,
+  "structuredMetadata": 10784,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-7a324a728f17b1e007c7dbc9ab8308f31c8d980e2e632fbbd5cb91344132ffc8",
-  "statusGeneratedAt": "2026-12-20T19:19:20Z"
+  "contentRevision": "sha256-895c3b719277bcfbae43e24b7d392e680ceecba5150a1e8dd6569205716bc74e",
+  "statusGeneratedAt": "2026-12-20T23:29:56Z"
 }
