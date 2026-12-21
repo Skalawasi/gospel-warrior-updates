@@ -1,44 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-21T05:29:59Z",
-  "lastSuccess": "2026-12-21T05:29:59Z",
-  "currentTotal": 10784,
-  "totalWords": 19849304,
+  "lastCheck": "2026-12-21T15:04:28Z",
+  "lastSuccess": "2026-12-21T15:04:28Z",
+  "currentTotal": 10787,
+  "totalWords": 19862099,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30164073456510340",
-      "title": "GOD NEVER GIVES YOU MORE THAN YOU CAN HANDLE? THEN WHY DID PAUL DESPAIR OF LIFE ITSELF?",
-      "date": "2026-12-20T21:58:05+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0bXbx4HQ6tJ58wojKSysX8yb5bkvdcgSPnkMjiFLaWKHeCWXPPH9it2K7JFPRZQLBl"
+      "id": "30171073769143642",
+      "title": "CAN A DIVORCED CHRISTIAN REMARRY WITHOUT LIVING IN ADULTERY?",
+      "date": "2026-12-21T14:29:28+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0B9LHcCrtBEDVMLnZQ9waSbWj3VuaC7sFwaBSxf747W89z5nB56M8wmGxHaYrKEohl"
+    },
+    {
+      "id": "30170965379154481",
+      "title": "THE DEAD WOOD THAT CAME BACK TO LIFE OVERNIGHT",
+      "date": "2026-12-21T14:17:28+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid037T4Vc8GjrTU7hu1tp47hnDwrGvZGzmaXWesVFvQc5fHMroqSWUxEwpPv6ycsCfG7l"
+    },
+    {
+      "id": "30170607789190240",
+      "title": "IF YOU WORSHIP ON SUNDAY, ARE YOU DISOBEYING GOD?",
+      "date": "2026-12-21T13:37:46+00:00",
+      "subject": "Wisdom, Psalms & Worship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid022s2T8QzowHQmwFyP5mvNSgtGVT156qbk6HKSgodbGpKCgTchk2krMWMVWHoHqPral"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-21T05:29:44Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2026-12-21T15:03:50Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "30164073456510340",
-    "title": "GOD NEVER GIVES YOU MORE THAN YOU CAN HANDLE? THEN WHY DID PAUL DESPAIR OF LIFE ITSELF?",
-    "date": "2026-12-20T21:58:05+00:00"
+    "id": "30171073769143642",
+    "title": "CAN A DIVORCED CHRISTIAN REMARRY WITHOUT LIVING IN ADULTERY?",
+    "date": "2026-12-21T14:29:28+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-20T23:29:56Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-21T15:04:28Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10784,
+  "structuredMetadata": 10787,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-895c3b719277bcfbae43e24b7d392e680ceecba5150a1e8dd6569205716bc74e",
-  "statusGeneratedAt": "2026-12-21T05:29:59Z"
+  "contentRevision": "sha256-53b694f44ed4c7f04dcedc5dd2dd3c7f8613a54a7cd6e518acdb88dd1486c2a7",
+  "statusGeneratedAt": "2026-12-21T15:04:28Z"
 }
