@@ -1,65 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 4 new public studies.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-22T19:16:39Z",
-  "lastSuccess": "2026-12-22T19:16:39Z",
-  "currentTotal": 10798,
-  "totalWords": 19909419,
+  "lastCheck": "2026-12-22T23:51:27Z",
+  "lastSuccess": "2026-12-22T23:51:27Z",
+  "currentTotal": 10800,
+  "totalWords": 19916719,
   "subjects": 17,
-  "addedLastRun": 4,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30184850894432596",
-      "title": "JESUS SAID, “I WILL BUILD MY CHURCH.” SO WHY DID HE KEEP PREACHING A KINGDOM?",
-      "date": "2026-12-22T19:07:06+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0Q127Q2C35r77mk4gMvnZjAJiXNKBYntY3dfYooTBaGuQQn2yrQFHz9BfGW11J3evl"
-    },
-    {
-      "id": "30184745067776512",
-      "title": "IF THE BIBLE IS JUST A MYTH, WHY DOES IT REFUSE TO READ LIKE ONE?",
-      "date": "2026-12-22T18:55:18+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02BsNtX1XxAjHjDbtSMZUmawPxwqvtSaPrBQrccLCUZZ33hDELrxrvBT8pBJFCRuRRl"
-    },
-    {
-      "id": "30181690438081975",
-      "title": "WE SPLIT THE ATOM, TOUCHED THE STARS, AND DECODED LIFE. DID WE FINALLY OUTGROW GOD?",
-      "date": "2026-12-22T13:29:06+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02sFwkqrUUa9bmaA4Np4zmNxWB8j2HSELVobwiTUipNJUXyUhTnNYadMVvGPcoSmrjl"
-    },
-    {
-      "id": "30181568238094195",
-      "title": "IS CHRISTIANITY JUST A FAIRY TALE FOR ADULTS?",
-      "date": "2026-12-22T13:15:37+00:00",
+      "id": "30185859887665030",
+      "title": "IF JESUS PAID FOR ALL OUR SINS, WHY DO CHRISTIANS STILL NEED TO CONFESS THEM?",
+      "date": "2026-12-22T21:08:21+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0GH9cWt2HqqnLaNo95biwaQVgYAjmjYR33ZLuGcaij3KVqcm3xrdLqSXyL4vmv4bml"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid05vbwueNiaMZpaJaUQdEx8ep9co7yNVdLvFXFFGhfuUu7JtsxvnFoWxHbSqUfpCgel"
+    },
+    {
+      "id": "30185574017693617",
+      "title": "THE SACRED OBJECT THAT BROUGHT TERROR TO AN ENTIRE NATION",
+      "date": "2026-12-22T20:30:49+00:00",
+      "subject": "Kings & Prophets",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Qq56MyNi8juhywaUi2fTg1VpHSmLqoTddbLHWrL2wDtsURXo97CKRv6ThXP3PFTwl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-22T19:15:52Z",
-  "discovered": 4,
-  "processed": 4,
-  "discoveredLastRun": 4,
+  "lastCheckStarted": "2026-12-22T23:50:37Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30184850894432596",
-    "title": "JESUS SAID, “I WILL BUILD MY CHURCH.” SO WHY DID HE KEEP PREACHING A KINGDOM?",
-    "date": "2026-12-22T19:07:06+00:00"
+    "id": "30185859887665030",
+    "title": "IF JESUS PAID FOR ALL OUR SINS, WHY DO CHRISTIANS STILL NEED TO CONFESS THEM?",
+    "date": "2026-12-22T21:08:21+00:00"
   },
-  "lastImportCount": 4,
-  "lastImportAt": "2026-12-22T19:16:39Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-22T23:51:27Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10798,
+  "structuredMetadata": 10800,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-3983cd21d3a1b9fc8321fd48b4a6112280b35f09c1f179b52c1a3961ca97f4f5",
-  "statusGeneratedAt": "2026-12-22T19:16:39Z"
+  "contentRevision": "sha256-666fcbba97f82befc13cc9580eae56e11c385d737e866947f4e8183ef48f9316",
+  "statusGeneratedAt": "2026-12-22T23:51:27Z"
 }
