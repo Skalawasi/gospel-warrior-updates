@@ -1,86 +1,65 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 4 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-22T11:30:02Z",
-  "lastSuccess": "2026-12-22T11:30:02Z",
-  "currentTotal": 10794,
-  "totalWords": 19892048,
+  "lastCheck": "2026-12-22T19:16:39Z",
+  "lastSuccess": "2026-12-22T19:16:39Z",
+  "currentTotal": 10798,
+  "totalWords": 19909419,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 4,
   "recentAdded": [
     {
-      "id": "30174630775454608",
-      "title": "IF GOD CREATED EVERYTHING, WHO CREATED GOD?",
-      "date": "2026-12-21T21:36:40+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02G6LSiMmLfNzRcmUS369KxRspncm5ZcxwgQrC9GymShiB8AjHfnXN31AETKzf7CHDl"
-    },
-    {
-      "id": "30174564888794530",
-      "title": "IF JESUS IS THE ONLY MEDIATOR, WHY ARE WE PRAYING TO MARY?",
-      "date": "2026-12-21T21:27:04+00:00",
-      "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02gJEQfetArMcC4uEBwXo6XUJVwkFgevbjLHxE94E8vWeta79vPg7YCyWBoEgRaMMSl"
-    },
-    {
-      "id": "30174022075515478",
-      "title": "GOD SAID, “DO NOT MAKE GRAVEN IMAGES.” THEN HE COMMANDED MOSES TO MAKE TWO GOLDEN CHERUBIM. WHY?",
-      "date": "2026-12-21T20:19:28+00:00",
-      "subject": "Torah & Covenant",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02xWK5rDeAFy6fGgk5E1twXbBbB3mCY175UVfx8HCkg1D55c2eNn1yBdvH48VdiR67l"
-    },
-    {
-      "id": "30173937842190568",
-      "title": "JESUS SAID, “CALL NO MAN YOUR FATHER.” SO WHY DO MILLIONS OF CHRISTIANS STILL DO IT?",
-      "date": "2026-12-21T20:09:06+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FJ2qJtJAJXT4EPNuVHBAKTgEkdKJ5k9rbWtDT6SxxqfeYtRXsVcfUEeBkYLdu2wkl"
-    },
-    {
-      "id": "30173808178870201",
-      "title": "CAN A WOMAN STAND BEHIND THE PULPIT? THE BIBLICAL TRUTH THAT HAS DIVIDED THE CHURCH FOR GENERATIONS",
-      "date": "2026-12-21T19:53:33+00:00",
+      "id": "30184850894432596",
+      "title": "JESUS SAID, “I WILL BUILD MY CHURCH.” SO WHY DID HE KEEP PREACHING A KINGDOM?",
+      "date": "2026-12-22T19:07:06+00:00",
       "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VxEUSeudfDLkvWCBToMu98wDMtb4hnGQH2x2Mio7mqBQJU626wVM2EqnXBXsLazKl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0Q127Q2C35r77mk4gMvnZjAJiXNKBYntY3dfYooTBaGuQQn2yrQFHz9BfGW11J3evl"
     },
     {
-      "id": "30173614765556209",
-      "title": "“BE STILL AND KNOW THAT I AM GOD” WAS NEVER JUST ABOUT RELAXATION — IT WAS A COMMAND TO STOP FIGHTING FOR CONTROL",
-      "date": "2026-12-21T19:29:27+00:00",
-      "subject": "Wisdom, Psalms & Worship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02GocnrChFRWARDfL5ehns5mqXxp9ivJDRjKUUYfBZ2KeQvecEoFmGTavvpQ28Gbc8l"
+      "id": "30184745067776512",
+      "title": "IF THE BIBLE IS JUST A MYTH, WHY DOES IT REFUSE TO READ LIKE ONE?",
+      "date": "2026-12-22T18:55:18+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02BsNtX1XxAjHjDbtSMZUmawPxwqvtSaPrBQrccLCUZZ33hDELrxrvBT8pBJFCRuRRl"
     },
     {
-      "id": "30173417458909273",
-      "title": "THEY VIOLATED HER BODY. HER BROTHERS SLAUGHTERED A CITY. BUT WHO SPOKE FOR DINAH?",
-      "date": "2026-12-21T19:05:24+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid025pvV6ebB2iK5dxrh5rMhJsGuQ4KhjYcQCSKbgQk5Furv9sTSSUsJEk4bukdPKe5ml"
+      "id": "30181690438081975",
+      "title": "WE SPLIT THE ATOM, TOUCHED THE STARS, AND DECODED LIFE. DID WE FINALLY OUTGROW GOD?",
+      "date": "2026-12-22T13:29:06+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02sFwkqrUUa9bmaA4Np4zmNxWB8j2HSELVobwiTUipNJUXyUhTnNYadMVvGPcoSmrjl"
+    },
+    {
+      "id": "30181568238094195",
+      "title": "IS CHRISTIANITY JUST A FAIRY TALE FOR ADULTS?",
+      "date": "2026-12-22T13:15:37+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0GH9cWt2HqqnLaNo95biwaQVgYAjmjYR33ZLuGcaij3KVqcm3xrdLqSXyL4vmv4bml"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-22T11:29:36Z",
-  "discovered": 7,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-22T19:15:52Z",
+  "discovered": 4,
+  "processed": 4,
+  "discoveredLastRun": 4,
   "pagesScanned": 1,
   "latest": {
-    "id": "30174630775454608",
-    "title": "IF GOD CREATED EVERYTHING, WHO CREATED GOD?",
-    "date": "2026-12-21T21:36:40+00:00"
+    "id": "30184850894432596",
+    "title": "JESUS SAID, “I WILL BUILD MY CHURCH.” SO WHY DID HE KEEP PREACHING A KINGDOM?",
+    "date": "2026-12-22T19:07:06+00:00"
   },
-  "lastImportCount": 7,
-  "lastImportAt": "2026-12-21T22:36:39Z",
+  "lastImportCount": 4,
+  "lastImportAt": "2026-12-22T19:16:39Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10794,
+  "structuredMetadata": 10798,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-43a255046e0e4c02f49c8669afeb3010f15a4cdace6651d42c087925a7cb0b6c",
-  "statusGeneratedAt": "2026-12-22T11:30:02Z"
+  "contentRevision": "sha256-3983cd21d3a1b9fc8321fd48b4a6112280b35f09c1f179b52c1a3961ca97f4f5",
+  "statusGeneratedAt": "2026-12-22T19:16:39Z"
 }
