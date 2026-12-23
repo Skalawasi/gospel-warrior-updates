@@ -1,51 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-22T23:51:27Z",
-  "lastSuccess": "2026-12-22T23:51:27Z",
-  "currentTotal": 10800,
-  "totalWords": 19916719,
+  "lastCheck": "2026-12-23T05:55:53Z",
+  "lastSuccess": "2026-12-23T05:55:53Z",
+  "currentTotal": 10803,
+  "totalWords": 19929131,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30185859887665030",
-      "title": "IF JESUS PAID FOR ALL OUR SINS, WHY DO CHRISTIANS STILL NEED TO CONFESS THEM?",
-      "date": "2026-12-22T21:08:21+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid05vbwueNiaMZpaJaUQdEx8ep9co7yNVdLvFXFFGhfuUu7JtsxvnFoWxHbSqUfpCgel"
+      "id": "30188274497423569",
+      "title": "THE 10% QUESTION: DID JESUS COMMAND CHRISTIANS TO TITHE THEIR SALARIES?",
+      "date": "2026-12-23T02:55:32+00:00",
+      "subject": "Money & Stewardship",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VsKTemasiyzfB44RNkKtXyrSsUhRdVmfX7Ay8RUBHSkWUHuQkr5W2guUXUWfZ7Wrl"
     },
     {
-      "id": "30185574017693617",
-      "title": "THE SACRED OBJECT THAT BROUGHT TERROR TO AN ENTIRE NATION",
-      "date": "2026-12-22T20:30:49+00:00",
+      "id": "30187850687465950",
+      "title": "THEY WENT OUT TO DANCE. THEY WERE TAKEN TO BECOME WIVES.",
+      "date": "2026-12-23T01:58:16+00:00",
       "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Qq56MyNi8juhywaUi2fTg1VpHSmLqoTddbLHWrL2wDtsURXo97CKRv6ThXP3PFTwl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0YNZxDZ2EJCBv4qACwUMvXM7tJXYdN61vkanyvv6nM7Fxw9EfjK9X8p747ghoHb6Kl"
+    },
+    {
+      "id": "30187465404171145",
+      "title": "IF JESUS IS GOD, WHO WAS HE PRAYING TO?",
+      "date": "2026-12-23T01:04:38+00:00",
+      "subject": "Prayer & Spiritual Life",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0X1iePzTrAxzwQwSfgXkJgupam2i2bbvr7WnU9tw4Sbwkt9TtXMK1HsuWMW1oiEDml"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-22T23:50:37Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2026-12-23T05:55:01Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30185859887665030",
-    "title": "IF JESUS PAID FOR ALL OUR SINS, WHY DO CHRISTIANS STILL NEED TO CONFESS THEM?",
-    "date": "2026-12-22T21:08:21+00:00"
+    "id": "30188274497423569",
+    "title": "THE 10% QUESTION: DID JESUS COMMAND CHRISTIANS TO TITHE THEIR SALARIES?",
+    "date": "2026-12-23T02:55:32+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-22T23:51:27Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-23T05:55:53Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10800,
+  "structuredMetadata": 10803,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-666fcbba97f82befc13cc9580eae56e11c385d737e866947f4e8183ef48f9316",
-  "statusGeneratedAt": "2026-12-22T23:51:27Z"
+  "contentRevision": "sha256-4f55b9b4fea0f8699dc9f94070090ca205dc2b2db2d6c05673d5869d674ff6ab",
+  "statusGeneratedAt": "2026-12-23T05:55:53Z"
 }
