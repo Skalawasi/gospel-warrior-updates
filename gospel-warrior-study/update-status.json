@@ -1,15 +1,15 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Archive is current; no new public studies were found.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-23T05:55:53Z",
-  "lastSuccess": "2026-12-23T05:55:53Z",
+  "lastCheck": "2026-12-23T13:40:30Z",
+  "lastSuccess": "2026-12-23T13:40:30Z",
   "currentTotal": 10803,
   "totalWords": 19929131,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 0,
   "recentAdded": [
     {
       "id": "30188274497423569",
@@ -34,10 +34,10 @@
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-23T05:55:01Z",
+  "lastCheckStarted": "2026-12-23T13:40:12Z",
   "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "processed": 0,
+  "discoveredLastRun": 0,
   "pagesScanned": 1,
   "latest": {
     "id": "30188274497423569",
@@ -54,5 +54,5 @@
   "autoRefresh": true,
   "nextCheck": null,
   "contentRevision": "sha256-4f55b9b4fea0f8699dc9f94070090ca205dc2b2db2d6c05673d5869d674ff6ab",
-  "statusGeneratedAt": "2026-12-23T05:55:53Z"
+  "statusGeneratedAt": "2026-12-23T13:40:30Z"
 }
