@@ -1,58 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-23T19:56:49Z",
-  "lastSuccess": "2026-12-23T19:56:49Z",
-  "currentTotal": 10803,
-  "totalWords": 19929131,
+  "lastCheck": "2026-12-24T00:17:32Z",
+  "lastSuccess": "2026-12-24T00:17:32Z",
+  "currentTotal": 10805,
+  "totalWords": 19937942,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30188274497423569",
-      "title": "THE 10% QUESTION: DID JESUS COMMAND CHRISTIANS TO TITHE THEIR SALARIES?",
-      "date": "2026-12-23T02:55:32+00:00",
-      "subject": "Money & Stewardship",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VsKTemasiyzfB44RNkKtXyrSsUhRdVmfX7Ay8RUBHSkWUHuQkr5W2guUXUWfZ7Wrl"
+      "id": "30196850869899265",
+      "title": "WHY DOES THE NUMBER SEVEN KEEP APPEARING THROUGHOUT THE BIBLE?",
+      "date": "2026-12-23T21:17:20+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0bCpZxN9GZeikZMgVzNWKW1T7ApahE4TZ9YqypxXrtF9AUuZh6bUfHAc8yYr21QL9l"
     },
     {
-      "id": "30187850687465950",
-      "title": "THEY WENT OUT TO DANCE. THEY WERE TAKEN TO BECOME WIVES.",
-      "date": "2026-12-23T01:58:16+00:00",
-      "subject": "Kings & Prophets",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0YNZxDZ2EJCBv4qACwUMvXM7tJXYdN61vkanyvv6nM7Fxw9EfjK9X8p747ghoHb6Kl"
-    },
-    {
-      "id": "30187465404171145",
-      "title": "IF JESUS IS GOD, WHO WAS HE PRAYING TO?",
-      "date": "2026-12-23T01:04:38+00:00",
+      "id": "30196437289940623",
+      "title": "IF PRAYER WORKS, WHY DO CHRISTIANS STILL DIE OF CANCER?",
+      "date": "2026-12-23T20:15:52+00:00",
       "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0X1iePzTrAxzwQwSfgXkJgupam2i2bbvr7WnU9tw4Sbwkt9TtXMK1HsuWMW1oiEDml"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0RVQW4oTy76GJqPTyg6QF52fBxZ1uodxYYjtTYDJugV4nEtwvfxM47efWThKXRRnXl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-23T19:56:25Z",
-  "discovered": 3,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-24T00:16:48Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30188274497423569",
-    "title": "THE 10% QUESTION: DID JESUS COMMAND CHRISTIANS TO TITHE THEIR SALARIES?",
-    "date": "2026-12-23T02:55:32+00:00"
+    "id": "30196850869899265",
+    "title": "WHY DOES THE NUMBER SEVEN KEEP APPEARING THROUGHOUT THE BIBLE?",
+    "date": "2026-12-23T21:17:20+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-23T05:55:53Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-24T00:17:32Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10803,
+  "structuredMetadata": 10805,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-4f55b9b4fea0f8699dc9f94070090ca205dc2b2db2d6c05673d5869d674ff6ab",
-  "statusGeneratedAt": "2026-12-23T19:56:49Z"
+  "contentRevision": "sha256-80c0cbdd2adc3a847be180d58e99f6ba583e64d266d0cfb598193a050dcf4af7",
+  "statusGeneratedAt": "2026-12-24T00:17:32Z"
 }
