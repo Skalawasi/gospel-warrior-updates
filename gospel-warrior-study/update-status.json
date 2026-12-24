@@ -1,51 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-24T06:11:50Z",
-  "lastSuccess": "2026-12-24T06:11:50Z",
-  "currentTotal": 10805,
-  "totalWords": 19937942,
+  "lastCheck": "2026-12-24T13:46:45Z",
+  "lastSuccess": "2026-12-24T13:46:45Z",
+  "currentTotal": 10806,
+  "totalWords": 19941713,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "30196850869899265",
-      "title": "WHY DOES THE NUMBER SEVEN KEEP APPEARING THROUGHOUT THE BIBLE?",
-      "date": "2026-12-23T21:17:20+00:00",
+      "id": "30200715389512813",
+      "title": "“TOUCH NOT GOD’S ANOINTED”: THE BIBLE VERSE THAT WAS NEVER MEANT TO SILENCE YOU",
+      "date": "2026-12-24T07:12:55+00:00",
       "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0bCpZxN9GZeikZMgVzNWKW1T7ApahE4TZ9YqypxXrtF9AUuZh6bUfHAc8yYr21QL9l"
-    },
-    {
-      "id": "30196437289940623",
-      "title": "IF PRAYER WORKS, WHY DO CHRISTIANS STILL DIE OF CANCER?",
-      "date": "2026-12-23T20:15:52+00:00",
-      "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0RVQW4oTy76GJqPTyg6QF52fBxZ1uodxYYjtTYDJugV4nEtwvfxM47efWThKXRRnXl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0TWb5pGJ9FEx9WCZiEbGaAJqctaEd6KBL7DtufqitTGAB8C7K2xwLTurUBTbMqmpul"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-24T06:11:26Z",
-  "discovered": 2,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-24T13:45:54Z",
+  "discovered": 1,
+  "processed": 1,
+  "discoveredLastRun": 1,
   "pagesScanned": 1,
   "latest": {
-    "id": "30196850869899265",
-    "title": "WHY DOES THE NUMBER SEVEN KEEP APPEARING THROUGHOUT THE BIBLE?",
-    "date": "2026-12-23T21:17:20+00:00"
+    "id": "30200715389512813",
+    "title": "“TOUCH NOT GOD’S ANOINTED”: THE BIBLE VERSE THAT WAS NEVER MEANT TO SILENCE YOU",
+    "date": "2026-12-24T07:12:55+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-24T00:17:32Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-24T13:46:45Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10805,
+  "structuredMetadata": 10806,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-80c0cbdd2adc3a847be180d58e99f6ba583e64d266d0cfb598193a050dcf4af7",
-  "statusGeneratedAt": "2026-12-24T06:11:50Z"
+  "contentRevision": "sha256-2ba799473e130413041173be60ef2a860c424eefde9a6c6e9b27c546e20be988",
+  "statusGeneratedAt": "2026-12-24T13:46:46Z"
 }
