@@ -1,44 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-25T00:11:56Z",
-  "lastSuccess": "2026-12-25T00:11:56Z",
-  "currentTotal": 10806,
-  "totalWords": 19941713,
+  "lastCheck": "2026-12-25T05:55:19Z",
+  "lastSuccess": "2026-12-25T05:55:19Z",
+  "currentTotal": 10808,
+  "totalWords": 19949621,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30200715389512813",
-      "title": "“TOUCH NOT GOD’S ANOINTED”: THE BIBLE VERSE THAT WAS NEVER MEANT TO SILENCE YOU",
-      "date": "2026-12-24T07:12:55+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0TWb5pGJ9FEx9WCZiEbGaAJqctaEd6KBL7DtufqitTGAB8C7K2xwLTurUBTbMqmpul"
+      "id": "30210944658489886",
+      "title": "YOU DIDN’T EVEN FINISH READING, BUT YOU’RE ALREADY CORRECTING EVERYONE?",
+      "date": "2026-12-25T04:52:08+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid033kuFfdo6gNzsTtcMW5omWbBKHRtQESacPpNhCzHGwByhiSAM5fBYxrVXxRFeVqHFl"
+    },
+    {
+      "id": "30210396225211396",
+      "title": "THEY CALL CHRISTMAS PAGAN. BUT HEAVEN CELEBRATED IT FIRST.",
+      "date": "2026-12-25T03:43:31+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mu2QJZfR2Emt4RfSoBwnLLVRphziNAWKPEHuYgLJEC6zHFR4MAPSDvhMZ1iWTyW4l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-25T00:11:32Z",
-  "discovered": 1,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-25T05:54:38Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30200715389512813",
-    "title": "“TOUCH NOT GOD’S ANOINTED”: THE BIBLE VERSE THAT WAS NEVER MEANT TO SILENCE YOU",
-    "date": "2026-12-24T07:12:55+00:00"
+    "id": "30210944658489886",
+    "title": "YOU DIDN’T EVEN FINISH READING, BUT YOU’RE ALREADY CORRECTING EVERYONE?",
+    "date": "2026-12-25T04:52:08+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-24T13:46:45Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-25T05:55:19Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10806,
+  "structuredMetadata": 10808,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-2ba799473e130413041173be60ef2a860c424eefde9a6c6e9b27c546e20be988",
-  "statusGeneratedAt": "2026-12-25T00:11:56Z"
+  "contentRevision": "sha256-59601326d5efcf5ced1a6c67ca9263c5d69f9373d7da08d9ca3ec98218719aad",
+  "statusGeneratedAt": "2026-12-25T05:55:19Z"
 }
