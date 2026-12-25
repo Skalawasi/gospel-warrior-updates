@@ -1,44 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 1 new public study.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-25T13:40:23Z",
-  "lastSuccess": "2026-12-25T13:40:23Z",
-  "currentTotal": 10809,
-  "totalWords": 19954878,
+  "lastCheck": "2026-12-25T19:49:06Z",
+  "lastSuccess": "2026-12-25T19:49:06Z",
+  "currentTotal": 10812,
+  "totalWords": 19967103,
   "subjects": 17,
-  "addedLastRun": 1,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30213170941600591",
-      "title": "THE MYSTERY OF 40: WHY DOES GOD KEEP USING THE SAME NUMBER BEFORE EVERYTHING CHANGES?",
-      "date": "2026-12-25T09:48:40+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0383FDbjhhdVrmFJpYddi7HE3gXgQSAR3tN8fCcKTKe5PRVR7Nnr2NiCgqaStdxomyl"
+      "id": "30218058907778461",
+      "title": "WHY DID ABRAHAM GIVE HIS WIFE TO ANOTHER MAN?",
+      "date": "2026-12-25T19:16:11+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02MQkLN6yVR7G5f6epAvCPwtFJ4sJ9qeDJMTv5jfUHgx367ch3yQAJJ1yi3uX9yHVLl"
+    },
+    {
+      "id": "30217176697866682",
+      "title": "HE RAN FROM HER BEDROOM, BUT HE COULDN’T ESCAPE HER LIES",
+      "date": "2026-12-25T17:31:16+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02GHv1uFc477KV2guHZb7pxj8cNkA7wUQrNsR17Zh9Y7JjCq57zbrPoke5gmQpUc9Dl"
+    },
+    {
+      "id": "30215106138073738",
+      "title": "THE WOMAN JUDAH WANTED TO BURN BECAME AN ANCESTOR OF JESUS",
+      "date": "2026-12-25T13:44:04+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0q1LEDdGb2kVbNBnwbxribTPXWkG6v25GExUwYnqjwpY1aQiXYswvMaAbNuMJDjC2l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-25T13:39:30Z",
-  "discovered": 1,
-  "processed": 1,
-  "discoveredLastRun": 1,
+  "lastCheckStarted": "2026-12-25T19:48:14Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30213170941600591",
-    "title": "THE MYSTERY OF 40: WHY DOES GOD KEEP USING THE SAME NUMBER BEFORE EVERYTHING CHANGES?",
-    "date": "2026-12-25T09:48:40+00:00"
+    "id": "30218058907778461",
+    "title": "WHY DID ABRAHAM GIVE HIS WIFE TO ANOTHER MAN?",
+    "date": "2026-12-25T19:16:11+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-25T13:40:23Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-25T19:49:06Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10809,
+  "structuredMetadata": 10812,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-751f3f9d4da9822779e1ddc79cbc891e947eec1093a9f2359115ae6912056d20",
-  "statusGeneratedAt": "2026-12-25T13:40:23Z"
+  "contentRevision": "sha256-56851bcc81dc3007a4fa76c1c2e6eb17fb975146f083e34696c37ef27c90924c",
+  "statusGeneratedAt": "2026-12-25T19:49:07Z"
 }
