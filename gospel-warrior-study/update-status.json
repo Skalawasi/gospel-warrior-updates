@@ -1,51 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-25T05:55:19Z",
-  "lastSuccess": "2026-12-25T05:55:19Z",
-  "currentTotal": 10808,
-  "totalWords": 19949621,
+  "lastCheck": "2026-12-25T13:40:23Z",
+  "lastSuccess": "2026-12-25T13:40:23Z",
+  "currentTotal": 10809,
+  "totalWords": 19954878,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "30210944658489886",
-      "title": "YOU DIDN’T EVEN FINISH READING, BUT YOU’RE ALREADY CORRECTING EVERYONE?",
-      "date": "2026-12-25T04:52:08+00:00",
+      "id": "30213170941600591",
+      "title": "THE MYSTERY OF 40: WHY DOES GOD KEEP USING THE SAME NUMBER BEFORE EVERYTHING CHANGES?",
+      "date": "2026-12-25T09:48:40+00:00",
       "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid033kuFfdo6gNzsTtcMW5omWbBKHRtQESacPpNhCzHGwByhiSAM5fBYxrVXxRFeVqHFl"
-    },
-    {
-      "id": "30210396225211396",
-      "title": "THEY CALL CHRISTMAS PAGAN. BUT HEAVEN CELEBRATED IT FIRST.",
-      "date": "2026-12-25T03:43:31+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mu2QJZfR2Emt4RfSoBwnLLVRphziNAWKPEHuYgLJEC6zHFR4MAPSDvhMZ1iWTyW4l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0383FDbjhhdVrmFJpYddi7HE3gXgQSAR3tN8fCcKTKe5PRVR7Nnr2NiCgqaStdxomyl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-25T05:54:38Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2026-12-25T13:39:30Z",
+  "discovered": 1,
+  "processed": 1,
+  "discoveredLastRun": 1,
   "pagesScanned": 1,
   "latest": {
-    "id": "30210944658489886",
-    "title": "YOU DIDN’T EVEN FINISH READING, BUT YOU’RE ALREADY CORRECTING EVERYONE?",
-    "date": "2026-12-25T04:52:08+00:00"
+    "id": "30213170941600591",
+    "title": "THE MYSTERY OF 40: WHY DOES GOD KEEP USING THE SAME NUMBER BEFORE EVERYTHING CHANGES?",
+    "date": "2026-12-25T09:48:40+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-25T05:55:19Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-25T13:40:23Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10808,
+  "structuredMetadata": 10809,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-59601326d5efcf5ced1a6c67ca9263c5d69f9373d7da08d9ca3ec98218719aad",
-  "statusGeneratedAt": "2026-12-25T05:55:19Z"
+  "contentRevision": "sha256-751f3f9d4da9822779e1ddc79cbc891e947eec1093a9f2359115ae6912056d20",
+  "statusGeneratedAt": "2026-12-25T13:40:23Z"
 }
