@@ -1,58 +1,79 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 6 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-26T05:47:42Z",
-  "lastSuccess": "2026-12-26T05:47:42Z",
-  "currentTotal": 10812,
-  "totalWords": 19967103,
+  "lastCheck": "2026-12-26T12:56:56Z",
+  "lastSuccess": "2026-12-26T12:56:56Z",
+  "currentTotal": 10818,
+  "totalWords": 19991995,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 6,
   "recentAdded": [
     {
-      "id": "30218058907778461",
-      "title": "WHY DID ABRAHAM GIVE HIS WIFE TO ANOTHER MAN?",
-      "date": "2026-12-25T19:16:11+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02MQkLN6yVR7G5f6epAvCPwtFJ4sJ9qeDJMTv5jfUHgx367ch3yQAJJ1yi3uX9yHVLl"
+      "id": "30225327220384963",
+      "title": "IS IT A SIN TO LUST AFTER YOUR OWN SPOUSE? THE DESIRE GOD NEVER ASKED YOU TO SUPPRESS",
+      "date": "2026-12-26T12:24:20+00:00",
+      "subject": "Sexuality & Purity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02MPL1phoXBpN3pdQSEe2ygGDXSXaR7v3FWqWbTpSgACW3nR9a1zGxbiV7NAw3f5Hil"
     },
     {
-      "id": "30217176697866682",
-      "title": "HE RAN FROM HER BEDROOM, BUT HE COULDN’T ESCAPE HER LIES",
-      "date": "2026-12-25T17:31:16+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02GHv1uFc477KV2guHZb7pxj8cNkA7wUQrNsR17Zh9Y7JjCq57zbrPoke5gmQpUc9Dl"
-    },
-    {
-      "id": "30215106138073738",
-      "title": "THE WOMAN JUDAH WANTED TO BURN BECAME AN ANCESTOR OF JESUS",
-      "date": "2026-12-25T13:44:04+00:00",
+      "id": "30224942880423397",
+      "title": "WHEN THE GOSPEL HAS A PRICE TAG: Would Jesus Charge You to Hear the Word of God?",
+      "date": "2026-12-26T11:36:19+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0q1LEDdGb2kVbNBnwbxribTPXWkG6v25GExUwYnqjwpY1aQiXYswvMaAbNuMJDjC2l"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0WXytLgxbZkyqYGjaTMF41qJXdaojMj6Pvav14PVwhy7rnNeP5gVqgxHDMmdEppeWl"
+    },
+    {
+      "id": "30222960733954945",
+      "title": "JESUS SAID, “I WILL BUILD MY CHURCH”—BUT WHICH CHURCH DID HE MEAN?",
+      "date": "2026-12-26T07:04:01+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Hw36KmykiVAQj9bxmbB4WmNf97xfG6wTD11QoqiCBArTqC9JVgUaci4WhmPJqsudl"
+    },
+    {
+      "id": "30222340027350349",
+      "title": "SAME JESUS, DIFFERENT CHURCHES: BUT DOES HE KNOW YOU?",
+      "date": "2026-12-26T05:30:19+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0hGG5ZVSRQyfawUb98jepLccrdxmC537jkEQuphPeQEasXZSSHvy7dAMT9PoBTJmgl"
+    },
+    {
+      "id": "30221717107412641",
+      "title": "IN 2027, I DON'T JUST WANT TO FEED YOUR SOUL. I WANT TO HELP YOU PUT FOOD ON YOUR TABLE.",
+      "date": "2026-12-26T04:00:35+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02CBWVEq23UYtPt7jJsXj5znqrnvRHV2LGSb76gPs3psjF95quMecdk2naynYbASEAl"
+    },
+    {
+      "id": "30220411574209861",
+      "title": "THE TWO SISTERS GOD DESCRIBED WITH SHOCKINGLY EXPLICIT LANGUAGE",
+      "date": "2026-12-26T00:58:35+00:00",
+      "subject": "Kings & Prophets",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0iV2dcpWNzriP62NMR2TmFi1mqTxza7C7J6siXiySVxdCHe4hiWz79fcCYcddgLcCl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-26T05:47:13Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "lastCheckStarted": "2026-12-26T12:56:11Z",
+  "discovered": 6,
+  "processed": 6,
+  "discoveredLastRun": 6,
   "pagesScanned": 1,
   "latest": {
-    "id": "30218058907778461",
-    "title": "WHY DID ABRAHAM GIVE HIS WIFE TO ANOTHER MAN?",
-    "date": "2026-12-25T19:16:11+00:00"
+    "id": "30225327220384963",
+    "title": "IS IT A SIN TO LUST AFTER YOUR OWN SPOUSE? THE DESIRE GOD NEVER ASKED YOU TO SUPPRESS",
+    "date": "2026-12-26T12:24:20+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-25T19:49:06Z",
+  "lastImportCount": 6,
+  "lastImportAt": "2026-12-26T12:56:56Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10812,
+  "structuredMetadata": 10818,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-56851bcc81dc3007a4fa76c1c2e6eb17fb975146f083e34696c37ef27c90924c",
-  "statusGeneratedAt": "2026-12-26T05:47:42Z"
+  "contentRevision": "sha256-150217809d82ffb4e525507bd083b497baa3c8a256b89f72d727f3557a7c7ba2",
+  "statusGeneratedAt": "2026-12-26T12:56:56Z"
 }
