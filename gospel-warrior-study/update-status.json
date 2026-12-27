@@ -4,48 +4,48 @@
   "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-27T16:07:38Z",
-  "lastSuccess": "2026-12-27T16:07:38Z",
-  "currentTotal": 10826,
-  "totalWords": 20021190,
+  "lastCheck": "2026-12-27T20:39:18Z",
+  "lastSuccess": "2026-12-27T20:39:18Z",
+  "currentTotal": 10828,
+  "totalWords": 20029283,
   "subjects": 17,
   "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30236308789286806",
-      "title": "WHEN THE CHURCH BECOMES THE WOUND: When Does Church Discipline Become Spiritual Abuse?",
-      "date": "2026-12-27T13:48:29+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FTyRByTMfLsPv4ySgp9azv15Zxebu49iCAuNdvpV1qSRUPvqWqgZNEnBeP3pvv5cl"
+      "id": "30239205928997092",
+      "title": "IF BELIEVING IS ENOUGH, WHY DID JESUS COMMAND US TO REPENT?",
+      "date": "2026-12-27T19:34:33+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid036PMrNGKnCaHpeSHnUL1o14p6PCxS76CuwUTTv8J997xK7zzWw6bWYzEs49cu59byl"
     },
     {
-      "id": "30235382499379435",
-      "title": "WHEN THE PULPIT BECOMES A PRISON: Can a Church Manipulate You Using the Name of God?",
-      "date": "2026-12-27T11:57:40+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ynuZDkt8tbHLmiCu5AZC2sJjvktyy2JuHgxUHrN5jYc4izpnQjTVrkyYgsbLp5wnl"
+      "id": "30238673265717025",
+      "title": "WHO MADE YOU AN APOSTLE? WHO CALLED YOU A PROPHET?",
+      "date": "2026-12-27T18:22:57+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0pM11ACGzh27fuaZEKRdvMtMXoxU3ozVSiJRoFUpSKysNg6N3RRDeGuzwX41s5NApl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-27T16:06:43Z",
+  "lastCheckStarted": "2026-12-27T20:38:33Z",
   "discovered": 2,
   "processed": 2,
   "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30236308789286806",
-    "title": "WHEN THE CHURCH BECOMES THE WOUND: When Does Church Discipline Become Spiritual Abuse?",
-    "date": "2026-12-27T13:48:29+00:00"
+    "id": "30239205928997092",
+    "title": "IF BELIEVING IS ENOUGH, WHY DID JESUS COMMAND US TO REPENT?",
+    "date": "2026-12-27T19:34:33+00:00"
   },
   "lastImportCount": 2,
-  "lastImportAt": "2026-12-27T16:07:38Z",
+  "lastImportAt": "2026-12-27T20:39:18Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10826,
+  "structuredMetadata": 10828,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-3fcec5ef24d9ce4d7875ffa61be06fb8eb57a975052b0e0bc4cc26bd83eef227",
-  "statusGeneratedAt": "2026-12-27T16:07:38Z"
+  "contentRevision": "sha256-ea7aae97b1cb72766cb3f6879b5b33dabe7be79f8c1bbb081fbf89cc9b826d33",
+  "statusGeneratedAt": "2026-12-27T20:39:18Z"
 }
