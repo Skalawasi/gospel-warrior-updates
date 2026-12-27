@@ -1,44 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 1 new public study.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-26T21:45:40Z",
-  "lastSuccess": "2026-12-26T21:45:40Z",
-  "currentTotal": 10819,
-  "totalWords": 19995487,
+  "lastCheck": "2026-12-27T01:29:07Z",
+  "lastSuccess": "2026-12-27T01:29:07Z",
+  "currentTotal": 10821,
+  "totalWords": 20001955,
   "subjects": 17,
-  "addedLastRun": 1,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30229137216670630",
-      "title": "DOES GOD REQUIRE EVERY MARRIED COUPLE TO HAVE CHILDREN?",
-      "date": "2026-12-26T20:00:05+00:00",
+      "id": "30230541776530174",
+      "title": "IS KISSING BEFORE MARRIAGE A SIN? THE LINE GOD DRAWS MAY NOT BE WHERE YOU THINK",
+      "date": "2026-12-26T23:46:58+00:00",
       "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0PoEAfYWyrpkPsHackVXr1ok3WXe1ptySvdEf4NGgbNGBWRrwf9CpgNudWqq2YwBtl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jtVsine68SysvfBLFnTNwtbNWD59fM157KpemabKEp66CKKfa6Snkux8Nb8pEzerl"
+    },
+    {
+      "id": "30230078229909862",
+      "title": "GOD NEVER FORBADE YOU TO MARRY SOMEONE OF ANOTHER RACE — SO WHO DID?",
+      "date": "2026-12-26T22:27:47+00:00",
+      "subject": "Torah & Covenant",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qx9xMNtPUqoaLZ2nDBKeJP156cfYEcxZWCgzGhx3G3wKHW2opvdjwJyQABSm3DB2l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-26T21:44:58Z",
-  "discovered": 1,
-  "processed": 1,
-  "discoveredLastRun": 1,
+  "lastCheckStarted": "2026-12-27T01:28:23Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30229137216670630",
-    "title": "DOES GOD REQUIRE EVERY MARRIED COUPLE TO HAVE CHILDREN?",
-    "date": "2026-12-26T20:00:05+00:00"
+    "id": "30230541776530174",
+    "title": "IS KISSING BEFORE MARRIAGE A SIN? THE LINE GOD DRAWS MAY NOT BE WHERE YOU THINK",
+    "date": "2026-12-26T23:46:58+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-26T21:45:40Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-27T01:29:07Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10819,
+  "structuredMetadata": 10821,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-4a5f22bf3490d44f74cc20963d35113af9cd7841a205038ec5fe1016e8f63276",
-  "statusGeneratedAt": "2026-12-26T21:45:40Z"
+  "contentRevision": "sha256-e8ae4c81ca2e59d3f82355aae0026add93e8d7135a1c087e260c23a94ff6a0d9",
+  "statusGeneratedAt": "2026-12-27T01:29:07Z"
 }
