@@ -1,58 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-27T08:46:54Z",
-  "lastSuccess": "2026-12-27T08:46:54Z",
-  "currentTotal": 10824,
-  "totalWords": 20012842,
+  "lastCheck": "2026-12-27T16:07:38Z",
+  "lastSuccess": "2026-12-27T16:07:38Z",
+  "currentTotal": 10826,
+  "totalWords": 20021190,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30232846759633009",
-      "title": "WHAT IF GOD NEVER SENDS YOU A SPOUSE?",
-      "date": "2026-12-27T05:38:47+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid021RvLJ4m8AReT5sGRV9eYEm8bxc3Cf26pHB33UBavaVVmmJz8zydfHQVqkkGZU3f9l"
+      "id": "30236308789286806",
+      "title": "WHEN THE CHURCH BECOMES THE WOUND: When Does Church Discipline Become Spiritual Abuse?",
+      "date": "2026-12-27T13:48:29+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0FTyRByTMfLsPv4ySgp9azv15Zxebu49iCAuNdvpV1qSRUPvqWqgZNEnBeP3pvv5cl"
     },
     {
-      "id": "30232257276358624",
-      "title": "YOUR WIFE IS NOT YOUR PROPERTY: Does the Bible Really Say a Husband Owns His Wife's Body?",
-      "date": "2026-12-27T04:07:06+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0m2Toqf3E8wDeEd8vBwnA2VDZyr4mbwzjqWrFRrwGvHvq4uCjzyZRCJaoLtQdc92kl"
-    },
-    {
-      "id": "30231509853100033",
-      "title": "WHAT IF YOU MARRIED THE WRONG PERSON? Does God Really Choose One Specific Person for You to Marry?",
-      "date": "2026-12-27T02:19:42+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02AQxiDkxmaQrWFXztBEtjQVwaFPQ1apNtqGrEFmv8HVvKv21iDHrAfzvNikNddHo8l"
+      "id": "30235382499379435",
+      "title": "WHEN THE PULPIT BECOMES A PRISON: Can a Church Manipulate You Using the Name of God?",
+      "date": "2026-12-27T11:57:40+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02ynuZDkt8tbHLmiCu5AZC2sJjvktyy2JuHgxUHrN5jYc4izpnQjTVrkyYgsbLp5wnl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-27T08:46:01Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "lastCheckStarted": "2026-12-27T16:06:43Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30232846759633009",
-    "title": "WHAT IF GOD NEVER SENDS YOU A SPOUSE?",
-    "date": "2026-12-27T05:38:47+00:00"
+    "id": "30236308789286806",
+    "title": "WHEN THE CHURCH BECOMES THE WOUND: When Does Church Discipline Become Spiritual Abuse?",
+    "date": "2026-12-27T13:48:29+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-27T08:46:54Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-27T16:07:38Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10824,
+  "structuredMetadata": 10826,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-aa8560dde44f5b3211f9d01c59ef211013ba6692c173e48ab29cebbbba1daf38",
-  "statusGeneratedAt": "2026-12-27T08:46:54Z"
+  "contentRevision": "sha256-3fcec5ef24d9ce4d7875ffa61be06fb8eb57a975052b0e0bc4cc26bd83eef227",
+  "statusGeneratedAt": "2026-12-27T16:07:38Z"
 }
