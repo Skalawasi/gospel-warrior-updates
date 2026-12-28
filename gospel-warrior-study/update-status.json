@@ -1,51 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-28T01:01:31Z",
-  "lastSuccess": "2026-12-28T01:01:31Z",
-  "currentTotal": 10828,
-  "totalWords": 20029283,
+  "lastCheck": "2026-12-28T08:03:52Z",
+  "lastSuccess": "2026-12-28T08:03:52Z",
+  "currentTotal": 10831,
+  "totalWords": 20041740,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30239205928997092",
-      "title": "IF BELIEVING IS ENOUGH, WHY DID JESUS COMMAND US TO REPENT?",
-      "date": "2026-12-27T19:34:33+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid036PMrNGKnCaHpeSHnUL1o14p6PCxS76CuwUTTv8J997xK7zzWw6bWYzEs49cu59byl"
+      "id": "30244058985178453",
+      "title": "WILL WE RECOGNIZE OUR LOVED ONES IN HEAVEN?",
+      "date": "2026-12-28T07:51:30+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02FEKcJerU2TfWmB6mJ31tyq8J25QH6KNZZeGip3FmJrcErndA7tMVTfnEoMm4JnnSl"
     },
     {
-      "id": "30238673265717025",
-      "title": "WHO MADE YOU AN APOSTLE? WHO CALLED YOU A PROPHET?",
-      "date": "2026-12-27T18:22:57+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0pM11ACGzh27fuaZEKRdvMtMXoxU3ozVSiJRoFUpSKysNg6N3RRDeGuzwX41s5NApl"
+      "id": "30242744558643229",
+      "title": "WHEN YOUR HEART STOPS, WHERE DO YOU GO?",
+      "date": "2026-12-28T04:35:07+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0MPmThCzz1Vhvkw4ePQV7DN6zgkbYN1BQ7df3wmB3owrkCu5p83kiaxsa7k1dRKnWl"
+    },
+    {
+      "id": "30241850302065988",
+      "title": "WHERE WAS JESUS WHEN HEAVEN SEEMED SILENT AND HIS BODY LAY DEAD?",
+      "date": "2026-12-28T02:30:03+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NDbmtkg7CpsH4nSiWF3XTJBHbS2ipxAARw6P6CV4VPxgvE8LzDzt4DsCrDEsg2J1l"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-28T01:01:17Z",
-  "discovered": 2,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "lastCheckStarted": "2026-12-28T08:02:55Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30239205928997092",
-    "title": "IF BELIEVING IS ENOUGH, WHY DID JESUS COMMAND US TO REPENT?",
-    "date": "2026-12-27T19:34:33+00:00"
+    "id": "30244058985178453",
+    "title": "WILL WE RECOGNIZE OUR LOVED ONES IN HEAVEN?",
+    "date": "2026-12-28T07:51:30+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-27T20:39:18Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-28T08:03:52Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10828,
+  "structuredMetadata": 10831,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-ea7aae97b1cb72766cb3f6879b5b33dabe7be79f8c1bbb081fbf89cc9b826d33",
-  "statusGeneratedAt": "2026-12-28T01:01:31Z"
+  "contentRevision": "sha256-ed76e61ded9067fc69e13a949fe232f712f56b82befde3f63a20cf0de07b8c99",
+  "statusGeneratedAt": "2026-12-28T08:03:53Z"
 }
