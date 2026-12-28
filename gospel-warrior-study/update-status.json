@@ -1,58 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-28T08:03:52Z",
-  "lastSuccess": "2026-12-28T08:03:52Z",
-  "currentTotal": 10831,
-  "totalWords": 20041740,
+  "lastCheck": "2026-12-28T18:59:11Z",
+  "lastSuccess": "2026-12-28T18:59:11Z",
+  "currentTotal": 10836,
+  "totalWords": 20063117,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "30244058985178453",
-      "title": "WILL WE RECOGNIZE OUR LOVED ONES IN HEAVEN?",
-      "date": "2026-12-28T07:51:30+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02FEKcJerU2TfWmB6mJ31tyq8J25QH6KNZZeGip3FmJrcErndA7tMVTfnEoMm4JnnSl"
+      "id": "30247389544845397",
+      "title": "COULD JESUS ACTUALLY HAVE SINNED? THE QUESTION THAT CHANGES EVERYTHING ABOUT YOUR TEMPTATION",
+      "date": "2026-12-28T14:51:16+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0R8fBNwYVbNBhaw6n1mXPLJBFkxZVxUUg1bSjz6zdPCbhWi3mBbaeWmhLJSS2Q6kvl"
     },
     {
-      "id": "30242744558643229",
-      "title": "WHEN YOUR HEART STOPS, WHERE DO YOU GO?",
-      "date": "2026-12-28T04:35:07+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0MPmThCzz1Vhvkw4ePQV7DN6zgkbYN1BQ7df3wmB3owrkCu5p83kiaxsa7k1dRKnWl"
+      "id": "30246599444924407",
+      "title": "IF JESUS IS GOD, WHY DID HE SAY THE FATHER WAS GREATER THAN HIM?",
+      "date": "2026-12-28T13:25:18+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02UJTXjaDvmSYyc2AJcv7mZ2K7z15cmZE2nKZJNpJvwXeuqMMNYSXurcHsvba1bcfhl"
     },
     {
-      "id": "30241850302065988",
-      "title": "WHERE WAS JESUS WHEN HEAVEN SEEMED SILENT AND HIS BODY LAY DEAD?",
-      "date": "2026-12-28T02:30:03+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NDbmtkg7CpsH4nSiWF3XTJBHbS2ipxAARw6P6CV4VPxgvE8LzDzt4DsCrDEsg2J1l"
+      "id": "30245995041651514",
+      "title": "HELL IS THROWN INTO HELL? The Biblical Truth About Sheol, Hades, Gehenna, and the Lake of Fire",
+      "date": "2026-12-28T12:16:23+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NPkrVbs9YVXmVdyfjWNJuAHnxjmzhGfPDxJStbR1dYU9fESuWLaKZTLXtgyppUs1l"
+    },
+    {
+      "id": "30245048488412836",
+      "title": "WILL THE PERSON YOU MARRIED ON EARTH STILL BE YOUR SPOUSE IN HEAVEN?",
+      "date": "2026-12-28T10:13:37+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eBV1JyKPvSikBX7wAonzUthHkUnr9CxSA86HuyueNKHwu6xJcuSUz5ythgxsn5Hnl"
+    },
+    {
+      "id": "30244396568478028",
+      "title": "WILL MY DOG BE WAITING FOR ME IN HEAVEN? WHAT THE BIBLE REALLY SAYS ABOUT OUR PETS AND ETERNITY",
+      "date": "2026-12-28T08:41:21+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02vLqKvUD27mgpYbm3C9Fn75GQQJ3PzaSbegffvjtS3THCmmRtfHSsdXCZoenYhWzxl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-28T08:02:55Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "lastCheckStarted": "2026-12-28T18:58:16Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "30244058985178453",
-    "title": "WILL WE RECOGNIZE OUR LOVED ONES IN HEAVEN?",
-    "date": "2026-12-28T07:51:30+00:00"
+    "id": "30247389544845397",
+    "title": "COULD JESUS ACTUALLY HAVE SINNED? THE QUESTION THAT CHANGES EVERYTHING ABOUT YOUR TEMPTATION",
+    "date": "2026-12-28T14:51:16+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-28T08:03:52Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2026-12-28T18:59:11Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10831,
+  "structuredMetadata": 10836,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-ed76e61ded9067fc69e13a949fe232f712f56b82befde3f63a20cf0de07b8c99",
-  "statusGeneratedAt": "2026-12-28T08:03:53Z"
+  "contentRevision": "sha256-b096b16066dd10ef2afa257b69f9c26951658fabe32bd175630bf0326f5076b2",
+  "statusGeneratedAt": "2026-12-28T18:59:11Z"
 }
