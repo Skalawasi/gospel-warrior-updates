@@ -1,44 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Archive is current; no new public studies were found.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-29T10:52:08Z",
-  "lastSuccess": "2026-12-29T10:52:08Z",
-  "currentTotal": 10837,
-  "totalWords": 20067731,
+  "lastCheck": "2026-12-29T18:48:43Z",
+  "lastSuccess": "2026-12-29T18:48:43Z",
+  "currentTotal": 10838,
+  "totalWords": 20072200,
   "subjects": 17,
-  "addedLastRun": 0,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "30250143647903320",
-      "title": "DID GOD ABANDON HIS OWN SON? THE CRY FROM THE CROSS THAT CHANGES EVERYTHING",
-      "date": "2026-12-28T20:29:41+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NTFYk61wFXqztpShP8NrUVqbBb895uMCguY2Xg9fmqNxQwAqwVj39JdETSLbKNdvl"
+      "id": "30259008847016800",
+      "title": "THE PROSTITUTE THE BIBLE NEVER NAMED",
+      "date": "2026-12-29T16:16:46+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qFe558SQQwWddnyfqy32NVHFEVHz9dtwzqjmkrZmvx1iJ4RYegVnA8u8to91QjGvl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-29T10:51:50Z",
+  "lastCheckStarted": "2026-12-29T18:47:50Z",
   "discovered": 1,
-  "processed": 0,
-  "discoveredLastRun": 0,
+  "processed": 1,
+  "discoveredLastRun": 1,
   "pagesScanned": 1,
   "latest": {
-    "id": "30250143647903320",
-    "title": "DID GOD ABANDON HIS OWN SON? THE CRY FROM THE CROSS THAT CHANGES EVERYTHING",
-    "date": "2026-12-28T20:29:41+00:00"
+    "id": "30259008847016800",
+    "title": "THE PROSTITUTE THE BIBLE NEVER NAMED",
+    "date": "2026-12-29T16:16:46+00:00"
   },
   "lastImportCount": 1,
-  "lastImportAt": "2026-12-29T02:23:24Z",
+  "lastImportAt": "2026-12-29T18:48:43Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10837,
+  "structuredMetadata": 10838,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-92a4acd0a54d0242842d753e08949524a3c1ab756d7ef181aa39fef2ca1b672b",
-  "statusGeneratedAt": "2026-12-29T10:52:08Z"
+  "contentRevision": "sha256-21d032bada6c19e40337ddb900892d8f4dee7fe0e00a1099c7788aa398cf1cf8",
+  "statusGeneratedAt": "2026-12-29T18:48:43Z"
 }
