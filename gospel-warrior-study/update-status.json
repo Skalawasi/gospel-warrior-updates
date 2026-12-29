@@ -1,72 +1,44 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 1 new public study.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-28T18:59:11Z",
-  "lastSuccess": "2026-12-28T18:59:11Z",
-  "currentTotal": 10836,
-  "totalWords": 20063117,
+  "lastCheck": "2026-12-29T02:23:24Z",
+  "lastSuccess": "2026-12-29T02:23:24Z",
+  "currentTotal": 10837,
+  "totalWords": 20067731,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 1,
   "recentAdded": [
     {
-      "id": "30247389544845397",
-      "title": "COULD JESUS ACTUALLY HAVE SINNED? THE QUESTION THAT CHANGES EVERYTHING ABOUT YOUR TEMPTATION",
-      "date": "2026-12-28T14:51:16+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0R8fBNwYVbNBhaw6n1mXPLJBFkxZVxUUg1bSjz6zdPCbhWi3mBbaeWmhLJSS2Q6kvl"
-    },
-    {
-      "id": "30246599444924407",
-      "title": "IF JESUS IS GOD, WHY DID HE SAY THE FATHER WAS GREATER THAN HIM?",
-      "date": "2026-12-28T13:25:18+00:00",
+      "id": "30250143647903320",
+      "title": "DID GOD ABANDON HIS OWN SON? THE CRY FROM THE CROSS THAT CHANGES EVERYTHING",
+      "date": "2026-12-28T20:29:41+00:00",
       "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02UJTXjaDvmSYyc2AJcv7mZ2K7z15cmZE2nKZJNpJvwXeuqMMNYSXurcHsvba1bcfhl"
-    },
-    {
-      "id": "30245995041651514",
-      "title": "HELL IS THROWN INTO HELL? The Biblical Truth About Sheol, Hades, Gehenna, and the Lake of Fire",
-      "date": "2026-12-28T12:16:23+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NPkrVbs9YVXmVdyfjWNJuAHnxjmzhGfPDxJStbR1dYU9fESuWLaKZTLXtgyppUs1l"
-    },
-    {
-      "id": "30245048488412836",
-      "title": "WILL THE PERSON YOU MARRIED ON EARTH STILL BE YOUR SPOUSE IN HEAVEN?",
-      "date": "2026-12-28T10:13:37+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02eBV1JyKPvSikBX7wAonzUthHkUnr9CxSA86HuyueNKHwu6xJcuSUz5ythgxsn5Hnl"
-    },
-    {
-      "id": "30244396568478028",
-      "title": "WILL MY DOG BE WAITING FOR ME IN HEAVEN? WHAT THE BIBLE REALLY SAYS ABOUT OUR PETS AND ETERNITY",
-      "date": "2026-12-28T08:41:21+00:00",
-      "subject": "Revelation & Eternity",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02vLqKvUD27mgpYbm3C9Fn75GQQJ3PzaSbegffvjtS3THCmmRtfHSsdXCZoenYhWzxl"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NTFYk61wFXqztpShP8NrUVqbBb895uMCguY2Xg9fmqNxQwAqwVj39JdETSLbKNdvl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-28T18:58:16Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-29T02:22:52Z",
+  "discovered": 1,
+  "processed": 1,
+  "discoveredLastRun": 1,
   "pagesScanned": 1,
   "latest": {
-    "id": "30247389544845397",
-    "title": "COULD JESUS ACTUALLY HAVE SINNED? THE QUESTION THAT CHANGES EVERYTHING ABOUT YOUR TEMPTATION",
-    "date": "2026-12-28T14:51:16+00:00"
+    "id": "30250143647903320",
+    "title": "DID GOD ABANDON HIS OWN SON? THE CRY FROM THE CROSS THAT CHANGES EVERYTHING",
+    "date": "2026-12-28T20:29:41+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-12-28T18:59:11Z",
+  "lastImportCount": 1,
+  "lastImportAt": "2026-12-29T02:23:24Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10836,
+  "structuredMetadata": 10837,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-b096b16066dd10ef2afa257b69f9c26951658fabe32bd175630bf0326f5076b2",
-  "statusGeneratedAt": "2026-12-28T18:59:11Z"
+  "contentRevision": "sha256-92a4acd0a54d0242842d753e08949524a3c1ab756d7ef181aa39fef2ca1b672b",
+  "statusGeneratedAt": "2026-12-29T02:23:24Z"
 }
