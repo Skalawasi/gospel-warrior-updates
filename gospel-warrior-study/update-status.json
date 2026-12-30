@@ -1,72 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 5 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-30T07:53:44Z",
-  "lastSuccess": "2026-12-30T07:53:44Z",
-  "currentTotal": 10844,
-  "totalWords": 20098289,
+  "lastCheck": "2026-12-30T16:02:53Z",
+  "lastSuccess": "2026-12-30T16:02:53Z",
+  "currentTotal": 10847,
+  "totalWords": 20110803,
   "subjects": 17,
-  "addedLastRun": 5,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30265475403036811",
-      "title": "JESUS SAID, “CALL NO MAN YOUR FATHER.” SO WHY DO RELIGIOUS LEADERS STILL DEMAND THE TITLE?",
-      "date": "2026-12-30T07:37:51+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jerCcPrfSYdNT1dfC1fecZ5g2HRKTDMbHU3JKaMNAHDDLDATjh33TojBy9VuPhKjl"
+      "id": "30268562356061449",
+      "title": "SATAN WANTED THE BODY OF MOSES. BUT WHY?",
+      "date": "2026-12-30T14:17:45+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02zUYwV2mdQYDvSJ7M5LVDs2RUZuAjHzFxbji7Seg4ei79andkitmxjbNM1SqcuFcHl"
     },
     {
-      "id": "30264544999796518",
-      "title": "THE MOTHER OF A KING WHOSE NAME THE BIBLE NEVER REVEALED",
-      "date": "2026-12-30T05:16:41+00:00",
-      "subject": "Family & Parenting",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031tEupdK3pwxvdJsJ83s1cRNdeVrZU7jk4DPEZoMaKWRUzk1r5kUFNg2QW5KsicH5l"
+      "id": "30267091216208563",
+      "title": "WHAT IF GOD HEARS THE PRAYERS OF THE PEOPLE YOUR CHURCH TELLS YOU ARE WRONG?",
+      "date": "2026-12-30T11:26:11+00:00",
+      "subject": "Prayer & Spiritual Life",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NSAHDmPVV13HyVeeZ1nUYAPEToDAwCqSpcTu7xqpd8VRGfbA3Z3bK7Mbk3TsNykbl"
     },
     {
-      "id": "30264123633171988",
-      "title": "HER HUSBAND LOVED HER. BUT ONLY GOD UNDERSTOOD HER TEARS.",
-      "date": "2026-12-30T04:12:51+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02CzN15BdxnVb6Abzakthf5tG8HaCmZYW3cVD67Kzf9ugsHu6g5WZnZJ63j4gio28Yl"
-    },
-    {
-      "id": "30263635063220845",
-      "title": "PAUL TOLD WOMEN TO BE SILENT. SO WHY DID HE ALLOW THEM TO PROPHESY?",
-      "date": "2026-12-30T03:01:28+00:00",
-      "subject": "Acts & Early Church",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0RSgNQrMWTBgNDpo4JCu9EEyGdLL6PpQjxjcirETvNu7JXVaiGSihXhYryYGeJC3Al"
-    },
-    {
-      "id": "30262717489979269",
-      "title": "THE WOMAN PAUL CALLED JUNIA: DID THE CHURCH FORGET A FEMALE APOSTLE?",
-      "date": "2026-12-30T00:51:02+00:00",
-      "subject": "Church & Ministry",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0YNTqkU2MvUXbjKR5tiGmmxdYjmnCeR8Y8ZxQLAGhHosZd5igXc9QYsWdbnjG9Wbol"
+      "id": "30266382332946118",
+      "title": "WAS MARY BORN WITHOUT SIN? THE WORDS SHE SPOKE THAT EVERY CHRISTIAN MUST EXAMINE",
+      "date": "2026-12-30T09:50:49+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qPPpgkfWAkqgMR1YUdgiHhTX9FJsJ47QCfYtgbbMHEY7Y9xY9ecWWRb9BCSPdBkol"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-30T07:52:42Z",
-  "discovered": 5,
-  "processed": 5,
-  "discoveredLastRun": 5,
+  "lastCheckStarted": "2026-12-30T16:02:00Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30265475403036811",
-    "title": "JESUS SAID, “CALL NO MAN YOUR FATHER.” SO WHY DO RELIGIOUS LEADERS STILL DEMAND THE TITLE?",
-    "date": "2026-12-30T07:37:51+00:00"
+    "id": "30268562356061449",
+    "title": "SATAN WANTED THE BODY OF MOSES. BUT WHY?",
+    "date": "2026-12-30T14:17:45+00:00"
   },
-  "lastImportCount": 5,
-  "lastImportAt": "2026-12-30T07:53:44Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-30T16:02:53Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10844,
+  "structuredMetadata": 10847,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-30e2435d96bee17efb2d5189f50c5fd409ebf6c687211f7911c343b4d0197167",
-  "statusGeneratedAt": "2026-12-30T07:53:44Z"
+  "contentRevision": "sha256-857e61af47f7155d361f29b16572444935b10b1c6f832bd01015aa088ef6e619",
+  "statusGeneratedAt": "2026-12-30T16:02:53Z"
 }
