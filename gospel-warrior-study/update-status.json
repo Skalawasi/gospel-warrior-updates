@@ -1,44 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 1 new public study.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-30T00:35:23Z",
-  "lastSuccess": "2026-12-30T00:35:23Z",
-  "currentTotal": 10839,
-  "totalWords": 20076437,
+  "lastCheck": "2026-12-30T07:53:44Z",
+  "lastSuccess": "2026-12-30T07:53:44Z",
+  "currentTotal": 10844,
+  "totalWords": 20098289,
   "subjects": 17,
-  "addedLastRun": 1,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "30262263053358046",
-      "title": "THE WOMAN THE WORLD BLAMED — AND THE MAN THE BIBLE HELD ACCOUNTABLE",
-      "date": "2026-12-29T23:38:29+00:00",
-      "subject": "Genesis & Patriarchs",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid024LKitHUuE9MN2PUCL6xXpPy7JMyt8vNDBqHxU9Pks2M4iRCSG2N47YY17mVpi7yzl"
+      "id": "30265475403036811",
+      "title": "JESUS SAID, “CALL NO MAN YOUR FATHER.” SO WHY DO RELIGIOUS LEADERS STILL DEMAND THE TITLE?",
+      "date": "2026-12-30T07:37:51+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02jerCcPrfSYdNT1dfC1fecZ5g2HRKTDMbHU3JKaMNAHDDLDATjh33TojBy9VuPhKjl"
+    },
+    {
+      "id": "30264544999796518",
+      "title": "THE MOTHER OF A KING WHOSE NAME THE BIBLE NEVER REVEALED",
+      "date": "2026-12-30T05:16:41+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid031tEupdK3pwxvdJsJ83s1cRNdeVrZU7jk4DPEZoMaKWRUzk1r5kUFNg2QW5KsicH5l"
+    },
+    {
+      "id": "30264123633171988",
+      "title": "HER HUSBAND LOVED HER. BUT ONLY GOD UNDERSTOOD HER TEARS.",
+      "date": "2026-12-30T04:12:51+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02CzN15BdxnVb6Abzakthf5tG8HaCmZYW3cVD67Kzf9ugsHu6g5WZnZJ63j4gio28Yl"
+    },
+    {
+      "id": "30263635063220845",
+      "title": "PAUL TOLD WOMEN TO BE SILENT. SO WHY DID HE ALLOW THEM TO PROPHESY?",
+      "date": "2026-12-30T03:01:28+00:00",
+      "subject": "Acts & Early Church",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0RSgNQrMWTBgNDpo4JCu9EEyGdLL6PpQjxjcirETvNu7JXVaiGSihXhYryYGeJC3Al"
+    },
+    {
+      "id": "30262717489979269",
+      "title": "THE WOMAN PAUL CALLED JUNIA: DID THE CHURCH FORGET A FEMALE APOSTLE?",
+      "date": "2026-12-30T00:51:02+00:00",
+      "subject": "Church & Ministry",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0YNTqkU2MvUXbjKR5tiGmmxdYjmnCeR8Y8ZxQLAGhHosZd5igXc9QYsWdbnjG9Wbol"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-30T00:34:43Z",
-  "discovered": 1,
-  "processed": 1,
-  "discoveredLastRun": 1,
+  "lastCheckStarted": "2026-12-30T07:52:42Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "30262263053358046",
-    "title": "THE WOMAN THE WORLD BLAMED — AND THE MAN THE BIBLE HELD ACCOUNTABLE",
-    "date": "2026-12-29T23:38:29+00:00"
+    "id": "30265475403036811",
+    "title": "JESUS SAID, “CALL NO MAN YOUR FATHER.” SO WHY DO RELIGIOUS LEADERS STILL DEMAND THE TITLE?",
+    "date": "2026-12-30T07:37:51+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2026-12-30T00:35:23Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2026-12-30T07:53:44Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10839,
+  "structuredMetadata": 10844,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-5b56853526e32561fd16cda60f7b0283a4c4024e05da56ea48ac3974433fbe03",
-  "statusGeneratedAt": "2026-12-30T00:35:23Z"
+  "contentRevision": "sha256-30e2435d96bee17efb2d5189f50c5fd409ebf6c687211f7911c343b4d0197167",
+  "statusGeneratedAt": "2026-12-30T07:53:44Z"
 }
