@@ -1,58 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 3 new public studies.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-30T16:02:53Z",
-  "lastSuccess": "2026-12-30T16:02:53Z",
-  "currentTotal": 10847,
-  "totalWords": 20110803,
+  "lastCheck": "2026-12-30T22:03:18Z",
+  "lastSuccess": "2026-12-30T22:03:18Z",
+  "currentTotal": 10849,
+  "totalWords": 20119587,
   "subjects": 17,
-  "addedLastRun": 3,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30268562356061449",
-      "title": "SATAN WANTED THE BODY OF MOSES. BUT WHY?",
-      "date": "2026-12-30T14:17:45+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02zUYwV2mdQYDvSJ7M5LVDs2RUZuAjHzFxbji7Seg4ei79andkitmxjbNM1SqcuFcHl"
+      "id": "30272158172368534",
+      "title": "THE MARK OF THE BEAST: WHAT IF YOU'RE WATCHING FOR A MICROCHIP WHILE MISSING THE REAL DANGER?",
+      "date": "2026-12-30T21:50:41+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wTNvuBpE96y3geeFH329VhkBPSGEZmUMXXZc9HM14QRwqjsjK9mXEMjKF2gAQvFwl"
     },
     {
-      "id": "30267091216208563",
-      "title": "WHAT IF GOD HEARS THE PRAYERS OF THE PEOPLE YOUR CHURCH TELLS YOU ARE WRONG?",
-      "date": "2026-12-30T11:26:11+00:00",
-      "subject": "Prayer & Spiritual Life",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02NSAHDmPVV13HyVeeZ1nUYAPEToDAwCqSpcTu7xqpd8VRGfbA3Z3bK7Mbk3TsNykbl"
-    },
-    {
-      "id": "30266382332946118",
-      "title": "WAS MARY BORN WITHOUT SIN? THE WORDS SHE SPOKE THAT EVERY CHRISTIAN MUST EXAMINE",
-      "date": "2026-12-30T09:50:49+00:00",
+      "id": "30271544612429890",
+      "title": "WHY DOES JESUS CALL HIMSELF THE MORNING STAR—WHEN ISAIAH USES THE SAME IMAGE FOR THE FALLEN ONE?",
+      "date": "2026-12-30T20:17:29+00:00",
       "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02qPPpgkfWAkqgMR1YUdgiHhTX9FJsJ47QCfYtgbbMHEY7Y9xY9ecWWRb9BCSPdBkol"
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid022cPy45YDcGs6AWXZUsfjnWqHWaeeqgDDfnhTdmUsHinnnERVShUNdQv3vmB9oUWvl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-30T16:02:00Z",
-  "discovered": 3,
-  "processed": 3,
-  "discoveredLastRun": 3,
+  "lastCheckStarted": "2026-12-30T22:02:43Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30268562356061449",
-    "title": "SATAN WANTED THE BODY OF MOSES. BUT WHY?",
-    "date": "2026-12-30T14:17:45+00:00"
+    "id": "30272158172368534",
+    "title": "THE MARK OF THE BEAST: WHAT IF YOU'RE WATCHING FOR A MICROCHIP WHILE MISSING THE REAL DANGER?",
+    "date": "2026-12-30T21:50:41+00:00"
   },
-  "lastImportCount": 3,
-  "lastImportAt": "2026-12-30T16:02:53Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2026-12-30T22:03:18Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10847,
+  "structuredMetadata": 10849,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-857e61af47f7155d361f29b16572444935b10b1c6f832bd01015aa088ef6e619",
-  "statusGeneratedAt": "2026-12-30T16:02:53Z"
+  "contentRevision": "sha256-45b4a81ca16768de0171f95c1306ea709ec0659173830f1ada029410d6e62336",
+  "statusGeneratedAt": "2026-12-30T22:03:18Z"
 }
