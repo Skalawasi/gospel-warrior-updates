@@ -4,55 +4,55 @@
   "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-31T02:38:06Z",
-  "lastSuccess": "2026-12-31T02:38:06Z",
-  "currentTotal": 10852,
-  "totalWords": 20132090,
+  "lastCheck": "2026-12-31T10:45:52Z",
+  "lastSuccess": "2026-12-31T10:45:52Z",
+  "currentTotal": 10855,
+  "totalWords": 20142962,
   "subjects": 17,
   "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30273733952210956",
-      "title": "WHO WAS CAIN’S WIFE? THE WOMAN THE BIBLE NEVER NAMED — AND THE QUESTION THAT HAS TROUBLED GENERATIONS",
-      "date": "2026-12-31T02:03:56+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02p9RcrRw8DCVPxjCc1DkJgaWyzeRkNVWuxd9M2K5X8AkPQLEdcntUbaL5hpxiducml"
+      "id": "30277221755195509",
+      "title": "WHAT HAPPENED TO JOSEPH, THE EARTHLY FATHER OF JESUS? THE MAN WHO PROTECTED THE SAVIOR BUT DISAPPEARED BEFORE THE CROSS",
+      "date": "2026-12-31T10:18:36+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02HvGvh1B36N5FdbuG27RmBU6aU9kU1NwXvutsmrFMypUFHnpudLSoptjBjRA5NPqwl"
     },
     {
-      "id": "30273175862266765",
-      "title": "TO THE WARRIORS WHO WALKED WITH ME THROUGH 2026",
-      "date": "2026-12-31T00:40:02+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Hu5FUmsWt4Vq6rVDcZQ2oGZLSoZHmoq8r3XhXKncUDuaEKDQdLjycNJXRWixrZo2l"
+      "id": "30275529332031418",
+      "title": "WHO WAS LOT’S WIFE? WHY DO WE KNOW HER FATE BUT NOT HER NAME?",
+      "date": "2026-12-31T06:18:17+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0itqcFBEkaj8qsPvKwjaZoDYxZg1A8Rw1HWomGXSviCE5UPzwEScUGxn4QyP3Srcxl"
     },
     {
-      "id": "30272581752326176",
-      "title": "WHO WAS NOAH’S WIFE? WHY DOES THE BIBLE NEVER MENTION HER NAME?",
-      "date": "2026-12-30T22:59:39+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid028jDmDnK5ira8WG1qT7taa7dwRJiz85i69Aq5J9UXjRzLyqavyKoTZk87tKFJGtydl"
+      "id": "30274823845435300",
+      "title": "WHO WAS MELCHIZEDEK? THE MYSTERIOUS MAN THE BIBLE DESCRIBES AS HAVING NO FATHER, NO MOTHER, AND NO END OF LIFE",
+      "date": "2026-12-31T04:36:36+00:00",
+      "subject": "Family & Parenting",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mmAZf65YjfPLz7FPWvP4FKtCEbFGEnAaWXpS5JNz8usttX84ZR5yANa8Fcu9imdil"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-31T02:37:11Z",
+  "lastCheckStarted": "2026-12-31T10:45:07Z",
   "discovered": 3,
   "processed": 3,
   "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30273733952210956",
-    "title": "WHO WAS CAIN’S WIFE? THE WOMAN THE BIBLE NEVER NAMED — AND THE QUESTION THAT HAS TROUBLED GENERATIONS",
-    "date": "2026-12-31T02:03:56+00:00"
+    "id": "30277221755195509",
+    "title": "WHAT HAPPENED TO JOSEPH, THE EARTHLY FATHER OF JESUS? THE MAN WHO PROTECTED THE SAVIOR BUT DISAPPEARED BEFORE THE CROSS",
+    "date": "2026-12-31T10:18:36+00:00"
   },
   "lastImportCount": 3,
-  "lastImportAt": "2026-12-31T02:38:06Z",
+  "lastImportAt": "2026-12-31T10:45:52Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10852,
+  "structuredMetadata": 10855,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-e4b7c6d548ff0a1735a264df1c6969d9fca1f781e5e7628bdcd48cd561febdc5",
-  "statusGeneratedAt": "2026-12-31T02:38:06Z"
+  "contentRevision": "sha256-5331ae7858c27331cf76a299b8b8d1035fc257bf4089da476e707bf9d0455f1d",
+  "statusGeneratedAt": "2026-12-31T10:45:52Z"
 }
