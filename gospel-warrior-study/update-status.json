@@ -1,51 +1,58 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 3 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2026-12-30T22:03:18Z",
-  "lastSuccess": "2026-12-30T22:03:18Z",
-  "currentTotal": 10849,
-  "totalWords": 20119587,
+  "lastCheck": "2026-12-31T02:38:06Z",
+  "lastSuccess": "2026-12-31T02:38:06Z",
+  "currentTotal": 10852,
+  "totalWords": 20132090,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 3,
   "recentAdded": [
     {
-      "id": "30272158172368534",
-      "title": "THE MARK OF THE BEAST: WHAT IF YOU'RE WATCHING FOR A MICROCHIP WHILE MISSING THE REAL DANGER?",
-      "date": "2026-12-30T21:50:41+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02wTNvuBpE96y3geeFH329VhkBPSGEZmUMXXZc9HM14QRwqjsjK9mXEMjKF2gAQvFwl"
+      "id": "30273733952210956",
+      "title": "WHO WAS CAIN’S WIFE? THE WOMAN THE BIBLE NEVER NAMED — AND THE QUESTION THAT HAS TROUBLED GENERATIONS",
+      "date": "2026-12-31T02:03:56+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02p9RcrRw8DCVPxjCc1DkJgaWyzeRkNVWuxd9M2K5X8AkPQLEdcntUbaL5hpxiducml"
     },
     {
-      "id": "30271544612429890",
-      "title": "WHY DOES JESUS CALL HIMSELF THE MORNING STAR—WHEN ISAIAH USES THE SAME IMAGE FOR THE FALLEN ONE?",
-      "date": "2026-12-30T20:17:29+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid022cPy45YDcGs6AWXZUsfjnWqHWaeeqgDDfnhTdmUsHinnnERVShUNdQv3vmB9oUWvl"
+      "id": "30273175862266765",
+      "title": "TO THE WARRIORS WHO WALKED WITH ME THROUGH 2026",
+      "date": "2026-12-31T00:40:02+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02Hu5FUmsWt4Vq6rVDcZQ2oGZLSoZHmoq8r3XhXKncUDuaEKDQdLjycNJXRWixrZo2l"
+    },
+    {
+      "id": "30272581752326176",
+      "title": "WHO WAS NOAH’S WIFE? WHY DOES THE BIBLE NEVER MENTION HER NAME?",
+      "date": "2026-12-30T22:59:39+00:00",
+      "subject": "Marriage & Relationships",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid028jDmDnK5ira8WG1qT7taa7dwRJiz85i69Aq5J9UXjRzLyqavyKoTZk87tKFJGtydl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2026-12-30T22:02:43Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2026-12-31T02:37:11Z",
+  "discovered": 3,
+  "processed": 3,
+  "discoveredLastRun": 3,
   "pagesScanned": 1,
   "latest": {
-    "id": "30272158172368534",
-    "title": "THE MARK OF THE BEAST: WHAT IF YOU'RE WATCHING FOR A MICROCHIP WHILE MISSING THE REAL DANGER?",
-    "date": "2026-12-30T21:50:41+00:00"
+    "id": "30273733952210956",
+    "title": "WHO WAS CAIN’S WIFE? THE WOMAN THE BIBLE NEVER NAMED — AND THE QUESTION THAT HAS TROUBLED GENERATIONS",
+    "date": "2026-12-31T02:03:56+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2026-12-30T22:03:18Z",
+  "lastImportCount": 3,
+  "lastImportAt": "2026-12-31T02:38:06Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10849,
+  "structuredMetadata": 10852,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-45b4a81ca16768de0171f95c1306ea709ec0659173830f1ada029410d6e62336",
-  "statusGeneratedAt": "2026-12-30T22:03:18Z"
+  "contentRevision": "sha256-e4b7c6d548ff0a1735a264df1c6969d9fca1f781e5e7628bdcd48cd561febdc5",
+  "statusGeneratedAt": "2026-12-31T02:38:06Z"
 }
