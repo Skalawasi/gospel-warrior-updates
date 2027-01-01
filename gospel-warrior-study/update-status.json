@@ -1,44 +1,72 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 1 new public study.",
+  "message": "Added 5 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2027-01-01T00:28:46Z",
-  "lastSuccess": "2027-01-01T00:28:46Z",
-  "currentTotal": 10860,
-  "totalWords": 20163446,
+  "lastCheck": "2027-01-01T08:12:16Z",
+  "lastSuccess": "2027-01-01T08:12:16Z",
+  "currentTotal": 10865,
+  "totalWords": 20183603,
   "subjects": 17,
-  "addedLastRun": 1,
+  "addedLastRun": 5,
   "recentAdded": [
     {
-      "id": "30284279934489691",
-      "title": "ABRAHAM MARRIED AGAIN AFTER SARAH DIED — AND FATHERED SIX MORE SONS!",
-      "date": "2026-12-31T22:57:33+00:00",
-      "subject": "Marriage & Relationships",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02k5kUCJradWykz7GFAj5a3e79FoP4LAewgbpDPigeSL7HnZb81fjSycCdLsUauCTtl"
+      "id": "30288423880741963",
+      "title": "ONLY 144,000 WILL ENTER HEAVEN? THE SHOCKING TRUTH MOST PEOPLE MISS IN REVELATION",
+      "date": "2027-01-01T07:14:49+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0JT5FYcYkAe6RkVw1jgQEErk4RwNModwoCYQwdCQGTMVFAS2zyqTugDe79tfy8Drbl"
+    },
+    {
+      "id": "30287740817476936",
+      "title": "JESUS RAISED HIM FROM THE DEAD… THEN THEY WANTED TO KILL HIM AGAIN!",
+      "date": "2027-01-01T05:48:35+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0EChKwPsBmCG3CyNqRpgQbXXML3yGpg6KTEarEKfgZVRPoaQUn4LkP1BuZaGzqKh2l"
+    },
+    {
+      "id": "30286752607575757",
+      "title": "WILL CHRISTIANS ACTUALLY FACE A SEVEN-YEAR TRIBULATION?",
+      "date": "2027-01-01T03:55:34+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0k4fBqWCzn9W6qGnnjUZxfythtpU9iH9vgWAdTvwjiQpRXLbCxU8HjbaoeCNNLfENl"
+    },
+    {
+      "id": "30286195457631472",
+      "title": "WHY DID DAVID PICK FIVE STONES WHEN HE NEEDED ONLY ONE TO DEFEAT GOLIATH?",
+      "date": "2027-01-01T02:53:08+00:00",
+      "subject": "Kings & Prophets",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0VRfDuxu3djXZrFdRtMmJewVwH9efsduFqbHvPT1qLeuGndpNAWVG62qPJRqoYM5Wl"
+    },
+    {
+      "id": "30285250087726009",
+      "title": "ONE HOLY SPIRIT. SEVEN SPIRITS BEFORE THE THRONE. WHAT DID JOHN REALLY SEE?",
+      "date": "2027-01-01T01:03:13+00:00",
+      "subject": "Revelation & Eternity",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02kASqf2JtYqpnuq5FVXvtZQmBK3dB6uk39zR5drk4S85CCU5FLCyJL85tHprrPcVUl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2027-01-01T00:27:52Z",
-  "discovered": 1,
-  "processed": 1,
-  "discoveredLastRun": 1,
+  "lastCheckStarted": "2027-01-01T08:11:26Z",
+  "discovered": 5,
+  "processed": 5,
+  "discoveredLastRun": 5,
   "pagesScanned": 1,
   "latest": {
-    "id": "30284279934489691",
-    "title": "ABRAHAM MARRIED AGAIN AFTER SARAH DIED — AND FATHERED SIX MORE SONS!",
-    "date": "2026-12-31T22:57:33+00:00"
+    "id": "30288423880741963",
+    "title": "ONLY 144,000 WILL ENTER HEAVEN? THE SHOCKING TRUTH MOST PEOPLE MISS IN REVELATION",
+    "date": "2027-01-01T07:14:49+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2027-01-01T00:28:46Z",
+  "lastImportCount": 5,
+  "lastImportAt": "2027-01-01T08:12:16Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10860,
+  "structuredMetadata": 10865,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-bad0f08d6f600cb7384acba5646cf56a3d3e394bec96d09f9a2d41a32b329a2b",
-  "statusGeneratedAt": "2027-01-01T00:28:46Z"
+  "contentRevision": "sha256-c66dee16c55de5bcc7e816325c819da2101b92307face891921525e0b8adc07d",
+  "statusGeneratedAt": "2027-01-01T08:12:16Z"
 }
