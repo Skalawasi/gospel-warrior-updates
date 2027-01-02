@@ -1,51 +1,65 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 2 new public studies.",
+  "message": "Added 4 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2027-01-02T03:26:34Z",
-  "lastSuccess": "2027-01-02T03:26:34Z",
-  "currentTotal": 10871,
-  "totalWords": 20208413,
+  "lastCheck": "2027-01-02T11:25:54Z",
+  "lastSuccess": "2027-01-02T11:25:54Z",
+  "currentTotal": 10875,
+  "totalWords": 20226507,
   "subjects": 17,
-  "addedLastRun": 2,
+  "addedLastRun": 4,
   "recentAdded": [
     {
-      "id": "30297279596523058",
-      "title": "66 BOOKS OR 73? WHO CHANGED THE BIBLE—AND WHY WERE SEVEN BOOKS CAUGHT IN THE MIDDLE?",
-      "date": "2027-01-02T02:50:51+00:00",
-      "subject": "Christian Living",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0QNKd8qKVsZ22fdpRbfrukZkRpLdJroazBJNPyS3S7wx7XdFhK9EuQoCbtrJe4gdnl"
+      "id": "30300565626194455",
+      "title": "WHO TOOK THE VERSES OUT OF YOUR BIBLE?",
+      "date": "2027-01-02T11:16:42+00:00",
+      "subject": "Jesus & Gospels",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02mnodGbgNLhBVqoNdrFeMrBzKSMA3CRtvTJbPyzaMEiQhh6JScdcBBymm5QT3XYr4l"
     },
     {
-      "id": "30296623939921957",
-      "title": "WHY WOULD GOD RELEASE SATAN AFTER A THOUSAND YEARS OF PEACE?",
-      "date": "2027-01-02T01:07:06+00:00",
-      "subject": "Spiritual Warfare",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid037ekbf6z2wYsujMBYpPA36NpVY8t9Fzk5zkej9rGp3HTGpj8evLFgsF4comeMcKhJl"
+      "id": "30299240692993615",
+      "title": "THE BOOK THAT CLAIMED TO REVEAL WHAT GENESIS NEVER TOLD YOU",
+      "date": "2027-01-02T08:02:24+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0vcg1wj2D3Lfn8mN36jxoUqhhQLfD4RtNQ1VesiwCSVCD6LUeZLKHLr3auRXkzJPpl"
+    },
+    {
+      "id": "30298528159731535",
+      "title": "THE PROPHECY YOUR BIBLE QUOTES FROM A BOOK IT DOES NOT CONTAIN",
+      "date": "2027-01-02T06:07:09+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02H4hHChSf8dH62DqYqi5VMu8Rxjc95NDQERceCQc7f6xLmPpP7dJEbgXWZwYhFo9rl"
+    },
+    {
+      "id": "30297648556486162",
+      "title": "WAS THE BOOK OF ENOCH REMOVED FROM THE BIBLE TO HIDE SOMETHING?",
+      "date": "2027-01-02T03:46:56+00:00",
+      "subject": "Genesis & Patriarchs",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0ebd4zPrMZLujhBvTXno7ULpAk79s2sziW6vVi9bK4eu6hpsvpqACmq1jMQCSR6fMl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2027-01-02T03:25:53Z",
-  "discovered": 2,
-  "processed": 2,
-  "discoveredLastRun": 2,
+  "lastCheckStarted": "2027-01-02T11:25:04Z",
+  "discovered": 4,
+  "processed": 4,
+  "discoveredLastRun": 4,
   "pagesScanned": 1,
   "latest": {
-    "id": "30297279596523058",
-    "title": "66 BOOKS OR 73? WHO CHANGED THE BIBLE—AND WHY WERE SEVEN BOOKS CAUGHT IN THE MIDDLE?",
-    "date": "2027-01-02T02:50:51+00:00"
+    "id": "30300565626194455",
+    "title": "WHO TOOK THE VERSES OUT OF YOUR BIBLE?",
+    "date": "2027-01-02T11:16:42+00:00"
   },
-  "lastImportCount": 2,
-  "lastImportAt": "2027-01-02T03:26:34Z",
+  "lastImportCount": 4,
+  "lastImportAt": "2027-01-02T11:25:54Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10871,
+  "structuredMetadata": 10875,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-9b9f76dec0d0da1bc8f5f5a006dce56ff36a49aa051039e90d31227b3798817a",
-  "statusGeneratedAt": "2027-01-02T03:26:34Z"
+  "contentRevision": "sha256-b28666b3bcf52066d6c63a519870ccd34be0ffd2c0120a77042e53048057aa8e",
+  "statusGeneratedAt": "2027-01-02T11:25:54Z"
 }
