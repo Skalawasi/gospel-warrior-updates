@@ -1,44 +1,51 @@
 {
   "state": "current",
   "running": false,
-  "message": "Added 1 new public study.",
+  "message": "Added 2 new public studies.",
   "source": "https://www.facebook.com/iamGospelWarrior",
   "intervalMinutes": 15,
-  "lastCheck": "2027-01-01T22:42:50Z",
-  "lastSuccess": "2027-01-01T22:42:50Z",
-  "currentTotal": 10869,
-  "totalWords": 20199637,
+  "lastCheck": "2027-01-02T03:26:34Z",
+  "lastSuccess": "2027-01-02T03:26:34Z",
+  "currentTotal": 10871,
+  "totalWords": 20208413,
   "subjects": 17,
-  "addedLastRun": 1,
+  "addedLastRun": 2,
   "recentAdded": [
     {
-      "id": "30295660370018314",
-      "title": "WHAT HAPPENED TO THE WOMAN AT THE WELL AFTER SHE MET JESUS?",
-      "date": "2027-01-01T22:26:35+00:00",
-      "subject": "Jesus & Gospels",
-      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid02M2oPLV2hNGbthakuAQUY9rDW1HA4DymXWA3XWE3BX1Mi4C3GVNzgp7KpBHUNX9F3l"
+      "id": "30297279596523058",
+      "title": "66 BOOKS OR 73? WHO CHANGED THE BIBLE—AND WHY WERE SEVEN BOOKS CAUGHT IN THE MIDDLE?",
+      "date": "2027-01-02T02:50:51+00:00",
+      "subject": "Christian Living",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid0QNKd8qKVsZ22fdpRbfrukZkRpLdJroazBJNPyS3S7wx7XdFhK9EuQoCbtrJe4gdnl"
+    },
+    {
+      "id": "30296623939921957",
+      "title": "WHY WOULD GOD RELEASE SATAN AFTER A THOUSAND YEARS OF PEACE?",
+      "date": "2027-01-02T01:07:06+00:00",
+      "subject": "Spiritual Warfare",
+      "url": "https://www.facebook.com/iamGospelWarrior/posts/pfbid037ekbf6z2wYsujMBYpPA36NpVY8t9Fzk5zkej9rGp3HTGpj8evLFgsF4comeMcKhJl"
     }
   ],
   "error": null,
-  "lastCheckStarted": "2027-01-01T22:42:17Z",
-  "discovered": 1,
-  "processed": 1,
-  "discoveredLastRun": 1,
+  "lastCheckStarted": "2027-01-02T03:25:53Z",
+  "discovered": 2,
+  "processed": 2,
+  "discoveredLastRun": 2,
   "pagesScanned": 1,
   "latest": {
-    "id": "30295660370018314",
-    "title": "WHAT HAPPENED TO THE WOMAN AT THE WELL AFTER SHE MET JESUS?",
-    "date": "2027-01-01T22:26:35+00:00"
+    "id": "30297279596523058",
+    "title": "66 BOOKS OR 73? WHO CHANGED THE BIBLE—AND WHY WERE SEVEN BOOKS CAUGHT IN THE MIDDLE?",
+    "date": "2027-01-02T02:50:51+00:00"
   },
-  "lastImportCount": 1,
-  "lastImportAt": "2027-01-01T22:42:50Z",
+  "lastImportCount": 2,
+  "lastImportAt": "2027-01-02T03:26:34Z",
   "schedulerEnabled": true,
-  "structuredMetadata": 10869,
+  "structuredMetadata": 10871,
   "apiAvailable": true,
   "staticOnly": true,
   "automaticChecksEnabled": true,
   "autoRefresh": true,
   "nextCheck": null,
-  "contentRevision": "sha256-731deb8c3d82c0f33da2dfd01db91b3af801b0ce5d46f0b1a290d0b79a791bb5",
-  "statusGeneratedAt": "2027-01-01T22:42:50Z"
+  "contentRevision": "sha256-9b9f76dec0d0da1bc8f5f5a006dce56ff36a49aa051039e90d31227b3798817a",
+  "statusGeneratedAt": "2027-01-02T03:26:34Z"
 }
